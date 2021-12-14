@@ -11,6 +11,6 @@
 
 ## Outline
 
-## Contentso
+## Contents
 * [[Generate new project (FreeRTOS(Kernel Only))]]
 * [[Application of queue Serialization of print debug]]
