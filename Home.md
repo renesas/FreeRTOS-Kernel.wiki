@@ -5,7 +5,6 @@
 <!--
 ( [English](https://github.com/renesas/FreeRTOS-Kernel/wiki) )
 ( [日本語](https://github.com/renesas/FreeRTOS-Kernel/wiki/    ) )
--->
 
 ## Announcement
 
@@ -14,3 +13,4 @@
 ## Contents
 * [[Generate new project (FreeRTOS(Kernel Only))]]
 * [[Application of queue Serialization of print debug]]
+-->
