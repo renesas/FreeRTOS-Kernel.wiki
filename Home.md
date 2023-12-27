@@ -17,7 +17,7 @@ Renesas also provides the FreeRTOS product for the [RA](https://www.renesas.com/
 
 1. [[About product]]
 1. [[How to use product]]
-1. [[Technical description of kernel]]
+1. [[Technical notes of kernel]]
 1. [[FAQ]]
 1. [[Troubleshootings]]
 

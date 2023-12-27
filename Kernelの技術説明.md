@@ -1,7 +1,7 @@
 # Renesas/FreeRTOS-Kernel wiki
 
 * Return to [[Home]] / [[ホーム]] に戻る
-* The Englsih page is here: [[Technical description of kernel]]
+* The Englsih page is here: [[Technical notes of kernel]]
 
 **Now under construction.**
 
@@ -19,7 +19,7 @@
 
 ## クリティカルセクション
 
-FreeRTOSでは下表の仕組みでクリティカルセクションを実現しています。
+FreeRTOSでは下表の仕組みでクリティカルセクションを実現しています。  
 参考：[Mastering the FreeRTOS Real Time Kernel - a Hands On Tutorial Guide](https://www.freertos.org/Documentation/RTOS_book.html) 7.2章
 
 | 関数<br>(クリティカルセクション突入/脱出) | クリティカルセクションの<br>実現方法 | 割り込み処理内<br>実行可否 | 説明 | 使用場面 |

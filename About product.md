@@ -19,7 +19,7 @@
 
 ## Supported device
 
-Considering the folder names of the [source codes](https://github.com/renesas/FreeRTOS-Kernel/tree/10.4.3-rx-1.0.8/portable/Renesas), it appears that the applied sources to supported device are separated by conditions of the MCU series and CPU core.
+Considering the folder names of the [source codes](https://github.com/renesas/FreeRTOS-Kernel/tree/10.4.3-rx-1.0.8/portable/Renesas), it appears that the applied sources to supported device are separated by conditions of the MCU series and CPU core.  
 However, the applied actual conditions are a little more complex. The supported RX family devices are summarized in the table below.
 
 | Classification <br>on folder names | Applied actual <br>conditions | Supported <br>device<br>(Note 1) | Non-supported <br>device<br>(Note 2) |
