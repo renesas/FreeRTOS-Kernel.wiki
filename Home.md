@@ -6,7 +6,7 @@ Welcome to the FreeRTOS-Kernel for Renesas wiki!
 
 ---
 
-## Outline
+## Introduction
 
 This wiki describes the **FreeRTOS (kernel only)**.
 The FreeRTOS (kernel only) is a product of FreeRTOS, which is a one of RTOS, implemented for running with MCUs provided by the [Renesas](https://www.renesas.com/us/en). Specifically, it supports [RX](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus), [RL78](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus), and [RE](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/renesas-synergy-platform-mcus) Family. But **this wiki describes FreeRTOS (kernel only) for the RX family**.
