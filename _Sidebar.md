@@ -1,26 +1,18 @@
 # Renesas/FreeRTOS-Kernel wiki
 
-## Contents list
+## Contents list (English/Japanese)
 
-### English pages
+[[Home]]/[[ホーム]]
 
-[[Home]]
+1. [[About product]]/[[製品について]]
+1. [[How to use product]]/[[製品の使用方法]]
+1. [[Technical notes of kernel]]/[[Kernelの技術説明]]
+1. [[FAQ]]/[[よくある質問]]
+1. [[Troubleshootings]]/[[トラブルシューティング]]
 
-1. [[About product]]
-1. [[How to use product]]
-1. [[Technical notes of kernel]]
-1. [[FAQ]]
-1. [[Troubleshootings]]
+### Abbreviations
 
-### Japanese pages
-
-[[ホーム]]
-
-1. [[製品について]]
-1. [[製品の使用方法]]
-1. [[Kernelの技術説明]]
-1. [[よくある質問]]
-1. [[トラブルシューティング]]
+[Abbreviations](Home/#Abbreviations)/[略語](ホーム/#略語)
 
 ---
 

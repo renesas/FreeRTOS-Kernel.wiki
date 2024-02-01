@@ -28,6 +28,7 @@ This wiki uses the following abbreviations.
 | Abbreviation | Meaning |
 | ---- | ---- |
 | AWS | Amazon Web Services |
+| DPFPU | Double-precision floating-point coprocessor |
 | IPL | Processor interrupt priority level |
 | OSS | Open source software |
 | PG feature | The project generation feature on e2 studio |
