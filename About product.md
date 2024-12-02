@@ -31,8 +31,8 @@ The folder that should be chosen for each RX family device is shown in the table
 | RX100 | RX100 Series + <br>RXv1 core | RX130 | RX110<br>RX111<br>RX113<br>RX13T |
 | RX200 | RX200 Series + <br>RXv1 core | - | RX210<br>RX21A<br>RX220 |
 | RX600 | RX600 Series + <br>RXv1 core | - | RX610 (Not Recommended)<br>RX621<br>RX62G<br>RX62N<br>RX62T<br>RX630<br>RX631<br>RX634<br>RX63N<br>RX63T |
-| RX600v2 | RXv2 core<br>(Note 3) | RX140<br>RX230<br>RX231<br>RX23E-A<br>RX23E-B<br>RX23W<br>RX24T<br>RX64M<br>RX651<br>RX65N<br>RX71M | RX23T<br>RX24U<br>RX65W-A |
-| RX700v3_DPFPU | RXv3 core<br>(Note 3, 4) | RX26T<br>RX660<br>RX66N<br>RX66T<br>RX671<br>RX72M<br>RX72N<br>RX72T | - |
+| RX600v2 | RXv2 core<br>(Note 3) | RX140<br>RX230<br>RX231<br>RX23E-A<br>RX23E-B<br>RX23W<br>RX24T<br>RX260<br>RX261<br>RX26T<br>RX64M<br>RX651<br>RX65N<br>RX660<br>RX66T<br>RX71M<br>RX72T | RX23T<br>RX24U<br>RX65W-A |
+| RX700v3_DPFPU | RXv3 core<br>(Note 3, 4) | RX66N<br>RX671<br>RX72M<br>RX72N | - |
 
 * Note 1: Supported for PG feature.
 * Note 2: Non-supported for PG feature. (Although it is theoretically possible to run FreeRTOS with creating a project manually by the user, Renesas support window "Submit a Ticket" doesn't support that.)
