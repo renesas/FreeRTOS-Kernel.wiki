@@ -9,4 +9,4 @@
 
 ## FAQ
 
-## Troubleshootings
+## Troubleshooting
