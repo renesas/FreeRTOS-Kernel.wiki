@@ -8,18 +8,20 @@ Welcome to the FreeRTOS-Kernel for Renesas wiki!
 
 ## Introduction
 
-This wiki describes the **FreeRTOS (kernel only)**.
-The FreeRTOS (kernel only) is a product of FreeRTOS, which is a one of RTOS, implemented for running with MCUs provided by the [Renesas](https://www.renesas.com/us/en). Specifically, it supports [RX](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus), [RL78](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus), and [RE](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/renesas-synergy-platform-mcus) Family. But **this wiki describes FreeRTOS (kernel only) for the RX family**.
+This Wiki provides an overview of the **FreeRTOS (kernel only)** software package, which is derived from FreeRTOS.  
+FreeRTOS is a class of RTOS designed to be small enough to run on microcontroller.  
+The "FreeRTOS (Kernel only)" software package is designed to run on [Renesas](https://www.renesas.com/us/en) microcontrollers (MCUs), specifically devices from [RX](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus), [RL78](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus), and [RE](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/renesas-synergy-platform-mcus) family.  
+**This Wiki focus on RX family implementation**.  
+  
+Although Renesas also supports FreeRTOS for [RA](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus) family, it is delivered as part of the [Flexible Software Package (FSP)](https://www.renesas.com/us/en/software-tool/flexible-software-package-fsp) and will not be covered in this Wiki.  
+  
+### Table of contents
 
-Renesas also provides the FreeRTOS product for the [RA](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus) Family, but since it is provided as [Flexible Software Package (FSP)](https://www.renesas.com/us/en/software-tool/flexible-software-package-fsp), it is not mentioned in this wiki.
-
-### Contents list
-
-1. [[About product]]
-1. [[How to use product]]
-1. [[Technical notes of kernel]]
+1. [[About the product]]
+1. [[How to use the product]]
+1. [[Technical Notes of FreeRTOS Kernel]]
 1. [[FAQ]]
-1. [[Troubleshootings]]
+1. [[Troubleshooting]]
 
 ### Abbreviations
 
@@ -36,3 +38,8 @@ This wiki uses the following abbreviations.
 | SC | [RX Smart Configurator](https://www.renesas.com/us/en/software-tool/rx-smart-configurator) |
 | iot-reference-rx | FreeRTOS (with IoT libraries) |
 | This product | FreeRTOS (kernel only) |
+  
+# FreeRTOS Related External Links(aws.com)
+1. [What is FreeRTOS](https://www.freertos.org/Why-FreeRTOS/What-is-FreeRTOS)
+1. [Getting Started with FreeRTOS](https://docs.aws.amazon.com/freertos/latest/userguide/freertos-getting-started.html)
+1. [FreeRTOS kernel fundamentals](https://docs.aws.amazon.com/freertos/latest/userguide/dev-guide-freertos-kernel.html)
