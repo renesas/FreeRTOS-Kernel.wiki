@@ -104,7 +104,7 @@ Bare-metal（RTOSを使っていない）環境では、非割り込み処理の
 * プロセッサステータスワード (注1)：PSW
 * アキュムレータ：ACC0, ACC1
 * 単精度浮動小数点ステータスワード：FPSW
-* DPFPU関連レジスタ (注2)：DR0-DR15, DPSW, DCMR, DECNT, DEPC
+* DPFPU関連レジスタ (注2)：DR0-DR15, DPSW, DCMR, DECNT
 
 注1：厳密にはコンテキスト退避時ではなく、通常の割り込み（ソフトウェア割り込み）処理に基づいて自動で退避されます。  
 注2：DPFPU関連レジスタは`configUSE_TASK_DPFPU_SUPPORT`マクロを1または2に設定している場合に退避／復帰されます。このマクロはCC-RXを使用、かつ、RXv3コアを搭載したデバイスのみ利用可能です。詳細は[configUSE_TASK_DPFPU_SUPPORTマクロ](#configuse_task_dpfpu_supportマクロ)を参照してください。  
