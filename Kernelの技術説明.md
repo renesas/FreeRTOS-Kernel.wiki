@@ -7,19 +7,24 @@
 
 ---
 
+## Porting層
+
+[porting層](https://github.com/renesas/FreeRTOS-Kernel/tree/master/portable/Renesas)は複数のフォルダに分かれて存在しており、それぞれのフォルダには特定のデバイス向けのコードが含まれています。各デバイスの特徴に応じて適切なフォルダを選択する必要があります。  
+フォルダ名から判断すると、選択すべきフォルダはMCU SeriesとCPUコアの組み合わせ条件で決定されるように見えます。しかし、同じMCU Seriesのデバイス同士は同じCPUコアとは限らないため、必ずしもこの条件だけで選択すべきフォルダは決定されません。実際には、デバイスのCPUコアや関連ハードウェア、ソフトウェア命令に対応した実装をもつporting層のフォルダを選択します。詳細は[[製品について]]をご確認ください。
+
 ## コンフィグ
 
-FreeRTOSConfig.h にFreeRTOSの動作を制御する設定マクロが定義されています。  
+FreeRTOSConfig.h にFreeRTOSの動作を制御する設定マクロを定義します。  
 
 ### FreeRTOSのコンフィグ
 
-公式HPを参照してください。  
+FreeRTOSの公式Webサイトを参照してください。  
 [FreeRTOS.org: FreeRTOSConfig.h](https://www.freertos.org/a00110.html)
 
-### ルネサス独自のコンフィグ
+### ルネサスのコンフィグ
 
 ルネサスが独自に定義した設定マクロを紹介します。  
-表を用いて設定可能な値とその内容を説明します。設定値列で斜体フォントである値はデフォルト値を意味します。  
+表を用いて設定可能な値とその内容を説明します。「設定値」列で斜体フォントである値はデフォルト値を意味します。  
 
 #### FreeRTOSConfig.hを直接編集する場合の注意点
 
@@ -31,7 +36,30 @@ FreeRTOSConfig.h を直接編集して設定マクロの値を変更する場合
 
 ※ CC-RX: `-define=<macro_name>[=<string>]`, GCC: `-D <macro_name>[=<string>]`
 
-#### configUSE_TASK_DPFPU_SUPPORTマクロ
+#### configPERIPHERAL_CLOCK_HZ
+
+周辺モジュールクロックB（PCLKB）の周波数（単位：Hz）を整数で指定します。RX100 portで低消費電力モードを使用する場合にこの設定マクロに値を指定してください。  
+PG機能を用いて作成したFreeRTOSプロジェクトでは、BSP FITモジュールで定義される設定マクロが指定されます。
+
+#### configTICK_VECTOR
+
+システムタイマのティック割り込みの生成に使用されるデバイスの周辺機能の割り込みベクタ番号を整数で指定します。  
+PG機能を用いて作成したFreeRTOSプロジェクトでは、BSP FITモジュールに同梱されているiodefine.hで定義されたマクロが指定されます。
+
+#### configTOTAL_HEAP_SIZE_N
+
+FreeRTOSのヒープで使用可能なRAMの総量（単位：KB）を整数で指定します。PG機能を用いて作成したFreeRTOSプロジェクトで有効な設定マクロです。
+
+#### configINCLUDE_PLATFORM_H_INSTEAD_OF_IODEFINE_H
+
+デバイスのハードウェア仕様に基づいて定義された外部マクロをporting層にインクルードする方法を指定します。
+
+| 設定値 | 内容 | 備考 |
+| ---- | ---- | ---- |
+| *0* | iodefine.h をインクルードします。 | プロジェクトにはBSP FITモジュールを含んでいない場合に指定します。<br>BSP FITモジュールが登場する以前はplatform.h が存在していないことに起因する設定です。 |
+| 1 | platform.h をインクルードします。 | platform.h はBSP FITモジュールに含まれています。なお、platform.h は内部でiodefine.h をインクルードします。<br>PG機能を用いて作成したFreeRTOSプロジェクトでは、デフォルトで 1 です。 |
+
+#### configUSE_TASK_DPFPU_SUPPORT
 
 この設定マクロはDPFPU（※1）関連レジスタをコンテキスト退避／復帰するかを制御します。CC-RXコンパイラを使用、かつ、RXv3コアのデバイスを使用している時（FreeRTOS-Kernel\portable\Renesas\RX700v3_DPFPU\port.c）に利用可能です。  
 
@@ -107,7 +135,7 @@ Bare-metal（RTOSを使っていない）環境では、非割り込み処理の
 * DPFPU関連レジスタ (注2)：DR0-DR15, DPSW, DCMR, DECNT
 
 注1：厳密にはコンテキスト退避時ではなく、通常の割り込み（ソフトウェア割り込み）処理に基づいて自動で退避されます。  
-注2：DPFPU関連レジスタは`configUSE_TASK_DPFPU_SUPPORT`マクロを1または2に設定している場合に退避／復帰されます。このマクロはCC-RXを使用、かつ、RXv3コアを搭載したデバイスのみ利用可能です。詳細は[configUSE_TASK_DPFPU_SUPPORTマクロ](#configuse_task_dpfpu_supportマクロ)を参照してください。  
+注2：DPFPU関連レジスタは`configUSE_TASK_DPFPU_SUPPORT`マクロを1または2に設定している場合に退避／復帰されます。このマクロはCC-RXを使用、かつ、RXv3コアを搭載したデバイスのみ利用可能です。詳細は[configUSE_TASK_DPFPU_SUPPORT](#configuse_task_dpfpu_support)を参照してください。  
 
 ### タスクコントロールボックス（TCB）
 
