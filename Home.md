@@ -8,17 +8,13 @@ Welcome to the FreeRTOS-Kernel for Renesas wiki!
 
 ## Introduction
 
-This Wiki provides an overview of the FreeRTOS software package (Renesas FreeRTOS). This is designed to run on [Renesas](https://www.renesas.com/us/en) microcontrollers (MCUs) for [FreeRTOS](https://www.freertos.org/), which is Open Source Software.  
-FreeRTOS is a class of RTOS designed to be small enough to run on microcontroller.
-Our FreeRTOS supports the following devices:
+Open Source Software [FreeRTOS](https://www.freertos.org/) is a class of RTOS designed to be small enough to run on a microcontroller (MCU). It supports the following [Renesas](https://www.renesas.com/us/en) MCUs.
 
 * [RX](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/rx-32-bit-performance-efficiency-mcus) family
-  * The available libraries are [Firmware Integration Technology (FIT)](https://www.renesas.com/ja/software-tool/fit)
 * [RL78](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus) family
 * [RA](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus) family
-  * The available libraries are [Flexible Software Package (FSP)](https://www.renesas.com/us/en/software-tool/flexible-software-package-fsp)
 
-**This Wiki focus on RX family implementation**.
+This repository manages and releases the source files for FreeRTOS for RX family. This wiki provides information about FreeRTOS for RX family.
 
 ### Table of contents
 
