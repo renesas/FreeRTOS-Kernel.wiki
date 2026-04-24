@@ -9,8 +9,8 @@
 
 ### Supported device (RX FreeRTOS)
 
-The devices that run on RX FreeRTOS, along with the corresponding porting layer folders to be chosen, are summarized in the table below.  
-Devices shown in gray in the “RX MCU Group” column do not support the PG feature. In addition, devices that do not support the PG feature are outside the scope of customer support provided through the Renesas support window "Submit a Ticket" (see [Renesas Support](#renesas-support)).
+The devices supported by RX FreeRTOS, along with the corresponding porting layer folders to be selected, are summarized in the table below.  
+Devices shown in gray in the “RX MCU Group” column do not support the PG feature. In addition, devices that do not support the PG feature are not covered by technical support through Renesas Technical Support “Support Tickets” (see [Renesas Support](#renesas-support)).
 
 <table>
   <colgroup><col><col><col><col><col><col><col></colgroup>
@@ -107,12 +107,11 @@ Devices shown in gray in the “RX MCU Group” column do not support the PG fea
 
 * Do not switch the stack to the USP during interrupt processing.
 * Always operate in supervisor mode with respect to the processor mode.
-* When you use a GCC compiler, don't enable to the DPFPU because the context save/restore for DPFPU-related registers is not supported.
 
 ## Related products and web pages
 
 * [iot-reference-rx](https://github.com/renesas/iot-reference-rx): A collection of demos for IoT device development using the AWS cloud. It consists of [FreeRTOS LTS  libraries](https://www.freertos.org/Documentation/03-Libraries/01-Library-overview/03-LTS-libraries/01-LTS-libraries). For more details, please refer to the its [wiki](https://github.com/renesas/iot-reference-rx/wiki/Home_Eng).
-* [rx72n-envision-kit](https://github.com/renesas/rx72n-envision-kit/wiki#%E6%96%B0%E8%A6%8F%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%83%99%E3%83%BC%E3%82%B9freertoskernel-only): A collection of demos and tips for the [RX72N Envision Kit](https://www.renesas.com/en/design-resources/boards-kits/rx72n-envision-kit) board.
+* [rx72n-envision-kit](https://github.com/renesas/rx72n-envision-kit/wiki): A collection of demos and tips for the [RX72N Envision Kit](https://www.renesas.com/en/design-resources/boards-kits/rx72n-envision-kit) board.
 * [RX Family Renesas FreeRTOS](https://www.renesas.com/en/software-tool/rx-family-renesas-freertos): An introduction page on official Renesas website.
 
 ## RTOS tutorial videos
@@ -122,7 +121,7 @@ In addition, the videos are available in Japanese only. If you wish to watch the
 
 1. [RTOSチュートリアル（1/7）：なぜRTOSは必要なのか](https://www.youtube.com/watch?v=1emOuolz4ZA) - Why Do We Need RTOS?
 2. [RTOSチュートリアル（2/7）：タスク](https://www.youtube.com/watch?v=GIw7vFGxAb4) - Task
-3. [RTOSチュートリアル（3/7）：ハンドラ ](https://www.youtube.com/watch?v=FuYVv410cvo&t=788s) - Handler
+3. [RTOSチュートリアル（3/7）：ハンドラ](https://www.youtube.com/watch?v=FuYVv410cvo&t=788s) - Handler
 4. [RTOSチュートリアル（4/7）：システムコール その1](https://www.youtube.com/watch?v=9DlphuPJmv8&t=40s) - System Call No.1
 5. [RTOSチュートリアル（5/7）：システムコール その2](https://www.youtube.com/watch?v=G9IiFfhLxG4&t=10s) - System Call No.2
 6. [RTOSチュートリアル（6/7）：構造と性能](https://www.youtube.com/watch?v=Xo4kfilMs_g) - Mechanism and Performance
@@ -134,21 +133,18 @@ In addition, the videos are available in Japanese only. If you wish to watch the
 
 You can access the following link for Renesas official support window.
 
-* [Renesas official support window](https://en-support.renesas.com/dashboard)
-  * Communities (Renesas Engineering Community)
+* [Renesas Technical Support](https://www.renesas.com/en/support)
+  * Support Communities
     * This is a forum where users can exchange information with each other.
     * It is recommended because it can be used conveniently by a wide range of users, from beginners to experts, from basic questions about embedded technology to high-level opinion exchange.
   * Knowledge Base
-    * Frequently asked questions are posted on the website.
-    * First, please search for the information you want here.
-  * Submit a Ticket
-    * Answered by Renesas employees.
-    * Please use this if you cannot find a solution using the Communities and FAQ's.
+    * Frequently asked questions are posted here.
+    * Please first look here for the information you need.
+  * Support Tickets
+    * Use this when individual support is required.
     * **Note**
-      * Because the FreeRTOS, which is the basis of this product, is OSS, **supported contents at this window is limited to the following related to Renesas**. Sorry.
-        * Things related to Renesas MCU
-        * Things related to implementation about [porting layer](https://github.com/renesas/FreeRTOS-Kernel/tree/master/portable/Renesas)
-      * **For general technical questions regarding FreeRTOS, please use the FreeRTOS official forum below.**.
+      * Support through this method is limited to the [porting layer](https://github.com/renesas/FreeRTOS-Kernel/tree/master/portable/Renesas) for Renesas MCUs. This is because the FreeRTOS on which this product is based is OSS.
+      * **For general technical questions regarding FreeRTOS, please use the FreeRTOS official forum below.**
 
 ### FreeRTOS.org support
 
