@@ -9,6 +9,7 @@
 1. [[Technical Notes of FreeRTOS Kernel]]/[[Kernelの技術説明]]
 1. [[FAQ]]/[[よくある質問]]
 1. [[Troubleshooting]]/[[トラブルシューティング]]
+1. [[Supplementary information]]/[[補足情報]]
 
 ### Abbreviations
 
