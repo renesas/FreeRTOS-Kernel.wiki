@@ -62,7 +62,7 @@ Devices shown in gray in the “RX MCU Group” column do not support the PG fea
     <tr>
       <td style="text-align: left;">
         <ul>
-          <li>RX140</li><li>RX230, RX231</li><li>RX23E-A</li><li>RX23E-B</li><li>RX23W</li><li>RX24T</li><li>RX64M</li><li>RX651, RX65N</li><li>RX71M</li>
+          <li>RX140</li><li>RX14T</li><li>RX230, RX231</li><li>RX23E-A</li><li>RX23E-B</li><li>RX23W</li><li>RX24T</li><li>RX64M</li><li>RX651, RX65N</li><li>RX71M</li>
           <span style="color:lightgray;"><li>RX23T</li><li>RX24U</li><li>RX65W-A</li></span>
         </ul>
       </td>
