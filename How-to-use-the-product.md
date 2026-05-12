@@ -3,20 +3,25 @@
 * Return to [[Home]] / [[ホーム]] に戻る
 * The Japanese page is here: [[製品の使用方法]]
 
-# Introduction
+---
+
+## Introduction
+
 * This section shows how to develop **FreeRTOS (Kernel only)** projects for RX family devices in e² studio.  
 * e² studio is an Eclipse-based integrated development environment (IDE) for Renesas MCUs.  
 FreeRTOS (Kernel only) projects can be created using e² studio's “Create New Project” <sup>(referred as ProjectGeneration (**PG**) henceforth)</sup> feature.  
 
 Please visit the [Renesas website](https://www.renesas.com/en/software-tool/e-studio) to download the latest e² studio.  
   
-## Confirmed Operation Environment
+### Confirmed Operation Environment
+
 | Item                               | Contents                                |
 |------------------------------------|-----------------------------------------|
 | Integrated development environment | e2 studio 2024-07                       |
 | C compiler                         | CC-RX V3.06.00 <br> GCC-RX 8.3.0.202311 |
   
-# Create FreeRTOS (Kernel only) project in e² studio
+## Create FreeRTOS (Kernel only) project in e² studio
+
 1. Launch e² studio from the start menu and specify the workspace location  
 ![image](https://github.com/user-attachments/assets/5bc1a2c0-280d-45b6-a021-5b0166cb7d42)  
 _(Note1: If you checked "Use this as the default and do not ask again" previously, this window will not appear.)_  
@@ -63,12 +68,14 @@ _(Note2: If you do not see your preferred device in the "Target Board" drop-down
 The FreeRTOS (Kernel-only) project is created successfully.  
 (If the "Editors available on the Marketplace" dialog box appears, click Cancel to dismiss it.)
 
-# Project description
+## Project description
+
 The FreeRTOS (Kernel-only) project created with PG process is a skeleton project, consisting only the FreeRTOS Kernel and corresponding portable code.  
 This project can be further configured and customized to fit your use case using SmartConfigurator (SC) tool.  
 You can find detailed explanations on various API functions by accessing the [FreeRTOS documentation](https://www.freertos.org/Documentation/00-Overview).
 
-# How to configure the generated project 
+## How to configure the generated project
+
 * This section explains how to configure **FreeRTOS (Kernel only)** PG project using SC.  
 * In this example, we will show:
   * How to configure `configMAX_SYSCALL_INTERRUPT_PRIORITY` config.
