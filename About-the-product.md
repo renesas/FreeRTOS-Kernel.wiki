@@ -10,7 +10,7 @@
 ### Supported device (RX FreeRTOS)
 
 The devices supported by RX FreeRTOS, along with the corresponding porting layer folders to be selected, are summarized in the table below.  
-Devices shown in gray in the “RX MCU Group” column do not support the PG feature. In addition, devices that do not support the PG feature are not covered by technical support through Renesas Technical Support “Support Tickets” (see [Renesas Support](#renesas-support)).
+In the “RX MCU Group” column, 🔵 indicates devices that support the PG feature, while 🔴 indicates devices that do not support the PG feature. The devices that do not support the PG feature are not covered by technical support through Renesas Technical Support “Support Tickets” (see [Renesas Support](#renesas-support)).
 
 <table>
   <colgroup><col><col><col><col><col><col><col></colgroup>
@@ -29,31 +29,25 @@ Devices shown in gray in the “RX MCU Group” column do not support the PG fea
     </tr>
     <tr>
       <td style="text-align: left;">
-        <ul>
-          <li>RX130</li>
-          <span style="color:lightgray;"><li>RX110</Li><li>RX111</Li><li>RX113</Li><li>RX13T</Li></span>
-        </ul>
+        🔵RX130<br>
+        🔴RX110<br>🔴RX111<br>🔴RX113<br>🔴RX13T
       </td>
       <td style="text-align: center;" rowspan="3">RXv1</td>
       <td style="text-align: center;" rowspan="3">No</td>
       <td style="text-align: center;" rowspan="3">No</td>
-      <td style="text-align: center;">Renesas/RX00</td>
+      <td style="text-align: center;">Renesas/RX100</td>
       <td style="text-align: center;" rowspan="2">GCC/RX100</td>
       <td style="text-align: center;" rowspan="2">IAR/RX100</td>
     </tr>
     <tr>
       <td style="text-align: left;">
-        <ul>
-          <span style="color:lightgray;"><li>RX210</li><li>RX21A</li><li>RX220</li></span>
-        </ul>
+        🔴RX210<br>🔴RX21A<br>🔴RX220
       </td>
       <td style="text-align: center;">Renesas/RX200</td>
     </tr>
     <tr>
       <td style="text-align: left;">
-        <ul>
-          <span style="color:lightgray;"><li>RX610</li><li>RX621</li><li>RX62G</li><li>RX62N</li><li>RX62T</li><li>RX630</li><li>RX631</li><li>RX634</li><li>RX63N</li><li>RX63T</li></span>
-        </ul>
+        🔴RX610<br>🔴RX621<br>🔴RX62G<br>🔴RX62N<br>🔴RX62T<br>🔴RX630<br>🔴RX631<br>🔴RX634<br>🔴RX63N<br>🔴RX63T
       </td>
       <td style="text-align: center;">Renesas/RX600</td>
       <td style="text-align: center;">GCC/RX600</td>
@@ -61,10 +55,8 @@ Devices shown in gray in the “RX MCU Group” column do not support the PG fea
     </tr>
     <tr>
       <td style="text-align: left;">
-        <ul>
-          <li>RX140</li><li>RX14T</li><li>RX230, RX231</li><li>RX23E-A</li><li>RX23E-B</li><li>RX23W</li><li>RX24T</li><li>RX64M</li><li>RX651, RX65N</li><li>RX71M</li>
-          <span style="color:lightgray;"><li>RX23T</li><li>RX24U</li><li>RX65W-A</li></span>
-        </ul>
+        🔵RX140<br>🔵RX14T<br>🔵RX230, RX231<br>🔵RX23E-A<br>🔵RX23E-B<br>🔵RX23W<br>🔵RX24T<br>🔵RX64M<br>🔵RX651, RX65N<br>🔵RX71M<br>
+        🔴RX23T<br>🔴RX24U<br>🔴RX65W-A
       </td>
       <td style="text-align: center;">RXv2</td>
       <td style="text-align: center;">Yes</td>
@@ -75,9 +67,7 @@ Devices shown in gray in the “RX MCU Group” column do not support the PG fea
     </tr>
     <tr>
       <td style="text-align: left;">
-        <ul>
-           <li>RX260</li><li>RX261</li><li>RX26T</li><li>RX66T</li><li>RX660</li><li>RX72T</li>
-        </ul>
+        🔵RX260<br>🔵RX261<br>🔵RX26T<br>🔵RX66T<br>🔵RX660<br>🔵RX72T
       </td>
       <td style="text-align: center;" rowspan="2">RXv3</td>
       <td style="text-align: center;">Yes</td>
@@ -88,8 +78,7 @@ Devices shown in gray in the “RX MCU Group” column do not support the PG fea
     </tr>
     <tr>
       <td style="text-align: left;">
-        <ul><li>RX66N</li><li>RX671</li><li>RX72M</li><li>RX72N</li>
-        </ul>
+        🔵RX66N<br>🔵RX671<br>🔵RX72M<br>🔵RX72N
       </td>
       <td style="text-align: center;">Yes</td>
       <td style="text-align: center;">Yes</td>
