@@ -23,6 +23,7 @@ This repository manages and releases the source files for FreeRTOS for RX family
 1. [[Technical Notes of FreeRTOS Kernel]]
 1. [[FAQ]]
 1. [[Troubleshooting]]
+1. [[Supplementary-information]]
 
 ### Abbreviations
 
