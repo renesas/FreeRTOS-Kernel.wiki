@@ -9,20 +9,21 @@
 
 ### Supported device (RX FreeRTOS)
 
-The devices supported by RX FreeRTOS, along with the corresponding porting layer folders to be selected, are summarized in the table below.  
+The devices supported by RX FreeRTOS and their corresponding porting layer folders are summarized in the table below. You can determine the appropriate porting layer based on the combination of the device and compiler combination.  
 In the “RX MCU Group” column, 🔵 indicates devices that support the PG feature, while 🔴 indicates devices that do not support the PG feature. The devices that do not support the PG feature are not covered by technical support through Renesas Technical Support “Support Tickets” (see [Renesas Support](#renesas-support)).
 
 <table>
   <colgroup><col><col><col><col><col><col><col></colgroup>
   <tbody>
     <tr>
-      <th style="text-align: center;" rowspan="2">RX MCU Group</th>
-      <th style="text-align: center;" rowspan="2">CPU Core Type</th>
-      <th style="text-align: center;" rowspan="2">FPU (Single Precision)</th>
-      <th style="text-align: center;" rowspan="2">FPU (Double Precision)</th>
+      <th style="text-align: center;" colspan="4">RX Device</th>
       <th style="text-align: center;" colspan="3">Porting Layer</th>
     </tr>
     <tr>
+      <th style="text-align: center;">MCU Group</th>
+      <th style="text-align: center;">CPU Core Type</th>
+      <th style="text-align: center;">FPU (Single Precision)</th>
+      <th style="text-align: center;">FPU (Double Precision)</th>
       <th style="text-align: center;">CCRX</th>
       <th style="text-align: center;">GCC</th>
       <th style="text-align: center;">ICCRX</th>
