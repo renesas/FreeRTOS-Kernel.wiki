@@ -14,7 +14,7 @@ Open Source Software [FreeRTOS](https://www.freertos.org/) is a class of RTOS de
 * [RL78](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus) family
 * [RA](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus) family
 
-This repository manages and releases the source files for FreeRTOS for RX family. This wiki provides information about FreeRTOS for RX family.
+This repository manages and releases the source files for FreeRTOS for RX and RL78 family. This wiki provides information about FreeRTOS for them.
 
 ### Table of contents
 
