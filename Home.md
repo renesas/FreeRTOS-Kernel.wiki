@@ -20,6 +20,9 @@ This repository manages and releases the source files for FreeRTOS for RX family
 
 1. [[About the product]]
 1. [[How to use the product]]
+   1. [[How to use RX FreeRTOS]]
+   1. [[How to use RL78 FreeRTOS (with BSP SIS)]]
+   1. [[How to use RL78 FreeRTOS (without BSP SIS)]]
 1. [[Technical Notes of FreeRTOS Kernel]]
 1. [[FAQ]]
 1. [[Troubleshooting]]
