@@ -34,15 +34,16 @@
 ✅ **Note**:
 
 * CC-RL向けPorting層を含むFreeRTOSはBlinkyデモに同梱されています。プロジェクト作成前にこれを**ダウンロードしてください**。
-  * Blinkyデモは[RL78/G23-128p Fast Prototyping Board](https://www.renesas.com/ja/design-resources/boards-kits/fpb-rl78g23-128p)向けFreeRTOSプロジェクトを同梱しています。RL78/G23はBSP SISモジュールに対応しているため、必要に応じてご参考ください。
+  * Blinkyデモは[RL78/G23-128p Fast Prototyping Board](https://www.renesas.com/ja/design-resources/boards-kits/fpb-rl78g23-128p)向けFreeRTOSプロジェクトを同梱しています。RL78/G23はRL78/G24と同じくBSP SISモジュールに対応しているため、ご参考ください。
 * 上表で言及のない動作環境項目は、Blinkyデモの仕様に従います。
 * ユーザーのシステム要件に合わせて動作環境をカスタマイズしてください。
+* RL78/G24のデバイスや周辺機能の詳細は、[RL78/G24 ハードウェアマニュアル](https://www.renesas.com/ja/document/mah/rl78g24-users-manual-hardware-rev120)を参照してください。
 
 ### 作成手順
 
 1. Bare-metalプロジェクト作成
 
-   1. e2 studioを起動後、`ファイル`メニュー - `新規` - `C/C++ Project`を実行し、新規プロジェクト作成ウィザードを開いてください。
+   1. e2 studioを起動後、`ファイル`メニュー - `新規` - `Renesas C/C++ Project` - `Renesas RL78`を実行し、新規プロジェクト作成ウィザードを開いてください。
 
    1. `Renesas CC-RL C/C++ Executable Project` - `<プロジェクト名>`入力の後、使用する`Target Board`と`ターゲット・デバイス`を選択してください。  
       <a href="data/images/rl78g24_new_project_board_device_selection_ja.png" target="_blank"><img src="data/images/rl78g24_new_project_board_device_selection_ja.png" height="240px"></a>
@@ -111,19 +112,21 @@
 
    本手順で例示するシステムタイマの仕様は[動作環境](#動作環境)を参照してください。
 
-   1. システムタイマに使用する周辺タイマのクロックソースを設定します。  
-      SCの`クロック`タブを開き、周辺タイマに供給するクロックの周波数や関連事項を設定します。  
-      <a href="data/images/rl78g24_clock_settings_main_clock_ja.png" target="_blank"><img src="data/images/rl78g24_clock_settings_main_clock_ja.png" height="240px"></a>
-      <a href="data/images/rl78g24_clock_settings_clock_source_ja.png" target="_blank"><img src="data/images/rl78g24_clock_settings_clock_source_ja.png" height="240px"></a>
+   1. SCを利用して、システムタイマ設定に関連するハードウェアを事前設定します。
 
       ✅ **Note**:  
-      本来、**クロック設定はシステムタイマ設定から独立して行われるべき手順**ですが、便宜上、システムタイマ設定の一部として説明します。
-
-   1. SCを利用して、システムタイマに使用する周辺タイマのドライバを導入します。  
+      本来、**ハードウェア設定はシステムタイマ設定から独立して行われるべき手順**ですが、便宜上、システムタイマ設定の一部として説明します。
 
       1. SCを開きます（`プロジェクト・エクスプローラー`内の"<プロジェクト名>.scfg"をダブルクリックします）。
 
-      1. `コンポーネント`タブ - `コンポーネントを追加`を実行し、ソフトウェアコンポーネントの選択画面を開きます。  
+      1. システムタイマに使用する周辺タイマのクロックソースを設定します。  
+         SCの`クロック`タブを開き、メイン・システム・クロックや周辺タイマに供給するクロックの周波数や関連事項を設定します。  
+         <a href="data/images/rl78g24_clock_settings_main_clock_ja.png" target="_blank"><img src="data/images/rl78g24_clock_settings_main_clock_ja.png" height="240px"></a>
+         <a href="data/images/rl78g24_clock_settings_clock_source_ja.png" target="_blank"><img src="data/images/rl78g24_clock_settings_clock_source_ja.png" height="240px"></a>
+
+   1. SCを利用して、システムタイマに使用する周辺タイマのドライバを導入します。  
+
+      1. SCの`コンポーネント`タブ - `コンポーネントを追加`を実行し、ソフトウェアコンポーネントの選択画面を開きます。  
          <a href="data/images/rl78g24_timer_driver_addition_component_view_ja.png" target="_blank"><img src="data/images/rl78g24_timer_driver_addition_component_view_ja.png" height="240px"></a>
 
       1. 導入する周辺タイマのドライバ（本手順で例示する[動作環境](#動作環境)の場合、`インターバル・タイマ`）を選択し`次へ`を実行したのち、  
@@ -186,12 +189,12 @@
 
          ✅ **Note**:  
          **システムタイマ用の周辺タイマに依存する `vApplicationSetupTimerInterrupt()` と `vApplicationTickHook()`** に注意してください。  
-         例えば、本手順で例示する[動作環境](#動作環境)の場合、Blinkyデモ（RL78/G23向け）から以下の変更が必要です。
+         本手順で例示する[動作環境](#動作環境)の場合、Blinkyデモ（RL78/G23向け）から以下の変更が必要です。
          * `vApplicationSetupTimerInterrupt()` 内の `R_Config_ITL_Start()` 呼び出しを、[動作環境](#動作環境)向けの `R_Config_ITL000_ITL001_Start()` 呼び出しに変更
          * `vApplicationTickHook()` 内に `ITLS0 = 0U;` を追加し、タイマ割り込みごとに割り込み要求信号（INTITL）をLowに設定（詳細はハードウェアマニュアルを参照）
 
       1. カーネル起動処理を実装します。  
-         "src/application/startup/startup.c"内の `Processing_Before_Start_Kernel()` を呼び出した後に `vTaskStartScheduler()` を呼び出すように、`main()` を変更してください。  
+         "src/application/startup/freertos_user.c"内の `Processing_Before_Start_Kernel()` を呼び出した後に `vTaskStartScheduler()` を呼び出すように、`main()` を変更してください。  
          `Processing_Before_Start_Kernel()`は、カーネルのスケジューラを開始する前にRTOSオブジェクトを生成する目的で用意しており、この関数の実装や呼び出しは任意です。
 
          ✅ **Note**:  
@@ -220,7 +223,9 @@
         * To [ユーザープロジェクト]: src/application/app
       * ユーザーアプリケーションのインクルードパスを設定
         * `"${workspace_loc:/${ProjName}/src/application/app}"`
-      * ボードのLED1 (ポート P62)とLED2 (ポート P63)を制御するため、SCを介してI/Oポートのドライバ（`ポート`）を導入
+      * SCを介してLED接続ピン（LED1 (ポート P62)とLED2 (ポート P63)）を設定
+        * 接続ピンの詳細はボードのユーザーズマニュアルを参照
+        * I/Oポートのドライバ（`ポート`）を導入
         * SCの`コンポーネント`タブ - `ポート`ドライバの詳細設定にて、`PORT6`にチェックを付ける
         * `PORT6`タブで`P62`と`P63`それぞれを`出力`に設定
         * SCの`コードの生成`を実行
