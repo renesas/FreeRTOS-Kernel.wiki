@@ -30,6 +30,7 @@
 | FreeRTOS | V11.1.0<br>([Blinkyデモ](https://www.renesas.com/ja/document/scd/rl78g14-rl78g23-freertos-blinky-demo-sample-code) (R20AN0819JJ0100) から入手) |
 | システムタイマ | <ul><li>TML32 (32ビット・インターバル・タイマ)<ul><li>16ビット・カウンタ・モード</li><li>クロックソース: f<sub>IHP</sub> 48 MHz</li></ul></li><li>Tick周波数: 1 tick/ ms</li></ul> |
 | [FreeRTOS メモリ割り当て実装](https://www.freertos.org/Documentation/02-Kernel/02-Kernel-features/09-Memory-management/01-Memory-management) | heap_4 |
+| ユーザーアプリケーション | <ul><li>Blinkyデモを流用<ul><li>1 秒間隔でLED1 を点滅</li><li>2 秒間隔でLED2 を点滅</li></ul></li></ul> |
 
 ✅ **Note**:
 
@@ -96,9 +97,8 @@
       `プロジェクト・エクスプローラー`内のプロジェクトを右クリックし、`プロパティ` - `C/C++ ビルド` - `設定` - `ツール設定`タブ - `Compiler` - `ソース` - `インクルード・ファイルを検索するフォルダ`に以下のファイルパスを追加してください。
        * `"${workspace_loc:/${ProjName}/src/kernel/portable/Renesas/RL78}"`
 
-   1. ソフトウェア割り込み（`BRK`命令実行によって発生するベクタ割り込み）の割り込みハンドラを設定します。  
-      "<プロジェクト名>/src/kernel/portable/Renesas/RL78/portasm.asm"内の下記コードは、`_vPortYield`をソフトウェア割り込みの割り込みハンドラとして指定することを意図しています。  
-      デバイスのソフトウェア割り込みのベクタテーブル番号をハードウェアマニュアルで確認し、必要に応じて正しいベクタテーブル番号に変更してください。  
+   1. ソフトウェア割り込み（`BRK`命令実行によって発生するベクタ割り込み）の割り込みハンドラを確認します。  
+      "<プロジェクト名>/src/kernel/portable/Renesas/RL78/portasm.asm"内の`_vPortYield`のベクタテーブル番号が`0x7E`であることを確認してください。（RL78/G23とRL78/G24のソフトウェア割り込みのベクタテーブル番号は両方とも`0x7E`ですので、Blinkyデモからコピーしたportasm.asm の場合は変更不要です。）  
 
       ```C
       ;   /* brk */
@@ -106,7 +106,7 @@
       ```
 
       ✅ **Note**:  
-      RL78/G23とRL78/G24のソフトウェア割り込みのベクタテーブル番号は両方とも`0x7E`ですので、Blinkyデモからコピーしたportasm.asm の場合は変更不要です。
+      他のデバイスを使用する場合は、ソフトウェア割り込みのベクタテーブル番号をハードウェアマニュアルで確認し、必要に応じて変更してください。  
 
 1. システムタイマ設定
 
@@ -129,18 +129,19 @@
       1. SCの`コンポーネント`タブ - `コンポーネントを追加`を実行し、ソフトウェアコンポーネントの選択画面を開きます。  
          <a href="data/images/rl78g24_timer_driver_addition_component_view_ja.png" target="_blank"><img src="data/images/rl78g24_timer_driver_addition_component_view_ja.png" height="240px"></a>
 
-      1. 導入する周辺タイマのドライバ（本手順で例示する[動作環境](#動作環境)の場合、`インターバル・タイマ`）を選択し`次へ`を実行したのち、  
-         具体的な周辺タイマを選択し、`終了`を実行します。  
+      1. コンポーネントの種類として`インターバル・タイマ`を選択し`次へ`を実行します。  
+         次に、`ITL000_ITL001`を選択し`終了`を実行します。  
          <a href="data/images/rl78g24_timer_driver_addition_component_selection_1_ja.png" target="_blank"><img src="data/images/rl78g24_timer_driver_addition_component_selection_1_ja.png" height="240px"></a>
          <a href="data/images/rl78g24_timer_driver_addition_component_selection_2_ja.png" target="_blank"><img src="data/images/rl78g24_timer_driver_addition_component_selection_2_ja.png" height="240px"></a>
 
-      1. 先ほど導入した周辺タイマ（`コンポーネント`タブ内の左ペインに表示）を選択し、周辺タイマの詳細を設定します。  
-         使用するTick周波数に合わせて、周辺タイマの割り込み頻度（下図では`インターバル時間`設定）を調節してください。Tick周波数を1 tick/ msに指定する場合、割り込み頻度は1 回/ ms (1000 Hz)です。  
+      1. 先ほど導入した`ITL000_ITL001`（`コンポーネント`タブ内の左ペインに表示）を選択し、`インターバル時間`を`1` `ms`に設定してください。  
+
+         ✅ **Note**:  
+         他のTick周波数を使用する場合は、Tick周波数に合わせてインターバル時間を調節してください。
          <a href="data/images/rl78g24_timer_driver_addition_detail_settings_ja.png" target="_blank"><img src="data/images/rl78g24_timer_driver_addition_detail_settings_ja.png" height="240px"></a>
 
-   1. システムタイマ用の割り込みハンドラを設定します。  
-      "<プロジェクト名>/src/kernel/portable/Renesas/RL78/portasm.asm"内の下記コードは、システムタイマに使用する周辺タイマ割り込みの割り込みハンドラとして`_vPortTickISR`を指定することを意図しています。  
-      周辺タイマの割り込みのベクタテーブル番号をハードウェアマニュアルで確認し、必要に応じて正しいベクタテーブル番号に変更してください。  
+   1. システムタイマ用の割り込みハンドラを確認します。  
+      "<プロジェクト名>/src/kernel/portable/Renesas/RL78/portasm.asm"内の`_vPortTickISR`のベクタテーブル番号が`0x38`であることを確認してください。（[動作環境](#動作環境)で使用するシステムタイマ（`ITL000_ITL001`）の割り込みのベクタテーブル番号は`0x38`ですので、Blinkyデモからコピーしたportasm.asm の場合は変更不要です。）  
 
       ```C
       ;   /* 32bit interval timer */
@@ -148,13 +149,16 @@
       ```
 
       ✅ **Note**:  
-      この手順で例示する周辺タイマ（[動作環境](#動作環境)を参照）の割り込みのベクタテーブル番号は`0x38`ですので、Blinkyデモからコピーしたportasm.asm の場合は変更不要です。
+      他のデバイスや周辺タイマを使用する場合は、周辺タイマの割り込みのベクタテーブル番号をハードウェアマニュアルで確認し、必要に応じて変更してください。
 
    1. コード生成モジュールに含まれるデフォルトの割り込みハンドラをビルド対象から外します。  
 
       1. SCを開き（`プロジェクト・エクスプローラー`内の"<プロジェクト名>.scfg"をダブルクリックします）、`コードの生成`を実行します。この操作により、コード生成モジュールに含まれるデフォルトの割り込みハンドラのコードが自動生成されます。
 
-      1. `プロジェクト・エクスプローラー`内の"<プロジェクト名>/src/smc_gen/general/r_cg_<モジュール名>_common_user.c"ファイルを右クリックし、`プロパティ` - `C/C++ ビルド` - `設定` - `ビルドからリソースを除外`のチェックを付けてください。
+      1. `プロジェクト・エクスプローラー`内の"<プロジェクト名>/src/smc_gen/general/r_cg_itl_common_user.c"ファイルを右クリックし、`プロパティ` - `C/C++ ビルド` - `設定` - `ビルドからリソースを除外`のチェックを付けてください。
+
+         ✅ **Note**:  
+         他のデバイスや周辺タイマを使用する場合は、デフォルトの割り込みハンドラが実装されたファイルが異なります。
 
 1. FreeRTOS関連アプリケーションの実装
 
@@ -184,21 +188,20 @@
          `プロジェクト・エクスプローラー`内のプロジェクトを右クリックし、`プロパティ` - `C/C++ ビルド` - `設定` - `ツール設定`タブ - `Compiler` - `ソース` - `インクルード・ファイルを検索するフォルダ`に以下のファイルパスを追加してください。
          * `"${workspace_loc:/${ProjName}/src/application/startup}"`
 
-      1. フック関数を必要に応じて変更してください。  
-         "src/application/startup"配下のフック関数（`vApplicationIdleHook()`など）はBlinkyデモの動作環境を前提として実装されています。ユーザーのシステム要件や使用する周辺タイマに合わせて修正してください。
+      1. Blinkyデモ（RL78/G23向け）からコピーしたフック関数ファイルを、[動作環境](#動作環境)に合わせて変更します。  
+         具体的には以下の2点を変更してください。
+         * `vApplicationSetupTimerInterrupt()`（`freertos_user.c`内）: `R_Config_ITL_Start()` の代わりに、 `R_Config_ITL000_ITL001_Start()` の呼び出しに変更してください。
+         * `vApplicationTickHook()`（`freertos_start.c`内）: 関数本体に `ITLS0 = 0U;` を追加してください。タイマ割り込みごとに割り込み要求信号（INTITL）をLowに設定するためです（詳細はハードウェアマニュアルを参照）。
 
          ✅ **Note**:  
-         **システムタイマ用の周辺タイマに依存する `vApplicationSetupTimerInterrupt()` と `vApplicationTickHook()`** に注意してください。  
-         本手順で例示する[動作環境](#動作環境)の場合、Blinkyデモ（RL78/G23向け）から以下の変更が必要です。
-         * `vApplicationSetupTimerInterrupt()` 内の `R_Config_ITL_Start()` 呼び出しを、[動作環境](#動作環境)向けの `R_Config_ITL000_ITL001_Start()` 呼び出しに変更
-         * `vApplicationTickHook()` 内に `ITLS0 = 0U;` を追加し、タイマ割り込みごとに割り込み要求信号（INTITL）をLowに設定（詳細はハードウェアマニュアルを参照）
+         他のデバイスや周辺タイマを使用する場合やユーザーのシステム要件に応じて、フック関数を修正してください。
 
       1. カーネル起動処理を実装します。  
          "src/application/startup/freertos_user.c"内の `Processing_Before_Start_Kernel()` を呼び出した後に `vTaskStartScheduler()` を呼び出すように、`main()` を変更してください。  
-         `Processing_Before_Start_Kernel()`は、カーネルのスケジューラを開始する前にRTOSオブジェクトを生成する目的で用意しており、この関数の実装や呼び出しは任意です。
+         Blinkyデモからコピーした `Processing_Before_Start_Kernel()` は `main_task()` をエントリ関数とするタスクを生成します。そのまま流用する場合は、`main_task()` もユーザーアプリケーションに追加実装してください。
 
          ✅ **Note**:  
-         Blinkyデモからコピーした`Processing_Before_Start_Kernel()`は、`main_task()`をエントリ関数とするタスクを生成します。そのまま流用する場合は、`main_task()`もユーザーアプリケーションに追加実装してください。  
+         `Processing_Before_Start_Kernel()` は、カーネルのスケジューラを開始する前にRTOSオブジェクトを生成する目的で用意されています。この関数の実装や呼び出しは任意であり、ユーザーのシステム要件に応じて変更できます。
 
    1. BSP SISモジュールをFreeRTOSと連携します。  
 
@@ -210,26 +213,33 @@
 
 1. ユーザーアプリケーションの実装
 
-   1. ユーザーのシステム要件に応じて、タスクや周辺ドライバ、割り込みハンドラを実装します。  
-      SCを介してRenesas製の周辺ドライバを追加できるため、必要に応じてご利用ください。
+   1. Blinkyデモに同梱されたユーザーアプリケーションのディレクトリをプロジェクトにコピーしてください。
+      * From [Blinkyデモ]: r20an0819xx0100-rl78/RL78/rl78g23_fpb_blinky/src/application/app
+      * To [ユーザープロジェクト]: src/application/app
+
+   1. ユーザーアプリケーションのインクルードパスを設定します。  
+      `プロジェクト・エクスプローラー`内のプロジェクトを右クリックし、`プロパティ` - `C/C++ ビルド` - `設定` - `ツール設定`タブ - `Compiler` - `ソース` - `インクルード・ファイルを検索するフォルダ`に以下のファイルパスを追加してください。
+      * `"${workspace_loc:/${ProjName}/src/application/app}"`
+
+   1. SCを介してLED接続ピン（LED1 (ポート P62)とLED2 (ポート P63)）を設定します。  
+      接続ピンの詳細はボードのユーザーズマニュアルを参照してください。
+
+      1. I/Oポートのドライバ（`ポート`）を導入します。
+
+      1. SCの`コンポーネント`タブ - `ポート`ドライバの詳細設定にて、`PORT6`にチェックを付けます。
+
+      1. `PORT6`タブで`P62`と`P63`それぞれを`出力`に設定します。
+
+      1. SCの`コードの生成`を実行します。
+
+   1. "src/<プロジェクト名>.c"を削除します。  
+      "src/application/app/main.c"に存在する`main()`との重複を解消するためです。
 
    1. SCを開き（`プロジェクト・エクスプローラー`内の"<プロジェクト名>.scfg"をダブルクリックします）、`コードの生成`を実行します。  
       これにより、SC上で設定したコード生成モジュール（CGモジュール及びSISモジュール）のソースコードが自動生成されます。
 
-      ✅ **Note**:  
-      本手順で例示する[動作環境](#動作環境)にBlinkyデモ（RL78/G23向け）のユーザーアプリケーションを流用する場合、以下の変更が必要です。  
-      * Blinkyデモに同梱されたユーザーアプリケーションのディレクトリをプロジェクトにコピー
-        * From [Blinkyデモ]: r20an0819xx0100-rl78/RL78/rl78g23_fpb_blinky/src/application/app
-        * To [ユーザープロジェクト]: src/application/app
-      * ユーザーアプリケーションのインクルードパスを設定
-        * `"${workspace_loc:/${ProjName}/src/application/app}"`
-      * SCを介してLED接続ピン（LED1 (ポート P62)とLED2 (ポート P63)）を設定
-        * 接続ピンの詳細はボードのユーザーズマニュアルを参照
-        * I/Oポートのドライバ（`ポート`）を導入
-        * SCの`コンポーネント`タブ - `ポート`ドライバの詳細設定にて、`PORT6`にチェックを付ける
-        * `PORT6`タブで`P62`と`P63`それぞれを`出力`に設定
-        * SCの`コードの生成`を実行
-      * "src/<プロジェクト名>.c"を削除（"src/application/app/main.c"に存在する`main()`の重複を解消するため）
+   ✅ **Note**:  
+   独自のユーザーアプリケーションを実装する場合は、タスク・周辺ドライバ・割り込みハンドラを実装してください。SCを介してRenesas製の周辺ドライバを追加できます。
 
 1. デバッグ設定
 
@@ -250,3 +260,6 @@
    1. `プロジェクト・エクスプローラー`内のプロジェクトを右クリックし、`プロジェクトのビルド`を実行してください。
 
    1. ビルド成功後、`実行`メニュー - `デバッグ`を選択してデバッガを起動し、プログラムを実行してください。
+
+   1. プログラムが正常に動作していることを確認します。  
+      Blinkyデモのユーザーアプリケーションを流用した場合、LED1とLED2が交互に点滅します。
