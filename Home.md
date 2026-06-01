@@ -16,18 +16,6 @@ Open Source Software [FreeRTOS](https://www.freertos.org/) is a class of RTOS de
 
 This repository manages and releases the source files for FreeRTOS for RX and RL78 family. This wiki provides information about FreeRTOS for them.
 
-### Table of contents
-
-1. [About the product](About-the-product.md)
-1. [How to use the product](How-to-use-the-product.md)
-   1. [How to use RX FreeRTOS](How-to-use-RX-FreeRTOS.md)
-   1. [How to use RL78 FreeRTOS (with BSP SIS)](How-to-use-RL78-FreeRTOS-(with-BSP-SIS).md)
-   1. [How to use RL78 FreeRTOS (without BSP SIS)](How-to-use-RL78-FreeRTOS-(without-BSP-SIS).md)
-1. [Technical Notes of FreeRTOS Kernel](Technical-Notes-of-FreeRTOS-Kernel.md)
-1. [FAQ](FAQ.md)
-1. [Troubleshooting](Troubleshooting.md)
-1. [Supplementary information](Supplementary-information.md)
-
 ### Abbreviations
 
 This wiki uses the following abbreviations.
