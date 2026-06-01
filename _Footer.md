@@ -1,3 +1,3 @@
 # FreeRTOS-Kernel wiki
 
-Return to [[Home]] / [[ホーム]] に戻る
+Return to [Home](Home.md) / [ホーム](ホーム.md) に戻る

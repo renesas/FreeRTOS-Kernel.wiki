@@ -2,7 +2,7 @@
 
 Welcome to the FreeRTOS-Kernel for Renesas wiki!
 
-* The Japanese page is here: [[ホーム]]
+* The Japanese page is here: [ホーム](ホーム.md)
 
 ---
 
@@ -18,15 +18,15 @@ This repository manages and releases the source files for FreeRTOS for RX and RL
 
 ### Table of contents
 
-1. [[About the product]]
-1. [[How to use the product]]
-   1. [[How to use RX FreeRTOS]]
-   1. [[How to use RL78 FreeRTOS (with BSP SIS)]]
-   1. [[How to use RL78 FreeRTOS (without BSP SIS)]]
-1. [[Technical Notes of FreeRTOS Kernel]]
-1. [[FAQ]]
-1. [[Troubleshooting]]
-1. [[Supplementary information]]
+1. [About the product](About-the-product.md)
+1. [How to use the product](How-to-use-the-product.md)
+   1. [How to use RX FreeRTOS](How-to-use-RX-FreeRTOS.md)
+   1. [How to use RL78 FreeRTOS (with BSP SIS)](How-to-use-RL78-FreeRTOS-(with-BSP-SIS).md)
+   1. [How to use RL78 FreeRTOS (without BSP SIS)](How-to-use-RL78-FreeRTOS-(without-BSP-SIS).md)
+1. [Technical Notes of FreeRTOS Kernel](Technical-Notes-of-FreeRTOS-Kernel.md)
+1. [FAQ](FAQ.md)
+1. [Troubleshooting](Troubleshooting.md)
+1. [Supplementary information](Supplementary-information.md)
 
 ### Abbreviations
 

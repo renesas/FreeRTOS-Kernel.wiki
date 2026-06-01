@@ -1,7 +1,7 @@
 # Renesas/FreeRTOS-Kernel wiki
 
-* Return to [[Home]] / [[ホーム]] に戻る
-* The English page is here: [[Technical notes of FreeRTOS Kernel]]
+* Return to [Home](Home.md) / [ホーム](ホーム.md) に戻る
+* The English page is here: [Technical notes of FreeRTOS Kernel](Technical-Notes-of-FreeRTOS-Kernel.md)
 
 **Now under construction.**
 
@@ -10,12 +10,12 @@
 ## Porting層
 
 [porting層](https://github.com/renesas/FreeRTOS-Kernel/tree/master/portable/Renesas)は複数のフォルダに分かれて存在しており、それぞれのフォルダには特定のデバイス向けのコードが含まれています。各デバイスの特徴に応じて適切なフォルダを選択する必要があります。  
-フォルダ名から判断すると、選択すべきフォルダはMCU SeriesとCPUコアの組み合わせ条件で決定されるように見えます。しかし、同じMCU Seriesのデバイス同士は同じCPUコアとは限らないため、必ずしもこの条件だけで選択すべきフォルダは決定されません。実際には、デバイスのCPUコアや関連ハードウェア、ソフトウェア命令に対応した実装をもつporting層のフォルダを選択します。詳細は[[製品について]]をご確認ください。
+フォルダ名から判断すると、選択すべきフォルダはMCU SeriesとCPUコアの組み合わせ条件で決定されるように見えます。しかし、同じMCU Seriesのデバイス同士は同じCPUコアとは限らないため、必ずしもこの条件だけで選択すべきフォルダは決定されません。実際には、デバイスのCPUコアや関連ハードウェア、ソフトウェア命令に対応した実装をもつporting層のフォルダを選択します。詳細は[製品について](製品について.md)をご確認ください。
 
 ## コンフィグ
 
 FreeRTOSConfig.h にFreeRTOSの動作を制御する設定マクロを定義します。  
-また、PG機能を用いて作成したプロジェクトでは、SCのGUIを使ってこれらのFreeRTOS設定マクロを設定できます。詳細は[[How-to-use-the-product]]を参照してください。
+また、PG機能を用いて作成したプロジェクトでは、SCのGUIを使ってこれらのFreeRTOS設定マクロを設定できます。詳細は[製品の使用方法](製品の使用方法.md)を参照してください。
 
 ### FreeRTOSのコンフィグ
 

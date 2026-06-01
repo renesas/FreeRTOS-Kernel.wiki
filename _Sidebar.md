@@ -2,17 +2,17 @@
 
 ## Table of contents (English/Japanese)
 
-[[Home]]/[[ホーム]]
+[Home](Home.md)/[ホーム](ホーム.md)
 
-1. [[About the product]]/[[製品について]]
-1. [[How to use the product]]/[[製品の使用方法]]
-   1. [[How to use RX FreeRTOS]]/[[RX FreeRTOSの使用方法]]
-   1. [[How to use RL78 FreeRTOS (with BSP SIS)]]/[[RL78 FreeRTOSの使用方法 (BSP SIS対応版)]]
-   1. [[How to use RL78 FreeRTOS (without BSP SIS)]]/[[RL78 FreeRTOSの使用方法 (BSP SIS非対応版)]]
-1. [[Technical Notes of FreeRTOS Kernel]]/[[Kernelの技術説明]]
-1. [[FAQ]]/[[よくある質問]]
-1. [[Troubleshooting]]/[[トラブルシューティング]]
-1. [[Supplementary information]]/[[補足情報]]
+1. [About the product](About-the-product.md)/[製品について](製品について.md)
+1. [How to use the product](How-to-use-the-product.md)/[製品の使用方法](製品の使用方法.md)
+   1. [How to use RX FreeRTOS](How-to-use-RX-FreeRTOS.md)/[RX FreeRTOSの使用方法](RX-FreeRTOSの使用方法.md)
+   1. [How to use RL78 FreeRTOS (with BSP SIS)](How-to-use-RL78-FreeRTOS-(with-BSP-SIS).md)/[RL78 FreeRTOSの使用方法 (BSP SIS対応版)](RL78-FreeRTOSの使用方法-(BSP-SIS対応版).md)
+   1. [How to use RL78 FreeRTOS (without BSP SIS)](How-to-use-RL78-FreeRTOS-(without-BSP-SIS).md)/[RL78 FreeRTOSの使用方法 (BSP SIS非対応版)](RL78-FreeRTOSの使用方法-(BSP-SIS非対応版).md)
+1. [Technical Notes of FreeRTOS Kernel](Technical-Notes-of-FreeRTOS-Kernel.md)/[Kernelの技術説明](Kernelの技術説明.md)
+1. [FAQ](FAQ.md)/[よくある質問](よくある質問.md)
+1. [Troubleshooting](Troubleshooting.md)/[トラブルシューティング](トラブルシューティング.md)
+1. [Supplementary information](Supplementary-information.md)/[補足情報](補足情報.md)
 
 ### Abbreviations
 
