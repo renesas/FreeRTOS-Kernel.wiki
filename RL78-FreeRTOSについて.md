@@ -75,8 +75,8 @@ BSP SISモジュール対応有無に応じて、参照すべきプロジェク�
   例えば、 `void *` 型の引数は常に `near` ポインタですので、 `xTaskCreate()` では以下の現象が発生します。
   * 現象: `xTaskCreate()` 側の `pvParameters` 引数に指定した値は、タスクエントリ関数側の `pvParameters` 引数をタスク内で 4 バイト整数にキャストした値と一致しません。
   * 原因: CC-RL におけるメモリ配置の仕様に基づき、
-    * FreeRTOS API の引数 (RAM データ)は `__far` キーワードで明示的に指定されていないので、`void*` 型のようなポインタ引数は常に `near` ポインタであるから。
-    * near ポインタのサイズを 2 byte から 4 byte に拡張すると、下位から 3 byte 目は `0x0f` になるから。
+    * FreeRTOS API の引数は `__far` キーワードで明示的に指定されていないので、`void*` 型の引数は常に `near` ポインタ（2 byte）として扱われます。
+    * near ポインタのサイズを 2 byte から 4 byte に拡張すると、下位から 3 byte 目は `0x0f` になります。
     * 仕様の詳細は[CC-RL のユーザーズマニュアル](https://www.renesas.com/document/mat/cc-rl-compiler-users-manual) の以下の項目を参照してください。
       * 「near，far との関係」章
       * 「データの内部表現と領域」章
