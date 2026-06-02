@@ -5,9 +5,7 @@
 
 ---
 
-## RX FreeRTOS
-
-### Supported device (RX FreeRTOS)
+## Supported device (RX FreeRTOS)
 
 The devices supported by RX FreeRTOS and their corresponding porting layer folders are summarized in the table below. You can determine the appropriate porting layer based on the combination of the device and compiler combination.  
 In the “RX MCU Group” column, 🔵 indicates devices that support the PG feature, while 🔴 indicates devices that do not support the PG feature. The devices that do not support the PG feature are not covered by technical support through [Renesas Technical Support](Home.md#renesas-support) “Support Tickets”.
@@ -93,8 +91,7 @@ In the “RX MCU Group” column, 🔵 indicates devices that support the PG fea
   </tbody>
 </table>
 
-### Limitation (RX FreeRTOS)
+## Limitation (RX FreeRTOS)
 
 * Do not switch the stack to the USP during interrupt processing.
 * Always operate in supervisor mode with respect to the processor mode.
-

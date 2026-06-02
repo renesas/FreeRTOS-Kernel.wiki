@@ -70,7 +70,7 @@ You can access the following link for FreeRTOS official support window.
 
 ### Renesas products
 
-* FreeRTOS (with IoT libraries): A collection of demos for IoT device development using the AWS cloud. It consists of [FreeRTOS LTS  libraries](https://www.freertos.org/Documentation/03-Libraries/01-Library-overview/03-LTS-libraries/01-LTS-libraries).
+* FreeRTOS (with IoT libraries): A collection of demos for IoT device development using the AWS cloud. It consists of [FreeRTOS LTS libraries](https://www.freertos.org/Documentation/03-Libraries/01-Library-overview/03-LTS-libraries/01-LTS-libraries).
   * [iot-reference-rx](https://github.com/renesas/iot-reference-rx)
   * [iot-reference-rl78](https://github.com/renesas/iot-reference-rl78)
 * [rx72n-envision-kit](https://github.com/renesas/rx72n-envision-kit/wiki): A collection of demos and tips for the [RX72N Envision Kit](https://www.renesas.com/en/design-resources/boards-kits/rx72n-envision-kit) board.

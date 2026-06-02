@@ -25,7 +25,7 @@
 
 ### Abbreviations
 
-[Abbreviations](Home/#Abbreviations)/[略語](ホーム/#略語)
+[Abbreviations](Home.md#abbreviations)/[略語](ホーム.md#略語)
 
 ---
 

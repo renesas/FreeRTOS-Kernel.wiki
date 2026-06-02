@@ -67,17 +67,17 @@ BSP SISモジュール対応有無に応じて、参照すべきプロジェク�
 
 * レジスタ・バンク（RL78 デバイスの汎用レジスタに割り当てられたメモリ空間）の切り替えに対応していません。
 * 割り込みネスト（[interrupt nesting](https://www.freertos.org/Documentation/02-Kernel/03-Supported-devices/02-Customization)）に対応していません。
-* タスクスイッチ要求はソフトウェア割り込みによって実現されているため、**タスクスイッチ処理はタスクスイッチ要求後に即座に実行される仕様**です。そのため、ユーザアプリケーションでは以下の制限があります。
+* タスクスイッチ要求はソフトウェア割り込みによって実現されているため、**タスクスイッチ処理はタスクスイッチ要求後に即座に実行される仕様**です。そのため、ユーザーアプリケーションでは以下の制限があります。
   * ISR 内では、ISR の最後の処理でタスクスイッチを要求（`portYIELD_FROM_ISR` マクロを実行）してください。  
     この仕様制限の詳細は、GitHub の[Issue チケット#21](https://github.com/renesas/FreeRTOS-Kernel/issues/21#issuecomment-3684712111)を参照してください。
   * クリティカルセクション内でタスクスイッチを要求しないでください。
-* CC-RL コンパイラにて **`near` ポインタを 4 バイト整数として扱う場合**のユーザアプリケーション実装に注意してください。  
+* CC-RL コンパイラにて **`near` ポインタを 4 バイト整数として扱う場合**のユーザーアプリケーション実装に注意してください。  
   例えば、 `void *` 型の引数は常に `near` ポインタですので、 `xTaskCreate()` では以下の現象が発生します。
   * 現象: `xTaskCreate()` 側の `pvParameters` 引数に指定した値は、タスクエントリ関数側の `pvParameters` 引数をタスク内で 4 バイト整数にキャストした値と一致しません。
   * 原因: CC-RL におけるメモリ配置の仕様に基づき、
     * FreeRTOS API の引数 (RAM データ)は `__far` キーワードで明示的に指定されていないので、`void*` 型のようなポインタ引数は常に `near` ポインタであるから。
     * near ポインタのサイズを 2 byte から 4 byte に拡張すると、下位から 3 byte 目は `0x0f` になるから。
-    * 仕様の詳細は[CC-RL のユーザズマニュアル](https://www.renesas.com/document/mat/cc-rl-compiler-users-manual) の以下の項目を参照してください。
+    * 仕様の詳細は[CC-RL のユーザーズマニュアル](https://www.renesas.com/document/mat/cc-rl-compiler-users-manual) の以下の項目を参照してください。
       * 「near，far との関係」章
       * 「データの内部表現と領域」章
       * 「メモリ配置領域指定（__near/__far）」項
