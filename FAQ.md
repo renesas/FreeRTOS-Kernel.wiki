@@ -5,6 +5,8 @@
 
 **Now under construction.**
 
+> This page describes information for RX FreeRTOS.
+
 ---
 
 ## FAQ
