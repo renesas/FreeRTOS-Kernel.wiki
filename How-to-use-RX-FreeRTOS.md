@@ -7,29 +7,29 @@
 
 ## Introduction
 
-* This page shows how to develop **FreeRTOS (Kernel only)** projects for RX family devices in e² studio.
-* e² studio is an Eclipse-based integrated development environment (IDE) for Renesas MCUs.  
-  FreeRTOS (Kernel only) projects can be created using e² studio's “Create New Project” <sup>(referred as ProjectGeneration (**PG**) henceforth)</sup> feature.  
+* This page shows how to develop **FreeRTOS (Kernel only)** projects for RX family devices in e<sup>2</sup> studio.
+* e<sup>2</sup> studio is an Eclipse-based integrated development environment (IDE) for Renesas MCUs.  
+  FreeRTOS (Kernel only) projects can be created using e<sup>2</sup> studio's “Create New Project” <sup>(referred as ProjectGeneration (**PG**) henceforth)</sup> feature.  
 
-Please visit the [Renesas website](https://www.renesas.com/en/software-tool/e-studio) to download the latest e² studio.
+Please visit the [Renesas website](https://www.renesas.com/en/software-tool/e-studio) to download the latest e<sup>2</sup> studio.
 
 ### Confirmed Operation Environment
 
 | Item                               | Contents                                |
 |------------------------------------|-----------------------------------------|
-| Integrated development environment | e2 studio 2024-07                       |
+| Integrated development environment | e<sup>2</sup> studio 2024-07            |
 | C compiler                         | CC-RX V3.06.00 <br> GCC-RX 8.3.0.202311 |
 
-## Create FreeRTOS (Kernel only) project in e² studio
+## Create FreeRTOS (Kernel only) project in e<sup>2</sup> studio
 
-1. Launch e² studio from the start menu and specify the workspace location.  
+1. Launch e<sup>2</sup> studio from the start menu and specify the workspace location.  
    ![image](https://github.com/user-attachments/assets/5bc1a2c0-280d-45b6-a021-5b0166cb7d42)
 
    * _(Note1: If you checked "Use this as the default and do not ask again" previously, this window will not appear.)_  
-   * _(Note2: Due to the limitation of e² studio, the full pathname of your workspace location must not exceed 35 characters.  
+   * _(Note2: Due to the limitation of e<sup>2</sup> studio, the full pathname of your workspace location must not exceed 35 characters.  
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; If the pathname exceeds 35 characters, build error will occur when building the project.)_
 
-2. From e² studio menu, select `File` > `New` > `Renesas C/C++ Project` > `Renesas RX`.  
+2. From e<sup>2</sup> studio menu, select `File` > `New` > `Renesas C/C++ Project` > `Renesas RX`.  
    ![image](https://github.com/user-attachments/assets/5fe8ab90-f606-4e39-b317-ae10afbdf3a0)
 
 3. Select the preferred compiler and click Next.

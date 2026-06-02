@@ -44,7 +44,7 @@
 
 1. Bare-metalプロジェクト作成
 
-   1. e2 studioを起動後、`ファイル`メニュー - `新規` - `Renesas C/C++ Project` - `Renesas RL78`を実行し、新規プロジェクト作成ウィザードを開いてください。
+   1. e<sup>2</sup> studioを起動後、`ファイル`メニュー - `新規` - `Renesas C/C++ Project` - `Renesas RL78`を実行し、新規プロジェクト作成ウィザードを開いてください。
 
    1. `Renesas CC-RL C/C++ Executable Project` - `<プロジェクト名>`入力の後、使用する`Target Board`と`ターゲット・デバイス`を選択してください。  
       <a href="data/images/rl78g24_new_project_board_device_selection_ja.png" target="_blank"><img src="data/images/rl78g24_new_project_board_device_selection_ja.png" height="240px"></a>
@@ -245,7 +245,7 @@
 
    本手順で例示するデバッグの仕様は[開発環境](#開発環境)を参照してください。
 
-   1. ボードとデバッガを接続します（COMポートデバッグの場合は、ボードをe2 studioを起動しているWindows PCにUSBシリアル接続してください）。
+   1. ボードとデバッガを接続します（COMポートデバッグの場合は、ボードをe<sup>2</sup> studioを起動しているWindows PCにUSBシリアル接続してください）。
 
    1. `実行`メニュー - `デバッグの構成`を実行します。
 

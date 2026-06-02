@@ -28,7 +28,7 @@ This wiki uses the following abbreviations.
 | IoT-Ref | FreeRTOS (with IoT libraries) |
 | IPL | Processor interrupt priority level |
 | OSS | Open source software |
-| PG feature | The project generation feature on e2 studio |
+| PG feature | The project generation feature on e<sup>2</sup> studio |
 | RTOS | Real-time operating system |
 | RL78 FreeRTOS | FreeRTOS for RL78 family |
 | RX FreeRTOS | FreeRTOS for RX family |

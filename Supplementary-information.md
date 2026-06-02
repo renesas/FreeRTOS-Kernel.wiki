@@ -12,8 +12,8 @@ This page provides supplementary information and tips about tools that work with
 ### Reference
 
 * Official web page: [Smart Configurator](https://www.renesas.com/en/software-tool/smart-configurator)
-* Manual: e2 studio help page  
-  Menu bar [Help] - [Help Contents] - [e2 studio User Guide] - [Building Projects] - [Smart Configurator]
+* Manual: e<sup>2</sup> studio help page  
+  Menu bar [Help] - [Help Contents] - [e<sup>2</sup> studio User Guide] - [Building Projects] - [Smart Configurator]
   * **SC feature manual for FreeRTOS**: In the above [Smart Configurator] - [RTOS] - [FreeRTOS]
 
 ### SC's code generation feature
@@ -32,7 +32,7 @@ For this reason, if you want to permanently change settings managed by SC manual
 
 1. Remove the definition of the configuration macro you want to change from `FreeRTOSConfig.h`.
 2. Define the target macro and its value in the compiler options.  
-   It is convenient to configure this from the build options screen in e2 studio.
+   It is convenient to configure this from the build options screen in e<sup>2</sup> studio.
 
 * Example compiler options
   * CC-RX: `-define=<macro_name>[=<string>]`
