@@ -7,7 +7,7 @@
 
 ## サポートデバイス (RL78 FreeRTOS)
 
-RL78 FreeRTOSがサポートするデバイスの一覧、および、選択すべきporting層のフォルダを下表にまとめます。また、各デバイスのBSP SISモジュール対応状況、および、プロジェクト作成手順へのリンクも表中に示します。  
+RL78 FreeRTOSがサポートするデバイスの一覧、および、選択すべきporting層のフォルダを下表にまとめます。また、各デバイスのBSP SISモジュール対応状況、および、プロジェクト作成方法へのリンクも表中に示します。  
 「RL78 MCU Group」列について、RAM ⚠️xx KB以上を搭載しているデバイスを掲載しています。そのうち、🔵は動作確認済みのデバイスを、🔴は動作未確認のデバイスを表します。動作未確認のデバイスは、[Renesas技術サポート](ホーム.md#renesas-サポート)の「サポートチケット」による技術サポート対象外です。
 
 <table>
@@ -17,7 +17,7 @@ RL78 FreeRTOSがサポートするデバイスの一覧、および、選択す�
       <th style="text-align: center;" colspan="2">RL78 Device</th>
       <th style="text-align: center;">Porting Layer</th>
       <th style="text-align: center;" rowspan="2">BSP SIS対応</th>
-      <th style="text-align: center;" rowspan="2">プロジェクト作成手順</th>
+      <th style="text-align: center;" rowspan="2">プロジェクト作成方法</th>
     </tr>
     <tr>
       <th style="text-align: center;">MCU Group</th>
@@ -32,7 +32,7 @@ RL78 FreeRTOSがサポートするデバイスの一覧、および、選択す�
       <td style="text-align: center;">RL78-S1</td>
       <td style="text-align: center;" rowspan="4">Renesas/RL78</td>
       <td style="text-align: center;">No</td>
-      <td style="text-align: center;" rowspan="3">[BSP SIS非対応版](RL78-FreeRTOSの使用方法-(BSP-SIS非対応版).md)</td>
+      <td style="text-align: center;" rowspan="3"><a href="RL78-FreeRTOSの作成方法-BSP-SIS非対応版.md">BSP SIS非対応版</a></td>
     </tr>
     <tr>
       <td style="text-align: left;">
@@ -56,7 +56,7 @@ RL78 FreeRTOSがサポートするデバイスの一覧、および、選択す�
         🔵RL78/G23<br>🔵RL78/G24
       </td>
       <td style="text-align: center;">Yes</td>
-      <td style="text-align: center;">[BSP SIS対応版](RL78-FreeRTOSの使用方法-(BSP-SIS対応版).md)</td>
+      <td style="text-align: center;"><a href="RL78-FreeRTOSの作成方法-BSP-SIS対応版.md">BSP SIS対応版</a></td>
     </tr>
   </tbody>
 </table>

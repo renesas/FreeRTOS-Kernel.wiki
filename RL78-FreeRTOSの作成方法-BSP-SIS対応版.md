@@ -1,7 +1,7 @@
 # Renesas/FreeRTOS-Kernel wiki
 
 * Return to [Home](Home.md) / [ホーム](ホーム.md) に戻る
-* The English page is here: [How to use RL78 FreeRTOS (with BSP SIS)](How-to-use-RL78-FreeRTOS-(with-BSP-SIS).md)
+* The English page is here: [How to create RL78 FreeRTOS project (with BSP SIS)](How-to-create-RL78-FreeRTOS-with-BSP-SIS.md)
 
 ***
 

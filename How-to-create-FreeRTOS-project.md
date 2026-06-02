@@ -1,7 +1,7 @@
 # Renesas/FreeRTOS-Kernel wiki
 
 * Return to [Home](Home.md) / [ホーム](ホーム.md) に戻る
-* The Japanese page is here: [製品の使用方法](製品の使用方法.md)
+* The Japanese page is here: [FreeRTOSプロジェクトの作成方法](FreeRTOSプロジェクトの作成方法.md)
 
 **Now under construction.**
 

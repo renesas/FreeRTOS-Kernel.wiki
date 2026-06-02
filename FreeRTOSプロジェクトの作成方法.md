@@ -1,13 +1,13 @@
 # Renesas/FreeRTOS-Kernel wiki
 
 * Return to [Home](Home.md) / [ホーム](ホーム.md) に戻る
-* The English page is here: [How to use the product](How-to-use-the-product.md)
+* The English page is here: [How to create FreeRTOS project](How-to-create-FreeRTOS-project.md)
 
 ---
 
 ## Introduction
 
-* このページでは、Renesas FreeRTOSの使用方法を概説します。
+* このページでは、Renesas FreeRTOSのプロジェクト作成方法を概説します。
 * Renesas FreeRTOSはe<sup>2</sup> studio上でFreeRTOSプロジェクトを作成して使用します。
   * e<sup>2</sup> studioはRenesas製MCU向けのEclipseベース統合開発環境 (IDE)です。
   * 最新のe<sup>2</sup> studioを入手するためには[RenesasのWebサイト](https://www.renesas.com/ja/software-tool/e-studio)にアクセスしてください。
@@ -58,7 +58,7 @@ FreeRTOSプロジェクトのPG機能に対応しているRXデバイスは、`C
 
 PG機能に対応していないRXデバイスは、`Create e2 studio project`手順から順に手動で実施する必要があります。
 
-手順の詳細は[How to use RX FreeRTOS](How-to-use-RX-FreeRTOS.md)を参照してください。
+手順の詳細は[How to create RX FreeRTOS project](How-to-create-RX-FreeRTOS.md)を参照してください。
 
 ### RL78 FreeRTOSプロジェクトの作成方法
 
@@ -69,5 +69,5 @@ RL78デバイスはFreeRTOSプロジェクトのPG機能に対応していませ
 上記以外のデバイス・ボードを使用する場合は、`Add FreeRTOS`手順でBlinkyデモのFreeRTOSファイルを流用します。そのため、**Blinkyデモを事前にダウンロードすることをおすすめします。**  
 手順の詳細は以下のページを参照してください。デバイスが**BSP SISモジュールに対応しているか否か**によって、e<sup>2</sup> studioのGUI（より正確には、利用できる"Coding Assistant settings"機能）が異なるため、手順を分けています。各デバイスのBSP SISモジュール対応有無については[RL78 FreeRTOSについて](RL78-FreeRTOSについて.md)を確認し、該当する作成方法を参照してください。
 
-* [BSP SISモジュール対応デバイスのプロジェクト作成方法](RL78-FreeRTOSの使用方法-(BSP-SIS対応版).md)
-* [BSP SISモジュール非対応デバイスのプロジェクト作成方法](RL78-FreeRTOSの使用方法-(BSP-SIS非対応版).md)
+* [BSP SISモジュール対応デバイスのプロジェクト作成方法](RL78-FreeRTOSの作成方法-BSP-SIS対応版.md)
+* [BSP SISモジュール非対応デバイスのプロジェクト作成方法](RL78-FreeRTOSの作成方法-BSP-SIS非対応版.md)
