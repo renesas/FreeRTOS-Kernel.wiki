@@ -17,6 +17,9 @@ Open Source Software [FreeRTOS](https://www.freertos.org/) is a class of RTOS de
 
 This repository manages and releases the source files for FreeRTOS for RX and RL78 family. This wiki provides information about FreeRTOS for them.
 
+✅ **Note**:  
+**The table of contents is located in the sidebar on the right side of the page.** The sidebar is displayed when the browser window is wide enough.
+
 ### Abbreviations
 
 This wiki uses the following abbreviations.
