@@ -7,7 +7,7 @@
 
 ## サポートMCU (RL78 FreeRTOS)
 
-RL78 FreeRTOSがサポートするMCUの一覧、および、選択すべきporting層のフォルダを下表にまとめます。また、各MCUのBSP SISモジュール対応状況、および、プロジェクト作成方法へのリンクも表中に示します。  
+RL78 FreeRTOSがサポートするMCUの一覧、および、選択すべきPorting層のフォルダを下表にまとめます。また、各MCUのBSP SISモジュール対応状況、および、プロジェクト作成方法へのリンクも表中に示します。  
 「MCU Group」列は、RAM 4KB 以上の動作確認済みのMCUを表します。（RL78 FreeRTOS KernelはROM 約8KB/RAM 約4KBを使用します。）動作未確認のMCUは、[Renesas技術サポート](ホーム.md#renesas-サポート)の「サポートチケット」による技術サポート対象外となっております。
 
 <table>

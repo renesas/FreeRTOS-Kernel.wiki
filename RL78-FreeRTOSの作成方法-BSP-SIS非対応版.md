@@ -92,7 +92,7 @@
          * heap_3.c
          * heap_5.c
 
-      1. 正しく設定できている場合、`プロジェクト・エクスプローラー`内のporting層は下図のようになります。  
+      1. 正しく設定できている場合、`プロジェクト・エクスプローラー`内のPorting層は下図のようになります。  
          <a href="data/images/rl78_porting_layer_settings_ja.png" target="_blank"><img src="data/images/rl78_porting_layer_settings_ja.png" height="240px"></a>
 
    1. CC-RL向けPorting層のインクルードパスを設定します。  
