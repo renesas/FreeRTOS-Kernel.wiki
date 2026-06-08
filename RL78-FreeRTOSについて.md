@@ -8,7 +8,7 @@
 ## サポートMCU (RL78 FreeRTOS)
 
 RL78 FreeRTOSがサポートするMCUの一覧、および、選択すべきporting層のフォルダを下表にまとめます。また、各MCUのBSP SISモジュール対応状況、および、プロジェクト作成方法へのリンクも表中に示します。  
-「RL78 MCU Group」列について、RAM ⚠️xx KB以上を搭載しているMCUを掲載しています。そのうち、🔵は動作確認済みのMCUを、🔴は動作未確認のMCUを表します。動作未確認のMCUは、[Renesas技術サポート](ホーム.md#renesas-サポート)の「サポートチケット」による技術サポート対象外です。
+「MCU Group」列は、RAM 4KB 以上の動作確認済みのMCUを表します。（RL78 FreeRTOS KernelはROM 約8KB/RAM 約4KBを使用します。）動作未確認のMCUは、[Renesas技術サポート](ホーム.md#renesas-サポート)の「サポートチケット」による技術サポート対象外となっております。
 
 <table>
   <colgroup><col><col><col><col><col></colgroup>
@@ -16,7 +16,6 @@ RL78 FreeRTOSがサポートするMCUの一覧、および、選択すべきport
     <tr>
       <th style="text-align: center;" colspan="2">RL78 MCU</th>
       <th style="text-align: center;">Porting Layer</th>
-      <th style="text-align: center;" rowspan="2">BSP SIS対応</th>
       <th style="text-align: center;" rowspan="2">プロジェクト作成方法</th>
     </tr>
     <tr>
@@ -26,36 +25,22 @@ RL78 FreeRTOSがサポートするMCUの一覧、および、選択すべきport
     </tr>
     <tr>
       <td style="text-align: left;">
-        🔴XXX<br>
-        🔵YYY
+        RL78/G13
       </td>
       <td style="text-align: center;">RL78-S1</td>
       <td style="text-align: center;" rowspan="4">Renesas/RL78</td>
-      <td style="text-align: center;">No</td>
-      <td style="text-align: center;" rowspan="3"><a href="RL78-FreeRTOSの作成方法-BSP-SIS非対応版.md">BSP SIS非対応版</a></td>
+      <td style="text-align: center;" rowspan="2"><a href="RL78-FreeRTOSの作成方法-BSP-SIS非対応版.md">BSP SIS非対応版</a></td>
     </tr>
     <tr>
       <td style="text-align: left;">
-        🔴XXX<br>
-        🔵YYY
-      </td>
-      <td style="text-align: center;">RL78-S2</td>
-      <td style="text-align: center;">No</td>
-    </tr>
-    <tr>
-      <td style="text-align: left;">
-        🔴XXX<br>🔵YYY<br>
-        🔵RL78/G14
+        RL78/G14
       </td>
       <td style="text-align: center;" rowspan="2">RL78-S3</td>
-      <td style="text-align: center;">No</td>
     </tr>
     <tr>
       <td style="text-align: left;">
-        🔴XXX<br>🔵YYY<br>
-        🔵RL78/G23<br>🔵RL78/G24
+        RL78/G23<br>RL78/G24
       </td>
-      <td style="text-align: center;">Yes</td>
       <td style="text-align: center;"><a href="RL78-FreeRTOSの作成方法-BSP-SIS対応版.md">BSP SIS対応版</a></td>
     </tr>
   </tbody>
