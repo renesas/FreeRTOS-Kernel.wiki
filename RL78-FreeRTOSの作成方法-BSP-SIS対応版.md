@@ -28,7 +28,7 @@
 | ---- | ---- |
 | メイン・システム・クロック | <ul><li>高速オンチップ・オシレータ</li><li>周波数: 48 MHz</li></ul> |
 | FreeRTOS | V11.1.0<br>([Blinkyデモ](https://www.renesas.com/ja/document/scd/rl78g14-rl78g23-freertos-blinky-demo-sample-code) (R20AN0819JJ0100) から入手) |
-| システムタイマ | <ul><li>32 ビット・インターバル・タイマ（TML32）<ul><li>16ビット・カウンタ・モード</li><li>クロックソース: f<sub>IHP</sub> 48 MHz</li></ul></li><li>RTOS tick周波数: 1 tick/ ms</li></ul> |
+| システムタイマ | <ul><li>32 ビット・インターバル・タイマ（TML32）<ul><li>16 ビット・カウンタ・モード</li><li>クロックソース: f<sub>IHP</sub> 48 MHz</li></ul></li><li>RTOS tick周波数: 1 tick/ ms</li></ul> |
 | [FreeRTOS メモリ割り当て実装](https://www.freertos.org/Documentation/02-Kernel/02-Kernel-features/09-Memory-management/01-Memory-management) | heap_4 |
 | ユーザーアプリケーション | <ul><li>Blinkyデモを流用<ul><li>1 秒間隔でLED1 を点滅</li><li>2 秒間隔でLED2 を点滅</li></ul></li></ul> |
 
@@ -129,9 +129,10 @@
       1. Smart Configuratorの`コンポーネント`タブ - `コンポーネントを追加`を実行し、ソフトウェアコンポーネントの選択画面を開きます。  
          <a href="data/images/rl78g24_timer_driver_addition_component_view_ja.png" target="_blank"><img src="data/images/rl78g24_timer_driver_addition_component_view_ja.png" height="240px"></a>
 
-      1. コンポーネントの種類として`インターバル・タイマ`を選択し`次へ`を実行します。  
-         次に、`ITL000_ITL001`を選択し`終了`を実行します。  
+      1. コンポーネントの種類として`インターバル・タイマ`を選択し、`次へ`を実行します。  
          <a href="data/images/rl78g24_timer_driver_addition_component_selection_1_ja.png" target="_blank"><img src="data/images/rl78g24_timer_driver_addition_component_selection_1_ja.png" height="240px"></a>
+
+      1. `動作`に`16 ビット・カウンタ・モード`を、`リソース`に`ITL000_ITL001`を選択し、`終了`を実行します。  
          <a href="data/images/rl78g24_timer_driver_addition_component_selection_2_ja.png" target="_blank"><img src="data/images/rl78g24_timer_driver_addition_component_selection_2_ja.png" height="240px"></a>
 
       1. 先ほど導入した`ITL000_ITL001`（`コンポーネント`タブ内の左ペインに表示）を選択し、`インターバル時間`を`1` `ms`に設定してください。  
@@ -198,12 +199,12 @@
 
       1. カーネル起動処理を実装します。  
          "src/application/startup/freertos_user.c"内の `Processing_Before_Start_Kernel()` を呼び出した後に `vTaskStartScheduler()` を呼び出すように、`main()` を変更してください。  
-         Blinkyデモからコピーした `Processing_Before_Start_Kernel()` は `main_task()` をエントリ関数とするタスクを生成します。そのまま流用する場合は、`main_task()` もユーザーアプリケーションに追加実装してください。
+         Blinkyデモからコピーした `Processing_Before_Start_Kernel()` は "src/application/app/main.c"内の `main_task()` をエントリ関数とするタスクを生成します。そのまま流用する場合は、`main_task()` もユーザーアプリケーションに追加実装してください。
 
          ✅ **Note**:  
          `Processing_Before_Start_Kernel()` は、カーネルのスケジューラを開始する前にRTOSオブジェクトを生成する目的で用意されています。この関数の実装や呼び出しは任意であり、ユーザーのシステム要件に応じて変更できます。
 
-   1. BSP SISモジュールをFreeRTOSと連携します。  
+   1. コード生成したコードをFreeRTOSと連携します。  
 
       1. Smart Configuratorを開き（`プロジェクト・エクスプローラー`内の"<プロジェクト名>.scfg"をダブルクリックします）、`コードの生成`を実行します。
 
@@ -224,7 +225,9 @@
    1. Smart Configuratorを介してLED接続ピン（LED1 (ポート P62)とLED2 (ポート P63)）を設定します。  
       接続ピンの詳細はボードのユーザーズマニュアルを参照してください。
 
-      1. I/Oポートのドライバ（`ポート`）を導入します。
+      1. I/Oポートのドライバを導入します。  
+         Smart Configuratorの`コンポーネント`タブ - `コンポーネントを追加`を実行し、ソフトウェアコンポーネントの選択画面を開きます。  
+         コンポーネントの種類として`ポート`を選択し、I/Oポートのドライバを導入します。
 
       1. Smart Configuratorの`コンポーネント`タブ - `ポート`ドライバの詳細設定にて、`PORT6`にチェックを付けます。
 
