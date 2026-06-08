@@ -14,7 +14,7 @@ RL78 FreeRTOSがサポートするMCUの一覧、および、選択すべきport
   <colgroup><col><col><col><col><col></colgroup>
   <tbody>
     <tr>
-      <th style="text-align: center;" colspan="2">RL78 Device</th>
+      <th style="text-align: center;" colspan="2">RL78 MCU</th>
       <th style="text-align: center;">Porting Layer</th>
       <th style="text-align: center;" rowspan="2">BSP SIS対応</th>
       <th style="text-align: center;" rowspan="2">プロジェクト作成方法</th>
