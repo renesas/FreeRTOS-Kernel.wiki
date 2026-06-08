@@ -28,7 +28,7 @@
 | ---- | ---- |
 | メイン・システム・クロック | <ul><li>高速オンチップ・オシレータ</li><li>周波数: 32 MHz</li></ul> |
 | FreeRTOS | V11.1.0<br>([Blinkyデモ](https://www.renesas.com/ja/document/scd/rl78g14-rl78g23-freertos-blinky-demo-sample-code) (R20AN0819JJ0100) から入手) |
-| システムタイマ | <ul><li>12ビット・インターバル・タイマ（IT）<ul><li>クロックソース: f<sub>IL</sub> 15 kHz</li></ul></li><li>Tick周波数: 1 tick/ ms</li></ul> |
+| システムタイマ | <ul><li>12ビット・インターバル・タイマ（IT）<ul><li>クロックソース: f<sub>IL</sub> 15 kHz</li></ul></li><li>RTOS tick周波数: 1 tick/ ms</li></ul> |
 | [FreeRTOS メモリ割り当て実装](https://www.freertos.org/Documentation/02-Kernel/02-Kernel-features/09-Memory-management/01-Memory-management) | heap_4 |
 | ユーザーアプリケーション | <ul><li>Blinkyデモを流用<ul><li>1 秒間隔でLED1 を点滅</li><li>2 秒間隔でLED2 を点滅</li></ul></li></ul> |
 
@@ -140,7 +140,7 @@
          `インターバル時間`を`1` `ms`に設定してください。  
 
          ✅ **Note**:  
-         他のTick周波数を使用する場合は、Tick周波数に合わせてインターバル時間を調節してください。
+         他のRTOS tick周波数を使用する場合は、RTOS tick周波数に合わせてインターバル時間を調節してください。
          <a href="data/images/rl78g13_timer_driver_addition_detail_settings_ja.png" target="_blank"><img src="data/images/rl78g13_timer_driver_addition_detail_settings_ja.png"></a>
 
    1. システムタイマ用の割り込みハンドラを確認します。  
