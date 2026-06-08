@@ -53,7 +53,7 @@
       <a href="data/images/rl78g13_new_project_peripheral_cg_selection_ja.png" target="_blank"><img src="data/images/rl78g13_new_project_peripheral_cg_selection_ja.png" height="240px"></a>
 
       ✅ **Note**:  
-      BSP SISモジュールに対応していないRL78 MCUでは、Smart Configurator (SC) は使用できません。代わりに、コード生成のみを管理する**周辺コード生成**機能を使用します。
+      BSP SISモジュールに対応していないRL78 MCUでは、Smart Configuratorを使用できません。代わりに、コード生成のみを管理する**周辺コード生成**機能を使用します。
 
    1. C言語規格をC99に変更します。  
       `プロジェクト・エクスプローラー`内のプロジェクトを右クリックし、`プロパティ` - `C/C++ ビルド` - `設定` - `ツール設定`タブ - `Compiler` - `ソース` - `言語` - `Cソース・ファイルの言語規格`を`C99言語規格`に変更してください。

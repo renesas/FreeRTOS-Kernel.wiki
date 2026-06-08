@@ -54,7 +54,7 @@ flowchart TD
 
 RX MCUが**FreeRTOSプロジェクトのPG機能に対応しているか否か**によって、手順の詳細が異なります。各MCUのPG機能対応有無については[RX FreeRTOSについて](RX-FreeRTOSについて.md)を参照してください。  
 
-FreeRTOSプロジェクトのPG機能に対応しているRX MCUは、`Create e2 studio project`～`Implement application related to FreeRTOS`手順をe<sup>2</sup> studioやSCが自動で実行します。よって、**ユーザーはほとんど`Implement user application`手順を実施するだけでよく、手順を簡略化できます。**
+FreeRTOSプロジェクトのPG機能に対応しているRX MCUは、`Create e2 studio project`～`Implement application related to FreeRTOS`手順をe<sup>2</sup> studioやSmart Configuratorが自動で実行します。よって、**ユーザーはほとんど`Implement user application`手順を実施するだけでよく、手順を簡略化できます。**
 
 PG機能に対応していないRX MCUは、`Create e2 studio project`手順から順に手動で実施する必要があります。
 
