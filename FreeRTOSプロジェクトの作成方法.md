@@ -64,10 +64,10 @@ PG機能に対応していないRX MCUは、`Create e2 studio project`手順か�
 
 RL78 MCUはFreeRTOSプロジェクトのPG機能に対応していません。そのため、`Create e2 studio project`手順から順に手動で実施する必要があります。RL78 FreeRTOSのサポートMCUや制限事項については[RL78 FreeRTOSについて](RL78-FreeRTOSについて.md)を参照してください。
 
-[RL78/G14 Fast Prototyping Board](https://www.renesas.com/ja/design-resources/boards-kits/fpb-rl78g14)（BSP SISモジュール非対応）および[RL78/G23-128p Fast Prototyping Board](https://www.renesas.com/ja/design-resources/boards-kits/fpb-rl78g23-128p)（BSP SISモジュール対応）を使用する場合は、専用の⚠️[Blinkyデモ](https://www.renesas.com/ja/document/scd/rl78g14-rl78g23-freertos-blinky-demo-sample-code)を利用できます。**BlinkyデモのZIPファイルをダウンロードし、同梱されたドキュメントに従ってBlinkyデモのe<sup>2</sup> studioプロジェクトを導入してください。**
+[RL78/G14 Fast Prototyping Board](https://www.renesas.com/ja/design-resources/boards-kits/fpb-rl78g14)（Code Generator対応）および[RL78/G23-128p Fast Prototyping Board](https://www.renesas.com/ja/design-resources/boards-kits/fpb-rl78g23-128p)（Smart Configurator対応）を使用する場合は、専用の[Blinkyデモ](https://www.renesas.com/ja/document/scd/rl78g14-rl78g23-freertos-blinky-demo-sample-code)を利用できます。**BlinkyデモのZIPファイルをダウンロードし、同梱されたドキュメントに従ってBlinkyデモのe<sup>2</sup> studioプロジェクトを導入してください。**
 
 上記以外のMCU・ボードを使用する場合は、`Add FreeRTOS`手順でBlinkyデモのFreeRTOSファイルを流用します。そのため、**Blinkyデモを事前にダウンロードすることをおすすめします。**  
-手順の詳細は以下のページを参照してください。MCUが**BSP SISモジュールに対応しているか否か**によって、e<sup>2</sup> studioのGUI（より正確には、利用できる"Coding Assistant settings"機能）が異なるため、手順を分けています。各MCUのBSP SISモジュール対応有無については[RL78 FreeRTOSについて](RL78-FreeRTOSについて.md)を確認し、該当する作成方法を参照してください。
+手順の詳細は以下のページを参照してください。MCUが利用できるe<sup>2</sup> studioの"Coding Assistant settings"機能（**Code Generator対応/Smart Configurator対応**）によって手順が異なるため、ページを分けています。
 
-* [BSP SISモジュール対応MCUのプロジェクト作成方法](RL78-FreeRTOSの作成方法-BSP-SIS対応版.md)
-* [BSP SISモジュール非対応MCUのプロジェクト作成方法](RL78-FreeRTOSの作成方法-BSP-SIS非対応版.md)
+* [Code Generator対応MCUのプロジェクト作成方法](RL78-FreeRTOSの作成方法-Code-Generator対応版.md)
+* [Smart Configurator対応MCUのプロジェクト作成方法](RL78-FreeRTOSの作成方法-Smart-Configurator対応版.md)

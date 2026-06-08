@@ -20,8 +20,8 @@
 ### RL78 FreeRTOS
 
 1. [About RL78 FreeRTOS](About-RL78-FreeRTOS.md)/[RL78 FreeRTOSについて](RL78-FreeRTOSについて.md)
-1. [How to create RL78 FreeRTOS project (with BSP SIS)](How-to-create-RL78-FreeRTOS-with-BSP-SIS.md)/[RL78 FreeRTOSの作成方法 (BSP SIS対応版)](RL78-FreeRTOSの作成方法-BSP-SIS対応版.md)
-1. [How to create RL78 FreeRTOS project (without BSP SIS)](How-to-create-RL78-FreeRTOS-without-BSP-SIS.md)/[RL78 FreeRTOSの作成方法 (BSP SIS非対応版)](RL78-FreeRTOSの作成方法-BSP-SIS非対応版.md)
+1. [How to create RL78 FreeRTOS project (with Smart Configurator)](How-to-create-RL78-FreeRTOS-with-Smart-Configurator.md)/[RL78 FreeRTOSの作成方法 (Smart Configurator対応版)](RL78-FreeRTOSの作成方法-Smart-Configurator対応版.md)
+1. [How to create RL78 FreeRTOS project (with Code Generator)](How-to-create-RL78-FreeRTOS-with-Code-Generator.md)/[RL78 FreeRTOSの作成方法 (Code Generator対応版)](RL78-FreeRTOSの作成方法-Code-Generator対応版.md)
 
 ### Abbreviations
 

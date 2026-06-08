@@ -7,7 +7,7 @@
 
 ## サポートMCU (RL78 FreeRTOS)
 
-RL78 FreeRTOSがサポートするMCUの一覧、および、選択すべきPorting層のフォルダを下表にまとめます。また、各MCUのBSP SISモジュール対応状況、および、プロジェクト作成方法へのリンクも表中に示します。  
+RL78 FreeRTOSがサポートするMCUの一覧、および、選択すべきPorting層のフォルダを下表にまとめます。また、各MCUのプロジェクト作成方法（Code Generator対応／Smart Configurator対応）へのリンクも表中に示します。  
 「MCU Group」列は、RAM 4KB 以上の動作確認済みのMCUを表します。（RL78 FreeRTOS KernelはROM 約8KB/RAM 約4KBを使用します。）動作未確認のMCUは、[Renesas技術サポート](ホーム.md#renesas-サポート)の「サポートチケット」による技術サポート対象外となっております。
 
 <table>
@@ -29,7 +29,7 @@ RL78 FreeRTOSがサポートするMCUの一覧、および、選択すべきPort
       </td>
       <td style="text-align: center;">RL78-S1</td>
       <td style="text-align: center;" rowspan="4">Renesas/RL78</td>
-      <td style="text-align: center;" rowspan="2"><a href="RL78-FreeRTOSの作成方法-BSP-SIS非対応版.md">BSP SIS非対応版</a></td>
+      <td style="text-align: center;" rowspan="2"><a href="RL78-FreeRTOSの作成方法-Code-Generator対応版.md">Code Generator対応版</a></td>
     </tr>
     <tr>
       <td style="text-align: left;">
@@ -41,7 +41,7 @@ RL78 FreeRTOSがサポートするMCUの一覧、および、選択すべきPort
       <td style="text-align: left;">
         RL78/G23<br>RL78/G24
       </td>
-      <td style="text-align: center;"><a href="RL78-FreeRTOSの作成方法-BSP-SIS対応版.md">BSP SIS対応版</a></td>
+      <td style="text-align: center;"><a href="RL78-FreeRTOSの作成方法-Smart-Configurator対応版.md">Smart Configurator対応版</a></td>
     </tr>
   </tbody>
 </table>

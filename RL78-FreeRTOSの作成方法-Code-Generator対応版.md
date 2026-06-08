@@ -1,13 +1,13 @@
 # Renesas/FreeRTOS-Kernel wiki
 
 * Return to [Home](Home.md) / [ホーム](ホーム.md) に戻る
-* The English page is here: [How to create RL78 FreeRTOS project (without BSP SIS)](How-to-create-RL78-FreeRTOS-without-BSP-SIS.md)
+* The English page is here: [How to create RL78 FreeRTOS project (with Code Generator)](How-to-create-RL78-FreeRTOS-with-Code-Generator.md)
 
 ***
 
-## BSP SIS非対応MCUのプロジェクト作成方法
+## Code Generator対応MCUのプロジェクト作成方法
 
-この章では、BSP SISモジュールに対応していないRL78 MCU向けのFreeRTOSプロジェクト作成手順を説明します。
+この章では、Code Generatorに対応したRL78 MCU向けのFreeRTOSプロジェクト作成手順を説明します。
 
 ### 手順の環境
 
@@ -35,7 +35,7 @@
 ✅ **Note**:
 
 * CC-RL向けPorting層を含むFreeRTOSはBlinkyデモに同梱されています。プロジェクト作成前にこれを**ダウンロードしてください**。
-  * Blinkyデモは[RL78/G14 Fast Prototyping Board](https://www.renesas.com/ja/design-resources/boards-kits/fpb-rl78g14)向けFreeRTOSプロジェクトを同梱しています。RL78/G14はRL78/G13と同じくBSP SISモジュールに対応していないため、ご参考ください。
+  * Blinkyデモは[RL78/G14 Fast Prototyping Board](https://www.renesas.com/ja/design-resources/boards-kits/fpb-rl78g14)向けFreeRTOSプロジェクトを同梱しています。RL78/G14はRL78/G13と同じくCode Generatorに対応しているため、ご参考ください。
 * 上表で言及のない動作環境項目は、Blinkyデモの仕様に従います。
 * ユーザーのシステム要件に合わせて動作環境をカスタマイズしてください。
 * RL78/G13のMCUや周辺機能の詳細は、[RL78/G13 ハードウェアマニュアル](https://www.renesas.com/ja/document/man/rl78g13-users-manual-hardware)を参照してください。
@@ -53,7 +53,7 @@
       <a href="data/images/rl78g13_new_project_peripheral_cg_selection_ja.png" target="_blank"><img src="data/images/rl78g13_new_project_peripheral_cg_selection_ja.png" height="240px"></a>
 
       ✅ **Note**:  
-      BSP SISモジュールに対応していないRL78 MCUでは、Smart Configuratorを使用できません。代わりに、コード生成のみを管理する**周辺コード生成**機能を使用します。
+      Smart Configuratorに対応していないRL78 MCUは、コード生成のみを管理するCode Generator（**周辺コード生成**機能）を使用します。
 
    1. C言語規格をC99に変更します。  
       `プロジェクト・エクスプローラー`内のプロジェクトを右クリックし、`プロパティ` - `C/C++ ビルド` - `設定` - `ツール設定`タブ - `Compiler` - `ソース` - `言語` - `Cソース・ファイルの言語規格`を`C99言語規格`に変更してください。
@@ -160,7 +160,7 @@
 
          ✅ **Note**:  
          他のMCUや周辺タイマを使用する場合は、デフォルトの割り込みハンドラが実装されたファイルが異なります。  
-         また、BSP SIS対応版では、自動生成ファイルが`src/smc_gen/general/r_cg_<機能>_common_user.c`に配置されますが、BSP SIS非対応版（周辺コード生成）では`src/r_cg_<機能>_user.c`に配置されます。ディレクトリとファイル名が異なる点に注意してください。
+         また、Smart Configuratorでは自動生成ファイルが`src/smc_gen/general/r_cg_<機能>_common_user.c`に配置されますが、Code Generator（周辺コード生成）では`src/r_cg_<機能>_user.c`に配置されます。ディレクトリとファイル名が異なる点に注意してください。
 
    1. コード生成で生成されたコードのインクルードを追加します。  
       "src/r_cg_userdefine.h"に以下のインクルードを追加してください。
