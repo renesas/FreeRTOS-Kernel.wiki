@@ -28,7 +28,7 @@ RL78 FreeRTOSがサポートするMCUの一覧、および、選択すべきPort
         RL78/G13
       </td>
       <td style="text-align: center;">RL78-S1</td>
-      <td style="text-align: center;" rowspan="4">Renesas/RL78</td>
+      <td style="text-align: center;" rowspan="3">Renesas/RL78</td>
       <td style="text-align: center;" rowspan="2"><a href="RL78-FreeRTOSの作成方法-Code-Generator対応版.md">Code Generator対応版</a></td>
     </tr>
     <tr>
