@@ -35,7 +35,6 @@
 ✅ **Note**:
 
 * CC-RL向けPorting層を含むFreeRTOSはBlinkyデモに同梱されています。プロジェクト作成前にこれを**ダウンロードしてください**。
-  * Blinkyデモは[RL78/G23-128p Fast Prototyping Board](https://www.renesas.com/ja/design-resources/boards-kits/fpb-rl78g23-128p)向けFreeRTOSプロジェクトを同梱しています。RL78/G23はRL78/G24と同じくSmart Configuratorに対応しているため、ご参考ください。
 * 上表で言及のない動作環境項目は、Blinkyデモの仕様に従います。
 * ユーザーのシステム要件に合わせて動作環境をカスタマイズしてください。
 * RL78/G24のMCUや周辺機能の詳細は、[RL78/G24 ハードウェアマニュアル](https://www.renesas.com/ja/document/mah/rl78g24-users-manual-hardware-rev120)を参照してください。
