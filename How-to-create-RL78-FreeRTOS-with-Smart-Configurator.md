@@ -29,7 +29,7 @@ In the procedure for creation, a project for the following operating environment
 | ---- | ---- |
 | Main system clock | <ul><li>High-speed on-chip oscillator</li><li>Frequency: 48 MHz</li></ul> |
 | FreeRTOS | V11.1.0<br>(Can be obtained from [Blinky Demo](https://www.renesas.com/en/document/scd/rl78g14-rl78g23-freertos-blinky-demo-sample-code) (R20AN0819EJ0100)) |
-| System timer | <ul><li>32-bit interval timer (TML32)<ul><li>16 bit count mode</li><li>Clock source: f<sub>IHP</sub> 48 MHz</li></ul></li><li>RTOS tick frequency: 1 tick/ms</li></ul> |
+| System timer | <ul><li>32-bit interval timer (TML32)<ul><li>16-bit counter mode</li><li>Clock source: f<sub>IHP</sub> 48 MHz</li></ul></li><li>RTOS tick frequency: 1 tick/ms</li></ul> |
 | [FreeRTOS memory allocation implementation](https://www.freertos.org/Documentation/02-Kernel/02-Kernel-features/09-Memory-management/01-Memory-management) | heap_4 |
 | User application | <ul><li>The Blinky Demo is in use<ul><li>LED1 blinks on and off at 1-second intervals</li><li>LED2 blinks on and off at 2-second intervals</li></ul></li></ul> |
 
