@@ -137,7 +137,7 @@ In the procedure for creation, a project for the following operating environment
          Set `1` `ms` for the `Interval value`.  
 
          ✅ **Note**:  
-         When using the RTOS tick frequency, adjust the interval value according to the RTOS tick frequency.
+         When using a different RTOS tick frequency, adjust the interval value according to the RTOS tick frequency.
          <a href="data/images/rl78g13_timer_driver_addition_detail_settings_en.png" target="_blank"><img src="data/images/rl78g13_timer_driver_addition_detail_settings_en.png"></a>
 
    1. Check the interrupt handler for the system timer.  

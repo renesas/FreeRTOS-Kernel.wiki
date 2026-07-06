@@ -137,7 +137,7 @@ In the procedure for creation, a project for the following operating environment
       1. Select `ITL000_ITL001` (visible in the left pane on the `Components` tabbed page) that was selected earlier and set `1` `ms` for the `Interval value`.  
 
          ✅ **Note**:  
-         When using the RTOS tick frequency, adjust the interval value according to the RTOS tick frequency.
+         When using a different RTOS tick frequency, adjust the interval value according to the RTOS tick frequency.
          <a href="data/images/rl78g24_timer_driver_addition_detail_settings_en.png" target="_blank"><img src="data/images/rl78g24_timer_driver_addition_detail_settings_en.png" height="240px"></a>
 
    1. Check the interrupt handler for the system timer.  
