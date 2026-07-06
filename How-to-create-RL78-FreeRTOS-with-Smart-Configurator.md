@@ -109,7 +109,7 @@ In the procedure for creation, a project for the following operating environment
 
 1. Setting the system timer
 
-   For the specifications of the system timer given as examples in this procedure, see the [operating environment](#Operating Environment).
+   For the specifications of the system timer given as examples in this procedure, see the [operating environment](#operating-environment).
 
    1. Using the Smart Configurator, set up the hardware related to the setting of the system timer in advance.
 
@@ -141,7 +141,7 @@ In the procedure for creation, a project for the following operating environment
          <a href="data/images/rl78g24_timer_driver_addition_detail_settings_en.png" target="_blank"><img src="data/images/rl78g24_timer_driver_addition_detail_settings_en.png" height="240px"></a>
 
    1. Check the interrupt handler for the system timer.  
-      Confirm that the vector table number of `_vPortTickISR` in "<project name>/src/kernel/portable/Renesas/RL78/portasm.asm" is `0x38`. (Since the vector table number of the interrupt of the system timer (`ITL000_ITL001`) used in the [operating environment](#Operating Environment) is `0x38`, if portasm.asm is the file copied from the Blinky Demo, no changes are required.)  
+      Confirm that the vector table number of `_vPortTickISR` in "<project name>/src/kernel/portable/Renesas/RL78/portasm.asm" is `0x38`. (Since the vector table number of the interrupt of the system timer (`ITL000_ITL001`) used in the [operating environment](#operating-environment) is `0x38`, if portasm.asm is the file copied from the Blinky Demo, no changes are required.)  
 
       ```C
       ;   /* 32bit interval timer */
@@ -188,7 +188,7 @@ In the procedure for creation, a project for the following operating environment
          Right-click on the project name in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source`, and add the following file path to `Include file directories`.
          * `"${workspace_loc:/${ProjName}/src/application/startup}"`
 
-      1. Change the hook function file copied from the Blinky Demo (for RL78/G23) to match the [operating environment](#Operating Environment).  
+      1. Change the hook function file copied from the Blinky Demo (for RL78/G23) to match the [operating environment](#operating-environment).  
          Specifically, change the following two points.
          * `vApplicationSetupTimerInterrupt()` (in `freertos_user.c`): Change the code so that `R_Config_ITL000_ITL001_Start()` is called instead of `R_Config_ITL_Start()`.
          * `vApplicationTickHook()` (in `freertos_start.c`): Add `ITLS0 = 0U;` to the body of the function. This is for setting the interrupt request signal (INTITL) for each of the timer interrupts to the low level (for details, see the hardware manual).
@@ -245,7 +245,7 @@ In the procedure for creation, a project for the following operating environment
 
 1. Debug configurations
 
-   For the specifications of debugging given as examples in this procedure, refer to the [development environment](#Development Environment).
+   For the specifications of debugging given as examples in this procedure, refer to the [development environment](#development-environment).
 
    1. Connect the board to the debugger. For debugging through a COM port, use a USB-to-serial connection to connect the board to a Windows PC on which the e<sup>2</sup> studio has been started.
 

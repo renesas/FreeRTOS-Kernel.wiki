@@ -111,7 +111,7 @@ In the procedure for creation, a project for the following operating environment
 
 1. Setting the system timer
 
-   For the specifications of the system timer given as examples in this procedure, see the [operating environment](#Operating Environment).
+   For the specifications of the system timer given as examples in this procedure, see the [operating environment](#operating-environment).
 
    1. Using the Peripheral Code Generator, set up the hardware related to the setting of the system timer in advance.
 
@@ -141,7 +141,7 @@ In the procedure for creation, a project for the following operating environment
          <a href="data/images/rl78g13_timer_driver_addition_detail_settings_en.png" target="_blank"><img src="data/images/rl78g13_timer_driver_addition_detail_settings_en.png"></a>
 
    1. Check the interrupt handler for the system timer.  
-      Confirm that the vector table number of `_vPortTickISR` in "<project name>/src/kernel/portable/Renesas/RL78/portasm.asm" is `0x38`. (Since the vector table number of the interrupt of the system timer (`12-Bit Interval Timer`) used in the [operating environment](#Operating Environment) is `0x38`, if portasm.asm is the file copied from the Blinky Demo, no changes are required.)  
+      Confirm that the vector table number of `_vPortTickISR` in "<project name>/src/kernel/portable/Renesas/RL78/portasm.asm" is `0x38`. (Since the vector table number of the interrupt of the system timer (`12-Bit Interval Timer`) used in the [operating environment](#operating-environment) is `0x38`, if portasm.asm is the file copied from the Blinky Demo, no changes are required.)  
 
       ```C
       ;   /* 12bit interval timer */
@@ -200,7 +200,7 @@ In the procedure for creation, a project for the following operating environment
          * `"${workspace_loc:/${ProjName}/src/application/startup}"`
 
       1. Check the hook function.  
-         Implementation of the startup for the Blinky Demo (for RL78/G14) is configured to call `R_IT_Start()` from `vApplicationSetupTimerInterrupt()` in "src/application/startup/freertos_user.c". It matches the system timer (`12-Bit Interval Timer`) used in the [operating environment](#Operating Environment) so that additional modifications are not necessary.
+         Implementation of the startup for the Blinky Demo (for RL78/G14) is configured to call `R_IT_Start()` from `vApplicationSetupTimerInterrupt()` in "src/application/startup/freertos_user.c". It matches the system timer (`12-Bit Interval Timer`) used in the [operating environment](#operating-environment) so that additional modifications are not necessary.
 
          ✅ **Note**:  
          When using another microcontroller or peripheral timer, modify the hook function to suit the requirements of the user system.
@@ -250,7 +250,7 @@ In the procedure for creation, a project for the following operating environment
 
 1. Debug configurations
 
-   Make the following settings according to the debug configurations shown in the [development environment](# Development Environment).
+   Make the following settings according to the debug configurations shown in the [development environment](#development-environment).
 
    1. Generate code for using the on-chip debugging functions in the Peripheral Code Generator.
 
