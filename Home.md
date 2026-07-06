@@ -15,7 +15,7 @@ Welcome to the FreeRTOS-Kernel for Renesas wiki!
 * [RA Family](https://www.renesas.com/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus)
 * [RH850 Family](https://www.renesas.com/en/products/microcontrollers-microprocessors/rh850-automotive-mcus)
 
-The source files of FreeRTOS for the RX and RL78 families are controlled and released in the repository. Information regarding the above FreeRTOS is explained in this wiki.
+The source files of FreeRTOS for the RX and RL78 families are controlled and released in the repository. Information regarding the FreeRTOS for the RX and RL78 families is explained in this wiki.
 
 ✅ **Note**:  
 **For the table of contents, look at the side bar on the right side of the window. **The side bar will be seen when the browser window is sufficiently wide.

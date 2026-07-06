@@ -3,8 +3,6 @@
 * Return to [Home](Home.md) / [ホーム](ホーム.md) に戻る
 * The Japanese page is here: [FreeRTOSプロジェクトの作成方法](FreeRTOSプロジェクトの作成方法.md)
 
-**Now under construction.**
-
 ---
 ## Introduction
 
