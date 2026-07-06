@@ -18,7 +18,7 @@ Welcome to the FreeRTOS-Kernel for Renesas wiki!
 The source files of FreeRTOS for the RX and RL78 families are controlled and released in the repository. Information regarding the FreeRTOS for the RX and RL78 families is explained in this wiki.
 
 ✅ **Note**:  
-**For the table of contents, look at the side bar on the right side of the window. **The side bar will be seen when the browser window is sufficiently wide.
+**For the table of contents, look at the side bar on the right side of the window.** The side bar will be seen when the browser window is sufficiently wide.
 
 ### Abbreviations
 
@@ -82,7 +82,8 @@ Official FreeRTOS forums are accessible through the link below.
 
 ### Tutorial Videos on Realtime Operating Systems
 
-The following videos cover some basic concepts of an RTOS in general. Note that these videos are only for use as references because the details may differ from the FreeRTOS specifications. The videos are only available in Japanese. If you wish to watch them in another language, use the closed captioning (CC) function of YouTube.
+The following videos cover some basic concepts of an RTOS in general. Note that these videos are only for use as references because the details may differ from the FreeRTOS specifications.
+The videos are only available in Japanese. If you wish to watch them in another language, use the closed captioning (CC) function of YouTube.
 
 1. [RTOS Tutorial (1/7): Why is RTOS necessary?](https://www.youtube.com/watch?v=1emOuolz4ZA)
 2. [RTOS Tutorial (2/7): Tasks](https://www.youtube.com/watch?v=GIw7vFGxAb4)

@@ -4,6 +4,7 @@
 * The Japanese page is here: [RL78 FreeRTOSの作成方法 (Code Generator対応版)](RL78-FreeRTOSの作成方法-Code-Generator対応版.md)
 
 ***
+
 ## How to create projects for a microcontroller supported by the Code Generator
 
 The procedure for creating a FreeRTOS project for an RL78 microcontroller supported by the Code Generator is described on this page.
@@ -44,29 +45,29 @@ In the procedure for creation, a project for the following operating environment
 
    1. After invoking e<sup>2</sup> studio, select `File` menu - `New` - `Renesas C/C++ Project` - `Renesas RL78` to open the wizard for creating a new project.
 
-   1. Select `Renesas CC-RL C/C++ Executable Project`, enter the project name in `<Project name>`, and select the `Target Device` to be used. When using the RL78/G13 target board, select `Custom` for `Target Board` because no specific settings have been prepared and select `R5F100LE` as the `Target Device`. 
+   1. Select `Renesas CC-RL C/C++ Executable Project`, enter the project name in `<Project name>`, and select the `Target Device` to be used. When using the RL78/G13 target board, select `Custom` for `Target Board` because no specific settings have been prepared and select `R5F100LE` as the `Target Device`.  
       <a href="data/images/rl78g13_new_project_board_device_selection_en.png" target="_blank"><img src="data/images/rl78g13_new_project_board_device_selection_en.png" height="240px"></a>
 
-   1. Select the `Use Peripheral Code Generator` checkbox and click on `Finish`. 
+   1. Select the `Use Peripheral Code Generator` checkbox and click on `Finish`.  
       <a href="data/images/rl78g13_new_project_peripheral_cg_selection_en.png" target="_blank"><img src="data/images/rl78g13_new_project_peripheral_cg_selection_en.png" height="240px"></a>
 
       ✅ **Note**:  
       For an RL78 microcontroller that the Smart Configurator does not support, use the Code Generator (**Use Peripheral Code Generator** function), which only controls code generation.
 
-   1. Change the C language standard to C99.
+   1. Change the C language standard to C99.  
       Right-click on the project name in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source` - `Language`, and select `C99 language standard` for `Language standard of C language`.
 
 1. Adding FreeRTOS
 
-   1. Add the FreeRTOS kernel for the CC-RL to the bare-metal project of the user. 
+   1. Add the FreeRTOS kernel for the CC-RL to the bare-metal project of the user.  
       Copy the directory of the kernel of the FreeRTOS supplied with the Blinky Demo to the project.
       * From [Blinky Demo]: r20an0819xx0100-rl78/RL78/rl78g14_fpb_blinky/src/kernel
       * To [User project]: src/kernel
 
-   1. Exclude the examples of FreeRTOS from the targets for building.
+   1. Exclude the examples of FreeRTOS from the targets for building.  
       Right-click on the "<project name>/src/kernel/examples" folder in `Project Explorer` and select `Properties` - `C/C++ Build` - `Settings`, then select the `Exclude resource from build` checkbox.
 
-   1. Set the include path of the common part of FreeRTOS.
+   1. Set the include path of the common part of FreeRTOS.  
       Right-click on the project name in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source`, and add the following file path to `Include file directories`.
        * `"${workspace_loc:/${ProjName}/src/kernel/include}"`
 
@@ -74,15 +75,15 @@ In the procedure for creation, a project for the following operating environment
 
    1. Set the porting layers for the CC-RL compiler and the memory management function as the targets for building.
 
-      1. Start by setting all porting layers as non-targets for building to simplify operations. 
+      1. Start by setting all porting layers as non-targets for building to simplify operations.  
          Right-click on the "<project name>/src/kernel/portable" folder in `Project Explorer` and select `Properties` - `C/C++ Build` - `Settings`, then select the `Exclude resource from build` checkbox.
 
-      1. Return the porting layers for the CC-RL compiler back as a target for building.
+      1. Return the porting layers for the CC-RL compiler back as a target for building.  
          Right-click on the "<project name>/src/kernel/portable/Renesas/RL78" folder in `Project Explorer` and select `Properties` - `C/C++ Build` - `Settings`, then **deselect** the `Exclude resource from build` checkbox.
 
-      1. Return the memory management function (heap_4.c) back as a target for building.
-         Right-click on the "<project name>/src/kernel/portable/MemMang" folder in `Project Explorer` and select `Properties` - `C/C++ Build` - `Settings`, then **deselect** the `Exclude resource from build` checkbox. 
-         Next, right-click on the following files under the "<project name>/src/kernel/portable/MemMang" folder and select the `Properties` - `C/C++ Build` - `Settings`, then **select** the `Exclude resource from build` checkbox.
+      1. Return the memory management function (heap_4.c) back as a target for building.  
+         Right-click on the "<project name>/src/kernel/portable/MemMang" folder in `Project Explorer` and select `Properties` - `C/C++ Build` - `Settings`, then **deselect** the `Exclude resource from build` checkbox.  
+         Next, right-click on the following files under the "<project name>/src/kernel/portable/MemMang" folder and select the `Properties` - `C/C++ Build` - `Settings`, then **select** the `Exclude resource from build` checkbox.  
          ✅ **Note**:  
          Since the operation of excluding targets from building cannot be performed for multiple files at the same time, files must be excluded from building one at a time.
          * heap_1.c
@@ -90,15 +91,15 @@ In the procedure for creation, a project for the following operating environment
          * heap_3.c
          * heap_5.c
 
-      1. If the settings have been made correctly, the porting layer settings in `Project Explorer` will become as follows: 
+      1. If the settings have been made correctly, the porting layer settings in `Project Explorer` will become as follows:  
          <a href="data/images/rl78_porting_layer_settings_en.png" target="_blank"><img src="data/images/rl78_porting_layer_settings_en.png" height="240px"></a>
 
-   1. Set the include path of the porting layers for the CC-RL compiler. 
+   1. Set the include path of the porting layers for the CC-RL compiler.  
       Right-click on the project name in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source`, and add the following file path to `Include file directories`.
        * `"${workspace_loc:/${ProjName}/src/kernel/portable/Renesas/RL78}"`
 
-   1. Check the interrupt handler of the software interrupt (vector interrupt that is generated by executing a `BRK` instruction). 
-      Confirm that the vector table number of `_vPortYield` in "<project name>/src/kernel/portable/Renesas/RL78/portasm.asm" is `0x7E`. (Since the vector table number of the software interrupt is `0x7E` in both the RL78/G13 and RL78/G14, if portasm.asm is the file copied from the Blinky Demo, no changes are required.)
+   1. Check the interrupt handler of the software interrupt (vector interrupt that is generated by executing a `BRK` instruction).  
+      Confirm that the vector table number of `_vPortYield` in "<project name>/src/kernel/portable/Renesas/RL78/portasm.asm" is `0x7E`. (Since the vector table number of the software interrupt is `0x7E` in both the RL78/G13 and RL78/G14, if portasm.asm is the file copied from the Blinky Demo, no changes are required.)  
 
       ```C
       ;   /* brk */
@@ -106,7 +107,7 @@ In the procedure for creation, a project for the following operating environment
       ```
 
       ✅ **Note**:  
-      When using another microcontroller, check the vector table number of the software interrupt in the hardware manual and change it as required. 
+      When using another microcontroller, check the vector table number of the software interrupt in the hardware manual and change it as required.  
 
 1. Setting the system timer
 
@@ -117,30 +118,30 @@ In the procedure for creation, a project for the following operating environment
       ✅ **Note**:  
       Although **setting up hardware is properly a procedure that should be performed independently of the setting of the system timer**, it is explained here as part of the setting of the system timer for convenience.
 
-      1. Set the peripheral I/O redirection function. 
-         Double-click on `Code Generator` - `Peripheral Functions` - `Clock Generator` in `Project Explorer` to open the `Pin assignment` tabbed page. 
-         Set the peripheral I/O redirection register (PIOR) to suit the requirements of the user system and click on `Fix settings`. 
+      1. Set the peripheral I/O redirection function.  
+         Double-click on `Code Generator` - `Peripheral Functions` - `Clock Generator` in `Project Explorer` to open the `Pin assignment` tabbed page.  
+         Set the peripheral I/O redirection register (PIOR) to suit the requirements of the user system and click on `Fix settings`.  
          <a href="data/images/rl78g13_pin_settings_pior_en.png" target="_blank"><img src="data/images/rl78g13_pin_settings_pior_en.png" height="240px"></a>
 
-      1. Set the clock source of the peripheral timer used for the system timer. 
-         Double-click on `Code Generator` - `Peripheral Functions` - `Clock Generator` in `Project Explorer` to open the `Clock setting` tabbed page. 
-         Set the frequency of the main system clock or the clock provided to the peripheral timer and related items. 
+      1. Set the clock source of the peripheral timer used for the system timer.  
+         Double-click on `Code Generator` - `Peripheral Functions` - `Clock Generator` in `Project Explorer` to open the `Clock setting` tabbed page.  
+         Set the frequency of the main system clock or the clock provided to the peripheral timer and related items.  
          <a href="data/images/rl78g13_clock_settings_main_clock_en.png" target="_blank"><img src="data/images/rl78g13_clock_settings_main_clock_en.png"></a>
          <a href="data/images/rl78g13_clock_settings_clock_source_en.png" target="_blank"><img src="data/images/rl78g13_clock_settings_clock_source_en.png" height="240px"></a>
 
-   1. Using the Peripheral Code Generator, install the driver of the peripheral timer used for the system timer. 
+   1. Using the Peripheral Code Generator, install the driver of the peripheral timer used for the system timer.  
 
       1. Double-click on `Code Generator` - `Peripheral Functions` - `12-Bit Interval Timer` in `Project Explorer`.
 
-      1. Select `Used` for `12-Bit Interval Timer` to enable it. 
-         Set `1` `ms` for the `Interval value`. 
+      1. Select `Used` for `12-Bit Interval Timer` to enable it.  
+         Set `1` `ms` for the `Interval value`.  
 
          ✅ **Note**:  
          When using the RTOS tick frequency, adjust the interval value according to the RTOS tick frequency.
          <a href="data/images/rl78g13_timer_driver_addition_detail_settings_en.png" target="_blank"><img src="data/images/rl78g13_timer_driver_addition_detail_settings_en.png"></a>
 
-   1. Check the interrupt handler for the system timer. 
-      Confirm that the vector table number of `_vPortTickISR` in "<project name>/src/kernel/portable/Renesas/RL78/portasm.asm" is `0x38`. (Since the vector table number of the interrupt of the system timer (`12-Bit Interval Timer`) used in the [operating environment](#Operating Environment) is `0x38`, if portasm.asm is the file copied from the Blinky Demo, no changes are required.)
+   1. Check the interrupt handler for the system timer.  
+      Confirm that the vector table number of `_vPortTickISR` in "<project name>/src/kernel/portable/Renesas/RL78/portasm.asm" is `0x38`. (Since the vector table number of the interrupt of the system timer (`12-Bit Interval Timer`) used in the [operating environment](#Operating Environment) is `0x38`, if portasm.asm is the file copied from the Blinky Demo, no changes are required.)  
 
       ```C
       ;   /* 12bit interval timer */
@@ -150,17 +151,17 @@ In the procedure for creation, a project for the following operating environment
       ✅ **Note**:  
       When using another microcontroller or peripheral timer, check the vector table number of the interrupt of the peripheral timer in the hardware manual and change it as required.
 
-   1. Exclude the default interrupt handler included in the code generated by the Code Generator from the targets for building. 
+   1. Exclude the default interrupt handler included in the code generated by the Code Generator from the targets for building.  
 
       1. Double-click on `Code Generator` - `Peripheral Functions` in `Project Explorer` to open the `Code Generator` perspective and click on `Generate Code`. This operation automatically generates the default interrupt handler that is included in code generated by the Code Generator.
 
       1. Right-click on the "<project name>/src/r_cg_it_user.c" file in `Project Explorer` and select `Properties` - `C/C++ Build` - `Settings`, then select the `Exclude resource from build` checkbox.
 
          ✅ **Note**:  
-         When using another microcontroller or peripheral timer, a different file is used for implementing the default interrupt handler.
+         When using another microcontroller or peripheral timer, a different file is used for implementing the default interrupt handler.  
          Though the automatically generated file is placed in `src/smc_gen/general/r_cg_<function>_common_user.c` by the Smart Configurator, it is placed in `src/r_cg_<function>_user.c` in the Code Generator (Peripheral Code Generator). Note that the directory and file name differ.
 
-   1. Add the header files generated by the Code Generator. 
+   1. Add the header files generated by the Code Generator.  
       Add code to include `r_cg_macrodriver.h` and `r_cg_it.h` **between the comments of `/* Start user code ...` and `/* End user code ...`** in "src/r_cg_userdefine.h".
 
       ```C
@@ -174,38 +175,38 @@ In the procedure for creation, a project for the following operating environment
 
    1. Make FreeRTOS settings.
 
-      1. Copy the directory of the settings of the FreeRTOS supplied with the Blinky Demo to the project. 
+      1. Copy the directory of the settings of the FreeRTOS supplied with the Blinky Demo to the project.
          * From [Blinky Demo]: r20an0819xx0100-rl78/RL78/rl78g14_fpb_blinky/src/application/config
          * To [User project]: src/application/config
 
-      1. Set the include path of the settings of FreeRTOS. 
+      1. Set the include path of the settings of FreeRTOS.  
          Right-click on the project name in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source`, and add the following file path to `Include file directories`.
          * `"${workspace_loc:/${ProjName}/src/application/config}"`
 
-      1. Adjust the setting macros of "src/application/config/FreeRTOSConfig.h" to suit the requirements of the user system.
+      1. Adjust the setting macros of "src/application/config/FreeRTOSConfig.h" to suit the requirements of the user system.  
          For details on the setting macros, refer to the [official Web page](https://www.freertos.org/Documentation/02-Kernel/03-Supported-devices/02-Customization).
 
          ✅ **Note**:  
-         Note **the heap size setting (`configTOTAL_HEAP_SIZE`) that is dependent on the microcontroller used or the user system requirements**.
+         Note **the heap size setting (`configTOTAL_HEAP_SIZE`) that is dependent on the microcontroller used or the user system requirements**.  
 
    1. Implement the hook function and kernel startup processing.
 
-      1. Copy the directory of the startup of the FreeRTOS supplied with the Blinky Demo to the project. 
+      1. Copy the directory of the startup of the FreeRTOS supplied with the Blinky Demo to the project.
          * From [Blinky Demo]: r20an0819xx0100-rl78/RL78/rl78g14_fpb_blinky/src/application/startup
          * To [User project]: src/application/startup
 
-      1. Set the include path for the startup of FreeRTOS. 
+      1. Set the include path for the startup of FreeRTOS.  
          Right-click on the project name in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source`, and add the following file path to `Include file directories`.
          * `"${workspace_loc:/${ProjName}/src/application/startup}"`
 
-      1. Check the hook function. 
+      1. Check the hook function.  
          Implementation of the startup for the Blinky Demo (for RL78/G14) is configured to call `R_IT_Start()` from `vApplicationSetupTimerInterrupt()` in "src/application/startup/freertos_user.c". It matches the system timer (`12-Bit Interval Timer`) used in the [operating environment](#Operating Environment) so that additional modifications are not necessary.
 
          ✅ **Note**:  
          When using another microcontroller or peripheral timer, modify the hook function to suit the requirements of the user system.
 
-      1. Implement the kernel startup processing. 
-         Change `main()` so that after the calling of `Processing_Before_Start_Kernel()` in "src/application/startup/freertos_user.c", `vTaskStartScheduler()` is called. 
+      1. Implement the kernel startup processing.  
+         Change `main()` so that after the calling of `Processing_Before_Start_Kernel()` in "src/application/startup/freertos_user.c", `vTaskStartScheduler()` is called.  
          `Processing_Before_Start_Kernel()` copied from the Blinky Demo generates a task with `main_task()` in "src/application/app/main.c" as the entry function. If you are going to use this without change, add an implementation of `main_task()` to the user application.
 
          ✅ **Note**:  
@@ -213,15 +214,15 @@ In the procedure for creation, a project for the following operating environment
 
 1. Implementing the user application
 
-   1. Copy the directory of the user application supplied with the Blinky Demo to the project. 
+   1. Copy the directory of the user application supplied with the Blinky Demo to the project.
       * From [Blinky Demo]: r20an0819xx0100-rl78/RL78/rl78g14_fpb_blinky/src/application/app
       * To [User project]: src/application/app
 
-   1. Set the include path of the user application. 
+   1. Set the include path of the user application.  
       Right-click on the project name in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source`, and add the following file path to `Include file directories`.
       * `"${workspace_loc:/${ProjName}/src/application/app}"`
 
-   1. Set the LED connection pins (the P62 port pin for LED1 and P63 port pin for LED2) through the Peripheral Code Generator.
+   1. Set the LED connection pins (the P62 port pin for LED1 and P63 port pin for LED2) through the Peripheral Code Generator.  
       For details on the connection pins, refer to the user’s manual for the board.
 
       1. Double-click on `Code Generator` - `Peripheral Functions` - `Port` in `Project Explorer`.
@@ -232,7 +233,7 @@ In the procedure for creation, a project for the following operating environment
 
       1. Modify the code related to operating the LED port pins in the source code (`src/application/app/user_task.c`) of the Blinky Demo to match the actual port and pin numbers.
 
-   1. Delete "src/r_main.c". 
+   1. Delete "src/r_main.c".  
       This is to avoid overlapping with `main()` existing in "src/application/app/main.c".
 
    1. Adjust the heap size.
@@ -241,7 +242,7 @@ In the procedure for creation, a project for the following operating environment
 
       1. Change the value of the third argument (`uxStackDepth`) of `xTaskCreate()` in "src/application/app/user_task.c" to `128` (respectively for "UserTask1" and "UserTask2").
 
-   1. Double-click on `Code Generator` - `Peripheral Functions` in `Project Explorer` to open the `Code Generator` perspective and click on `Generate Code`. 
+   1. Double-click on `Code Generator` - `Peripheral Functions` in `Project Explorer` to open the `Code Generator` perspective and click on `Generate Code`.  
       This operation automatically generates the source code for the functions that were set in the Peripheral Code Generator.
 
    ✅ **Note**:  
@@ -255,7 +256,7 @@ In the procedure for creation, a project for the following operating environment
 
       1. Double-click on `Code Generator` - `Peripheral Functions` - `Clock Generator` in `Project Explorer` to open the `On-chip debug setting` tabbed page.
 
-      1. Select `Used` for `On-chip debug operation setting` and `E2 Lite` for `Emulator setting`. 
+      1. Select `Used` for `On-chip debug operation setting` and `E2 Lite` for `Emulator setting`.  
          <a href="data/images/rl78g13_debug_settings_onchip_debug_en.png" target="_blank"><img src="data/images/rl78g13_debug_settings_onchip_debug_en.png" height="240px"></a>
 
       1. Click on `Generate Code` in the Peripheral Code Generator.
@@ -278,5 +279,5 @@ In the procedure for creation, a project for the following operating environment
 
    1. After building has finished successfully, start the debugger by selecting `Run` menu - `Debug`, then execute the program.
 
-   1. Confirm that the program is running normally. 
+   1. Confirm that the program is running normally.  
       When the user application of the Blinky Demo is in use, LED1 and LED2 will alternately blink on and off.

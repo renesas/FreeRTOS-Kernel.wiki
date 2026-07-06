@@ -4,9 +4,10 @@
 * The Japanese page is here: [RL78 FreeRTOSについて](RL78-FreeRTOSについて.md)
 
 ---
+
 ## Supported MCUs (RL78 FreeRTOS)
 
-A list of the microcontrollers supported by FreeRTOS for the RL78 and folders of the porting layers that must be selected are summarized in the table below. Links to the methods for creating projects for each MCU (Code Generator support or Smart Configurator support) are also given in the table. 
+A list of the microcontrollers supported by FreeRTOS for the RL78 and folders of the porting layers that must be selected are summarized in the table below. Links to the methods for creating projects for each MCU (Code Generator support or Smart Configurator support) are also given in the table.  
 The “MCU Group” column lists microcontrollers for which operation has been confirmed and that have at least 4 Kbytes of RAM (the RL78 FreeRTOS kernel uses approx. 8 Kbytes of ROM and approx. 4 Kbytes of RAM). Users cannot receive technical support through “support tickets” for [Renesas Technical Support](Home.md#renesas-support) in the case of microcontrollers for which operation has not yet been confirmed.
 
 <table>
@@ -50,14 +51,14 @@ The “MCU Group” column lists microcontrollers for which operation has been c
 * Switching of register banks (the memory space for allocating general-purpose registers of the RL78 microcontroller) is not supported.
 * Interrupt nesting ([interrupt nesting](https://www.freertos.org/Documentation/02-Kernel/03-Supported-devices/02-Customization)) is not supported.
 * Since task-switch requests are implemented by the software interrupt, **task switching is to be executed immediately after a task switch has been requested due to the specification**. This imposes the following restriction on the user application.
-  * In an interrupt service routine (ISR), request a task switch (execute the `portYIELD_FROM_ISR` macro) in the last processing of the ISR. 
+  * In an interrupt service routine (ISR), request a task switch (execute the `portYIELD_FROM_ISR` macro) in the last processing of the ISR.  
     For details on this restriction for the specification, refer to [Issue ticket #21](https://github.com/renesas/FreeRTOS-Kernel/issues/21#issuecomment-3684712111) of GitHub.
   * Do not request a task switch in a critical section.
-* Caution should be taken when implementing the user application **if `near` pointers are being treated as 4-byte integers** by the CC-RL compiler.
-  For example, the following phenomenon occurs in `xTaskCreate()` because a `void *` type argument is always handled as a `near` pointer. 
+* Caution should be taken when implementing the user application **if `near` pointers are being treated as 4-byte integers** by the CC-RL compiler.  
+  For example, the following phenomenon occurs in `xTaskCreate()` because a `void *` type argument is always handled as a `near` pointer.
   * Phenomenon: The value specified in the argument `pvParameters` on the `xTaskCreate()` side does not match the value obtained by casting the argument `pvParameters` on the task-entry function side to a 4-byte integer.
   * Cause: Based on the specifications of memory allocation in the CC-RL compiler:
-    * Since the arguments of a FreeRTOS API function are not designated specifically with the keyword `__far`, `void *` type arguments are always treated as 2-byte `near` pointers. 
+    * Since the arguments of a FreeRTOS API function are not designated specifically with the keyword `__far`, `void *` type arguments are always treated as 2-byte `near` pointers.
     * When the size of the near pointer is extended from 2 bytes to 4 bytes, the third byte from the least significant is set to `0x0f`.
     * For details on the specifications, refer to the following in the [CC-RL Compiler User's Manual](https://www.renesas.com/document/mat/cc-rl-compiler-users-manual).
       * Sub-section on “Relationship with near and far”
