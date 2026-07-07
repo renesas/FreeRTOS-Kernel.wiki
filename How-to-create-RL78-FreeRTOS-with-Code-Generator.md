@@ -126,7 +126,7 @@ In the procedure for creation, a project for the following environment is given 
 
       1. Set the clock source of the peripheral timer used for the system timer.  
          Double-click on `Code Generator` - `Peripheral Functions` - `Clock Generator` in `Project Explorer` to open the `Clock setting` tabbed page.  
-         Set the frequency of the main system clock or the clock provided to the peripheral timer and related items.  
+         Set the frequency of the main system clock or the clock provided to the peripheral timer and related items. Specifically, set the `Frequency` of the `High-speed OCO clock setting` to `32` MHz, and set the operation clock of `RTC and interval timer operation clock` to `15 (fIL)` kHz.  
          <a href="data/images/rl78g13_clock_settings_main_clock_en.png" target="_blank"><img src="data/images/rl78g13_clock_settings_main_clock_en.png"></a>
          <a href="data/images/rl78g13_clock_settings_clock_source_en.png" target="_blank"><img src="data/images/rl78g13_clock_settings_clock_source_en.png" height="240px"></a>
 

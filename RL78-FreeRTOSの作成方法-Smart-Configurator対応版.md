@@ -120,7 +120,7 @@
       1. Smart Configuratorを開きます（`プロジェクト・エクスプローラー`内の"<プロジェクト名>.scfg"をダブルクリックします）。
 
       1. システムタイマに使用する周辺タイマのクロックソースを設定します。  
-         Smart Configuratorの`クロック`タブを開き、メイン・システム・クロックや周辺タイマに供給するクロックの周波数や関連事項を設定します。  
+         Smart Configuratorの`クロック`タブを開き、メイン・システム・クロックや周辺タイマに供給するクロックの周波数や関連事項を設定します。具体的には、`高速オンチップ・オシレータ`の`周波数`を`48`MHzに、`fIHP`を`48`MHzに設定してください。  
          <a href="data/images/rl78g24_clock_settings_main_clock_ja.png" target="_blank"><img src="data/images/rl78g24_clock_settings_main_clock_ja.png" height="240px"></a>
          <a href="data/images/rl78g24_clock_settings_clock_source_ja.png" target="_blank"><img src="data/images/rl78g24_clock_settings_clock_source_ja.png" height="240px"></a>
 
@@ -135,7 +135,7 @@
       1. `動作`に`16 ビット・カウンタ・モード`を、`リソース`に`ITL000_ITL001`を選択し、`終了`を実行します。  
          <a href="data/images/rl78g24_timer_driver_addition_component_selection_2_ja.png" target="_blank"><img src="data/images/rl78g24_timer_driver_addition_component_selection_2_ja.png" height="240px"></a>
 
-      1. 先ほど導入した`ITL000_ITL001`（`コンポーネント`タブ内の左ペインに表示）を選択し、`インターバル時間`を`1` `ms`に設定してください。  
+      1. 先ほど導入した`ITL000_ITL001`（`コンポーネント`タブ内の左ペインに表示）を選択し、`動作クロック (fITL0)`を`fIHP`に、`クロック・ソース`を`fITL0`に設定した後、`インターバル時間`を`1` `ms`に設定してください。  
 
          ✅ **Note**:  
          他のRTOS tick周波数を使用する場合は、RTOS tick周波数に合わせてインターバル時間を調節してください。

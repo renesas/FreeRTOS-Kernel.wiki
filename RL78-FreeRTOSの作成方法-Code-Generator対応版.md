@@ -126,7 +126,7 @@
 
       1. システムタイマに使用する周辺タイマのクロックソースを設定します。  
          `プロジェクト・エクスプローラー`内の`コード生成` - `周辺機能` - `クロック生成器`をダブルクリックし、`クロック設定`タブを開きます。  
-         メイン・システム・クロックや周辺タイマに供給するクロックの周波数や関連事項を設定します。  
+         メイン・システム・クロックや周辺タイマに供給するクロックの周波数や関連事項を設定します。具体的には、`高速オンチップ・オシレータ`の`周波数`を`32`MHzに、`RTC、インターバル・タイマ`の動作クロックを`15 (fIL)`kHzに設定してください。  
          <a href="data/images/rl78g13_clock_settings_main_clock_ja.png" target="_blank"><img src="data/images/rl78g13_clock_settings_main_clock_ja.png"></a>
          <a href="data/images/rl78g13_clock_settings_clock_source_ja.png" target="_blank"><img src="data/images/rl78g13_clock_settings_clock_source_ja.png" height="240px"></a>
 

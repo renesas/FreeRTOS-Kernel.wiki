@@ -120,7 +120,7 @@ In the procedure for creation, a project for the following environment is given 
       1. Open the Smart Configurator (double-click on “<project name>.scfg” in `Project Explorer`).
 
       1. Set the clock source of the peripheral timer used for the system timer.  
-         Open the `Clocks` tabbed page of the Smart Configurator and set the frequency of the main system clock or the clock provided to the peripheral timer and related items.  
+         Open the `Clocks` tabbed page of the Smart Configurator and set the frequency of the main system clock or the clock provided to the peripheral timer and related items. Specifically, set the `Frequency` of the `High-speed on-chip oscillator` to `48` MHz, and set `fIHP` to `48` MHz.  
          <a href="data/images/rl78g24_clock_settings_main_clock_en.png" target="_blank"><img src="data/images/rl78g24_clock_settings_main_clock_en.png" height="240px"></a>
          <a href="data/images/rl78g24_clock_settings_clock_source_en.png" target="_blank"><img src="data/images/rl78g24_clock_settings_clock_source_en.png" height="240px"></a>
 
@@ -135,7 +135,7 @@ In the procedure for creation, a project for the following environment is given 
       1. Select `16 bit count mode` for `Operation` and `ITL000_ITL001` for `Resource`, then click on `Finish`.  
          <a href="data/images/rl78g24_timer_driver_addition_component_selection_2_en.png" target="_blank"><img src="data/images/rl78g24_timer_driver_addition_component_selection_2_en.png" height="240px"></a>
 
-      1. Select `ITL000_ITL001` (visible in the left pane on the `Components` tabbed page) that was selected earlier and set `1` `ms` for the `Interval value`.  
+      1. Select `ITL000_ITL001` (visible in the left pane on the `Components` tabbed page) that was selected earlier, set `Operation clock (fITL0)` to `fIHP` and `Clock source` to `fITL0`, and then set `1` `ms` for the `Interval value`.  
 
          ✅ **Note**:  
          When using a different RTOS tick frequency, adjust the interval value according to the RTOS tick frequency.
