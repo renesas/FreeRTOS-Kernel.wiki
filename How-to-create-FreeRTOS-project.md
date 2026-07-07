@@ -48,7 +48,7 @@ Overview of the procedure:
 
 ✅ **Note**
 
-* * The requirement for the system timer is that it is capable of generating interrupts at an interval of at least 1 ms (a frequency no greater than 1 kHz).
+* (*) The requirement for the system timer is that it is capable of generating interrupts at an interval of at least 1 ms (a frequency no greater than 1 kHz).
 
 ### How to create a FreeRTOS project for RX
 

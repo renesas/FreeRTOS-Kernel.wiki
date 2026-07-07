@@ -49,7 +49,7 @@ The “MCU Group” column lists microcontrollers for which operation has been c
 ## Restrictions (RL78 FreeRTOS)
 
 * Switching of register banks (the memory space for allocating general-purpose registers of the RL78 microcontroller) is not supported.
-* Interrupt nesting ([interrupt nesting](https://www.freertos.org/Documentation/02-Kernel/03-Supported-devices/02-Customization)) is not supported.
+* [Interrupt nesting](https://www.freertos.org/Documentation/02-Kernel/03-Supported-devices/02-Customization) is not supported.
 * Since task-switch requests are implemented by the software interrupt, **task switching is to be executed immediately after a task switch has been requested due to the specification**. This imposes the following restriction on the user application.
   * In an interrupt service routine (ISR), request a task switch (execute the `portYIELD_FROM_ISR` macro) in the last processing of the ISR.  
     For details on this restriction for the specification, refer to [Issue ticket #21](https://github.com/renesas/FreeRTOS-Kernel/issues/21#issuecomment-3684712111) of GitHub.
