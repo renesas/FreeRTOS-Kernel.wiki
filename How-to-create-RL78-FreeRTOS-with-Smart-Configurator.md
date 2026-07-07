@@ -54,7 +54,7 @@ In the procedure for creation, a project for the following environment is given 
       <a href="data/images/rl78g24_new_project_baremetal_minimal_selection_en.png" target="_blank"><img src="data/images/rl78g24_new_project_baremetal_minimal_selection_en.png" height="240px"></a>
 
    1. Change the C language standard to C99.  
-      Right-click on the project name in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source` - `Language`, and select `C99 language standard` for `Language standard of C language`.
+      Right-click on `<project name>` in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source` - `Language`, and select `C99 language standard` for `Language standard of C language`.
 
 1. **Adding FreeRTOS**
 
@@ -64,10 +64,10 @@ In the procedure for creation, a project for the following environment is given 
       * To [User project]: <project name>/src/kernel
 
    1. Exclude the examples of FreeRTOS from the targets for building.  
-      Right-click on the "<project name>/src/kernel/examples" folder in `Project Explorer` and select `Properties` - `C/C++ Build` - `Settings`, then select the `Exclude resource from build` checkbox.
+      Right-click on the `<project name>/src/kernel/examples` folder in `Project Explorer` and select `Properties` - `C/C++ Build` - `Settings`, then select the `Exclude resource from build` checkbox.
 
    1. Set the include path of the common part of FreeRTOS.  
-      Right-click on the project name in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source`, and add the following file path to `Include file directories`.
+      Right-click on `<project name>` in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source`, and add the following file path to `Include file directories`.
        * `"${workspace_loc:/${ProjName}/src/kernel/include}"`
 
 1. **Setting the portable layer of FreeRTOS**
@@ -75,14 +75,14 @@ In the procedure for creation, a project for the following environment is given 
    1. Set the portable layer for the CC-RL compiler and the memory management function as the targets for building.
 
       1. Start by setting portable layer as non-targets for building to simplify operations.  
-         Right-click on the "<project name>/src/kernel/portable" folder in `Project Explorer` and select `Properties` - `C/C++ Build` - `Settings`, then select the `Exclude resource from build` checkbox.
+         Right-click on the `<project name>/src/kernel/portable` folder in `Project Explorer` and select `Properties` - `C/C++ Build` - `Settings`, then select the `Exclude resource from build` checkbox.
 
       1. Return the portable layer for the CC-RL compiler back as a target for building.  
-         Right-click on the "<project name>/src/kernel/portable/Renesas/RL78" folder in `Project Explorer` and select `Properties` - `C/C++ Build` - `Settings`, then **deselect** the `Exclude resource from build` checkbox.
+         Right-click on the `<project name>/src/kernel/portable/Renesas/RL78` folder in `Project Explorer` and select `Properties` - `C/C++ Build` - `Settings`, then **deselect** the `Exclude resource from build` checkbox.
 
       1. Return the memory management function (heap_4.c) back as a target for building.  
-         Right-click on the "<project name>/src/kernel/portable/MemMang" folder in `Project Explorer` and select `Properties` - `C/C++ Build` - `Settings`, then **deselect** the `Exclude resource from build` checkbox.  
-         Next, right-click on the following files under the "<project name>/src/kernel/portable/MemMang" folder and select the `Properties` - `C/C++ Build` - `Settings`, then **select** the `Exclude resource from build` checkbox.
+         Right-click on the `<project name>/src/kernel/portable/MemMang` folder in `Project Explorer` and select `Properties` - `C/C++ Build` - `Settings`, then **deselect** the `Exclude resource from build` checkbox.  
+         Next, right-click on the following files under the `<project name>/src/kernel/portable/MemMang` folder and select the `Properties` - `C/C++ Build` - `Settings`, then **select** the `Exclude resource from build` checkbox.
          * heap_1.c
          * heap_2.c
          * heap_3.c
@@ -95,11 +95,11 @@ In the procedure for creation, a project for the following environment is given 
          <a href="data/images/rl78_porting_layer_settings_en.png" target="_blank"><img src="data/images/rl78_porting_layer_settings_en.png" height="240px"></a>
 
    1. Set the include path of the portable layer for the CC-RL compiler.  
-      Right-click on the project name in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source`, and add the following file path to `Include file directories`.
+      Right-click on `<project name>` in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source`, and add the following file path to `Include file directories`.
        * `"${workspace_loc:/${ProjName}/src/kernel/portable/Renesas/RL78}"`
 
    1. Check the interrupt handler of the software interrupt (vector interrupt that is generated by executing a `BRK` instruction).  
-      Confirm that the vector table number of `_vPortYield` in "<project name>/src/kernel/portable/Renesas/RL78/portasm.asm" is `0x7E`. (Since the vector table number of the software interrupt is `0x7E` in both the RL78/G23 and RL78/G24, if portasm.asm is the file copied from the Blinky Demo, no changes are required.)  
+      Confirm that the vector table number of `_vPortYield` in `<project name>/src/kernel/portable/Renesas/RL78/portasm.asm` is `0x7E`. (Since the vector table number of the software interrupt is `0x7E` in both the RL78/G23 and RL78/G24, if portasm.asm is the file copied from the Blinky Demo, no changes are required.)  
 
       ```C
       ;   /* brk */
@@ -118,7 +118,7 @@ In the procedure for creation, a project for the following environment is given 
       ✅ **Note**:  
       Although **setting up hardware is properly a procedure that should be performed independently of the setting of the system timer**, it is explained here as part of the setting of the system timer for convenience.
 
-      1. Open the Smart Configurator (double-click on “<project name>.scfg” in `Project Explorer`).
+      1. Open the Smart Configurator (double-click on `<project name>.scfg` in `Project Explorer`).
 
       1. Set the clock source of the peripheral timer used for the system timer.  
          Open the `Clocks` tabbed page of the Smart Configurator and set the frequency of the main system clock or the clock provided to the peripheral timer and related items. Specifically, set the `Frequency` of the `High-speed on-chip oscillator` to `48` MHz, and set `fIHP` to `48` MHz.  
@@ -143,7 +143,7 @@ In the procedure for creation, a project for the following environment is given 
          <a href="data/images/rl78g24_timer_driver_addition_detail_settings_en.png" target="_blank"><img src="data/images/rl78g24_timer_driver_addition_detail_settings_en.png" height="240px"></a>
 
    1. Check the interrupt handler for the system timer.  
-      Confirm that the vector table number of `_vPortTickISR` in "<project name>/src/kernel/portable/Renesas/RL78/portasm.asm" is `0x38`. (Since the vector table number of the interrupt of the system timer (`ITL000_ITL001`) used in the [operating environment](#operating-environment) is `0x38`, if portasm.asm is the file copied from the Blinky Demo, no changes are required.)  
+      Confirm that the vector table number of `_vPortTickISR` in `<project name>/src/kernel/portable/Renesas/RL78/portasm.asm` is `0x38`. (Since the vector table number of the interrupt of the system timer (`ITL000_ITL001`) used in the [operating environment](#operating-environment) is `0x38`, if portasm.asm is the file copied from the Blinky Demo, no changes are required.)  
 
       ```C
       ;   /* 32bit interval timer */
@@ -155,9 +155,9 @@ In the procedure for creation, a project for the following environment is given 
 
    1. Exclude the default interrupt handler included in the code generated by the Code Generator from the targets for building.  
 
-      1. Open the Smart Configurator (double-click on “<project name>.scfg” in `Project Explorer`) and click on `Generate Code`. This operation automatically generates the default interrupt handler that is included in code generated by the Code Generator.
+      1. Open the Smart Configurator (double-click on `<project name>.scfg` in `Project Explorer`) and click on `Generate Code`. This operation automatically generates the default interrupt handler that is included in code generated by the Code Generator.
 
-      1. Right-click on the "<project name>/src/smc_gen/general/r_cg_itl_common_user.c" file in `Project Explorer` and select `Properties` - `C/C++ Build` - `Settings`, then select the `Exclude resource from build` checkbox.
+      1. Right-click on the `<project name>/src/smc_gen/general/r_cg_itl_common_user.c` file in `Project Explorer` and select `Properties` - `C/C++ Build` - `Settings`, then select the `Exclude resource from build` checkbox.
 
          ✅ **Note**:  
          When using another microcontroller or peripheral timer, a different file is used for implementing the default interrupt handler.
@@ -171,10 +171,10 @@ In the procedure for creation, a project for the following environment is given 
          * To [User project]: <project name>/src/application/config
 
       1. Set the include path of the settings of FreeRTOS.  
-         Right-click on the project name in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source`, and add the following file path to `Include file directories`.
+         Right-click on `<project name>` in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source`, and add the following file path to `Include file directories`.
          * `"${workspace_loc:/${ProjName}/src/application/config}"`
 
-      1. Adjust the setting macros of "src/application/config/FreeRTOSConfig.h" to suit the requirements of the user system.  
+      1. Adjust the setting macros of `src/application/config/FreeRTOSConfig.h` to suit the requirements of the user system.  
          For details on the setting macros, refer to the [official Web page](https://www.freertos.org/Documentation/02-Kernel/03-Supported-devices/02-Customization).
 
          ✅ **Note**:  
@@ -187,7 +187,7 @@ In the procedure for creation, a project for the following environment is given 
          * To [User project]: <project name>/src/application/startup
 
       1. Set the include path for the startup of FreeRTOS.  
-         Right-click on the project name in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source`, and add the following file path to `Include file directories`.
+         Right-click on `<project name>` in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source`, and add the following file path to `Include file directories`.
          * `"${workspace_loc:/${ProjName}/src/application/startup}"`
 
       1. Change the hook function file copied from the Blinky Demo (for RL78/G23) to match the [operating environment](#operating-environment).  
@@ -199,19 +199,19 @@ In the procedure for creation, a project for the following environment is given 
          When using another microcontroller or peripheral timer, modify the hook function to suit the requirements of the user system.
 
       1. Implement the kernel startup processing.  
-         Change `main()` so that after the calling of `Processing_Before_Start_Kernel()` in "src/application/startup/freertos_user.c", `vTaskStartScheduler()` is called.  
-         `Processing_Before_Start_Kernel()` copied from the Blinky Demo generates a task with `main_task()` in "src/application/app/main.c" as the entry function. If you are going to use this without change, add an implementation of `main_task()` to the user application.
+         Change `main()` so that after the calling of `Processing_Before_Start_Kernel()` in `src/application/startup/freertos_user.c`, `vTaskStartScheduler()` is called.  
+         `Processing_Before_Start_Kernel()` copied from the Blinky Demo generates a task with `main_task()` in `src/application/app/main.c` as the entry function. If you are going to use this without change, add an implementation of `main_task()` to the user application.
 
          ✅ **Note**:  
          `Processing_Before_Start_Kernel()` is provided for the purpose of generating RTOS objects before the scheduler of the kernel is started. The implementation or calling of this function is arbitrary and can be changed to suit the requirements of the user system.
 
    1. Integrate the code generated by the Code Generator with FreeRTOS.  
 
-      1. Open the Smart Configurator (double-click on “<project name>.scfg” in `Project Explorer`) and click on `Generate Code`.
+      1. Open the Smart Configurator (double-click on `<project name>.scfg` in `Project Explorer`) and click on `Generate Code`.
 
-      1. Change the setting of `BSP_CFG_RTOS_USED` in "src/smc_gen/r_config/r_bsp_config.h" to `1`.
+      1. Change the setting of `BSP_CFG_RTOS_USED` in `src/smc_gen/r_config/r_bsp_config.h` to `1`.
 
-      1. Change the setting of `BSP_CFG_ASM_RTOS_USED` in "src/smc_gen/r_config/r_bsp_config.inc" to `1`.
+      1. Change the setting of `BSP_CFG_ASM_RTOS_USED` in `src/smc_gen/r_config/r_bsp_config.inc` to `1`.
 
 1. **Implementing the user application**
 
@@ -220,7 +220,7 @@ In the procedure for creation, a project for the following environment is given 
       * To [User project]: <project name>/src/application/app
 
    1. Set the include path of the user application.  
-      Right-click on the project name in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source`, and add the following file path to `Include file directories`.
+      Right-click on `<project name>` in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source`, and add the following file path to `Include file directories`.
       * `"${workspace_loc:/${ProjName}/src/application/app}"`
 
    1. Set the LED connection pins (the P62 port pin for LED1 and P63 port pin for LED2) through the Smart Configurator.  
@@ -236,10 +236,10 @@ In the procedure for creation, a project for the following environment is given 
 
       1. Click on `Generate Code` in the Smart Configurator.
 
-   1. Delete "src/<project name>.c".  
-      This is to avoid overlapping with `main()` existing in "src/application/app/main.c".
+   1. Delete `src/<project name>.c`.  
+      This is to avoid overlapping with `main()` existing in `src/application/app/main.c`.
 
-   1. Open the Smart Configurator (double-click on “<project name>.scfg” in `Project Explorer`) and click on `Generate Code`.  
+   1. Open the Smart Configurator (double-click on `<project name>.scfg` in `Project Explorer`) and click on `Generate Code`.  
       This operation automatically generates the source code for the code (and SIS modules) that were set with the Smart Configurator.
 
    ✅ **Note**:  
@@ -261,7 +261,7 @@ In the procedure for creation, a project for the following environment is given 
 
 1. **Building and program execution**
 
-   1. Right-click on the project name in `Project Explorer` and select `Build Project`.
+   1. Right-click on `<project name>` in `Project Explorer` and select `Build Project`.
 
    1. After building has finished successfully, start the debugger by selecting `Run` menu - `Debug` - `2 Renesas GDB Hardware Debugging`, then execute the program.
 
