@@ -82,13 +82,14 @@ In the procedure for creation, a project for the following environment is given 
 
       1. Return the memory management function (heap_4.c) back as a target for building.  
          Right-click on the "<project name>/src/kernel/portable/MemMang" folder in `Project Explorer` and select `Properties` - `C/C++ Build` - `Settings`, then **deselect** the `Exclude resource from build` checkbox.  
-         Next, right-click on the following files under the "<project name>/src/kernel/portable/MemMang" folder and select the `Properties` - `C/C++ Build` - `Settings`, then **select** the `Exclude resource from build` checkbox.  
-         ✅ **Note**:  
-         Since the operation of excluding targets from building cannot be performed for multiple files at the same time, files must be excluded from building one at a time.
+         Next, right-click on the following files under the "<project name>/src/kernel/portable/MemMang" folder and select the `Properties` - `C/C++ Build` - `Settings`, then **select** the `Exclude resource from build` checkbox.
          * heap_1.c
          * heap_2.c
          * heap_3.c
          * heap_5.c
+
+         ✅ **Note**:  
+         Since the operation of excluding targets from building cannot be performed for multiple files at the same time, files must be excluded from building one at a time.
 
       1. If the settings have been made correctly, the portable layer settings in `Project Explorer` will become as follows:  
          <a href="data/images/rl78_porting_layer_settings_en.png" target="_blank"><img src="data/images/rl78_porting_layer_settings_en.png" height="240px"></a>
