@@ -46,6 +46,7 @@
    1. e<sup>2</sup> studioを起動後、`ファイル`メニュー - `新規` - `Renesas C/C++ Project` - `Renesas RL78`を実行し、新規プロジェクト作成ウィザードを開いてください。
 
    1. `Renesas CC-RL C/C++ Executable Project` - `<プロジェクト名>`入力の後、使用する`ターゲット・デバイス`を選択してください。RL78/G13 Target Boardを使用する場合、`Target Board`は専用設定が用意されていないため`Custom`を選択し、`ターゲット・デバイス`に`R5F100LE`を指定します。  
+      その後、`次へ`を実行してください。  
       <a href="data/images/rl78g13_new_project_board_device_selection_ja.png" target="_blank"><img src="data/images/rl78g13_new_project_board_device_selection_ja.png" height="240px"></a>
 
    1. `Use 周辺コード生成`にチェック - `終了`を実行してください。  

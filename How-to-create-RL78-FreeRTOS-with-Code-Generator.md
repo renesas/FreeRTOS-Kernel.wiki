@@ -46,6 +46,7 @@ In the procedure for creation, a project for the following environment is given 
    1. After invoking e<sup>2</sup> studio, select `File` menu - `New` - `Renesas C/C++ Project` - `Renesas RL78` to open the wizard for creating a new project.
 
    1. Select `Renesas CC-RL C/C++ Executable Project`, enter the project name in `<Project name>`, and select the `Target Device` to be used. When using the RL78/G13 target board, select `Custom` for `Target Board` because no specific settings have been prepared and select `R5F100LE` as the `Target Device`.  
+      After that, click on `Next`.  
       <a href="data/images/rl78g13_new_project_board_device_selection_en.png" target="_blank"><img src="data/images/rl78g13_new_project_board_device_selection_en.png" height="240px"></a>
 
    1. Select the `Use Peripheral Code Generator` checkbox and click on `Finish`.  
