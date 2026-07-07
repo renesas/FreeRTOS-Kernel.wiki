@@ -41,7 +41,7 @@ In the procedure for creation, a project for the following environment is given 
 
 ### Creation Procedure
 
-1. Creating a bare-metal project
+1. **Creating a bare-metal project**
 
    1. After invoking e<sup>2</sup> studio, select `File` menu - `New` - `Renesas C/C++ Project` - `Renesas RL78` to open the wizard for creating a new project.
 
@@ -58,7 +58,7 @@ In the procedure for creation, a project for the following environment is given 
    1. Change the C language standard to C99.  
       Right-click on the project name in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source` - `Language`, and select `C99 language standard` for `Language standard of C language`.
 
-1. Adding FreeRTOS
+1. **Adding FreeRTOS**
 
    1. Add the FreeRTOS kernel for the CC-RL to the bare-metal project of the user.  
       Copy the directory of the kernel of the FreeRTOS supplied with the Blinky Demo to the project.
@@ -72,7 +72,7 @@ In the procedure for creation, a project for the following environment is given 
       Right-click on the project name in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source`, and add the following file path to `Include file directories`.
        * `"${workspace_loc:/${ProjName}/src/kernel/include}"`
 
-1. Setting the portable layer of FreeRTOS
+1. **Setting the portable layer of FreeRTOS**
 
    1. Set the portable layer for the CC-RL compiler and the memory management function as the targets for building.
 
@@ -111,7 +111,7 @@ In the procedure for creation, a project for the following environment is given 
       ✅ **Note**:  
       When using another microcontroller, check the vector table number of the software interrupt in the hardware manual and change it as required.  
 
-1. Setting the system timer
+1. **Setting the system timer**
 
    For the specifications of the system timer given as examples in this procedure, see the [operating environment](#operating-environment).
 
@@ -173,7 +173,7 @@ In the procedure for creation, a project for the following environment is given 
       /* End user code. Do not edit comment generated here */
       ```
 
-1. Implementing FreeRTOS-related applications
+1. **Implementing FreeRTOS-related applications**
 
    1. Make FreeRTOS settings.
 
@@ -214,7 +214,7 @@ In the procedure for creation, a project for the following environment is given 
          ✅ **Note**:  
          `Processing_Before_Start_Kernel()` is provided for the purpose of generating RTOS objects before the scheduler of the kernel is started. The implementation or calling of this function is arbitrary and can be changed to suit the requirements of the user system.
 
-1. Implementing the user application
+1. **Implementing the user application**
 
    1. Copy the directory of the user application supplied with the Blinky Demo to the project.
       * From [Blinky Demo]: r20an0819xx0100-rl78/RL78/rl78g14_fpb_blinky/src/application/app
@@ -250,7 +250,7 @@ In the procedure for creation, a project for the following environment is given 
    ✅ **Note**:  
    When implementing an original user application, implement the tasks, peripheral drivers, and interrupt handlers. A peripheral driver made by Renesas can be added through the Peripheral Code Generator.
 
-1. Debug configurations
+1. **Debug configurations**
 
    Make the following settings according to the debug configurations shown in the [development environment](#development-environment).
 
@@ -275,7 +275,7 @@ In the procedure for creation, a project for the following environment is given 
 
    1. After setting the other debug configurations as required, click on `Apply` to fix the settings.
 
-1. Building and program execution
+1. **Building and program execution**
 
    1. Right-click on the project name in `Project Explorer` and select `Build Project`.
 
