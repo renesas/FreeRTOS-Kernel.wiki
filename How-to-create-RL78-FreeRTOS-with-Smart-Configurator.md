@@ -193,7 +193,7 @@ In the procedure for creation, a project for the following environment is given 
       1. Change the hook function file copied from the Blinky Demo (for RL78/G23) to match the [operating environment](#operating-environment).  
          Specifically, change the following two points.
          * `vApplicationSetupTimerInterrupt()` (in `freertos_user.c`): Change the code so that `R_Config_ITL000_ITL001_Start()` is called instead of `R_Config_ITL_Start()`.
-         * `vApplicationTickHook()` (in `freertos_start.c`): Add `ITLS0 = 0U;` to the body of the function. This is for setting the interrupt request signal (INTITL) for each of the timer interrupts to the low level (for details, see the hardware manual).
+         * `vApplicationTickHook()` (in `freertos_start.c`): Confirm that `ITLS0 = 0U;` is implemented in the body of the function. This is for setting the interrupt request signal (INTITL) for each of the timer interrupts to the low level (for details, see the hardware manual).
 
          ✅ **Note**:  
          When using another microcontroller or peripheral timer, modify the hook function to suit the requirements of the user system.
@@ -228,7 +228,7 @@ In the procedure for creation, a project for the following environment is given 
 
       1. Install the driver for the I/O ports.  
          On the `Components` tabbed page of the Smart Configurator, select `Add component` to open the Software Component Selection window.  
-         Select `Ports` as the component type and install the driver of the I/O ports.
+         Select `Ports` as the component type and click on `Next`. After that, select `Port` for `Resource`, then click on `Finish`.
 
       1. In the pane for making detailed settings of the `Port` driver on the `Components` tabbed page of the Smart Configurator, select the `PORT6` checkbox.
 
