@@ -235,6 +235,28 @@
 
       1. Blinkyデモのソースコード（`src/application/app/user_task.c`）内のLEDポート操作箇所も実際のポート番号に合わせて修正します。
 
+         ```C
+         void vUserTask1(void *pvParameters)
+         {
+             ...
+                 // /* LED0 */
+                 // P4_bit.no3 ^= 1;
+                 /* LED1 */
+                 P6_bit.no2 ^= 1;
+             ...
+         }
+
+         void vUserTask2(void *pvParameters)
+         {
+             ...
+                 // /* LED1 */
+                 // P4_bit.no4 ^= 1;
+                 /* LED2 */
+                 P6_bit.no3 ^= 1;
+             ...
+         }
+         ```
+
    1. "src/r_main.c"を削除します。  
       "src/application/app/main.c"に存在する`main()`との重複を解消するためです。
 
@@ -243,6 +265,16 @@
       1. "src/application/config/FreeRTOSConfig.h"内の`configTOTAL_HEAP_SIZE`を`2048`に変更してください。
 
       1. "src/application/app/user_task.c"内の`xTaskCreate()`の第3引数（`uxStackDepth`）の値を`128`に変更してください（"UserTask1"と"UserTask2"それぞれ）。
+
+         ```C
+         void user_task_start(void)
+         {
+             // xTaskCreate (vUserTask1, "UserTask1", 256, NULL, CFG_TSKPRI_USER_TASK1, &tskhdl_user_task1);
+             // xTaskCreate (vUserTask2, "UserTask2", 256, NULL, CFG_TSKPRI_USER_TASK2, &tskhdl_user_task2);
+             xTaskCreate (vUserTask1, "UserTask1", 128, NULL, CFG_TSKPRI_USER_TASK1, &tskhdl_user_task1);
+             xTaskCreate (vUserTask2, "UserTask2", 128, NULL, CFG_TSKPRI_USER_TASK2, &tskhdl_user_task2);
+         }
+         ```
 
    1. `プロジェクト・エクスプローラー`内の`コード生成` - `周辺機能`をダブルクリックして表示される`コード生成`パースペクティブを開き、`コードを生成する`を実行します。  
       これにより、周辺コード生成上で設定した機能のソースコードが自動生成されます。

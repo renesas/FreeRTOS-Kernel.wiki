@@ -235,6 +235,28 @@ In the procedure for creation, a project for the following environment is given 
 
       1. Modify the code related to operating the LED port pins in the source code (`src/application/app/user_task.c`) of the Blinky Demo to match the actual port and pin numbers.
 
+         ```C
+         void vUserTask1(void *pvParameters)
+         {
+             ...
+                 // /* LED0 */
+                 // P4_bit.no3 ^= 1;
+                 /* LED1 */
+                 P6_bit.no2 ^= 1;
+             ...
+         }
+
+         void vUserTask2(void *pvParameters)
+         {
+             ...
+                 // /* LED1 */
+                 // P4_bit.no4 ^= 1;
+                 /* LED2 */
+                 P6_bit.no3 ^= 1;
+             ...
+         }
+         ```
+
    1. Delete "src/r_main.c".  
       This is to avoid overlapping with `main()` existing in "src/application/app/main.c".
 
@@ -243,6 +265,16 @@ In the procedure for creation, a project for the following environment is given 
       1. Change `configTOTAL_HEAP_SIZE` in "src/application/config/FreeRTOSConfig.h" to `2048`.
 
       1. Change the value of the third argument (`uxStackDepth`) of `xTaskCreate()` in "src/application/app/user_task.c" to `128` (respectively for "UserTask1" and "UserTask2").
+
+         ```C
+         void user_task_start(void)
+         {
+             // xTaskCreate (vUserTask1, "UserTask1", 256, NULL, CFG_TSKPRI_USER_TASK1, &tskhdl_user_task1);
+             // xTaskCreate (vUserTask2, "UserTask2", 256, NULL, CFG_TSKPRI_USER_TASK2, &tskhdl_user_task2);
+             xTaskCreate (vUserTask1, "UserTask1", 128, NULL, CFG_TSKPRI_USER_TASK1, &tskhdl_user_task1);
+             xTaskCreate (vUserTask2, "UserTask2", 128, NULL, CFG_TSKPRI_USER_TASK2, &tskhdl_user_task2);
+         }
+         ```
 
    1. Double-click on `Code Generator` - `Peripheral Functions` in `Project Explorer` to open the `Code Generator` perspective and click on `Generate Code`.  
       This operation automatically generates the source code for the functions that were set in the Peripheral Code Generator.
