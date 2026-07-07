@@ -34,7 +34,7 @@
 
 ✅ **Note**:
 
-* CC-RL向けPorting層を含むFreeRTOSはBlinkyデモに同梱されています。プロジェクト作成前にこれを**ダウンロードしてください**。
+* CC-RL向けPortable層を含むFreeRTOSはBlinkyデモに同梱されています。プロジェクト作成前にこれを**ダウンロードしてください**。
 * 上表で言及のない動作環境項目は、Blinkyデモの仕様に従います。
 * ユーザーのシステム要件に合わせて動作環境をカスタマイズしてください。
 * RL78/G13のMCUや周辺機能の詳細は、[RL78/G13 ハードウェアマニュアル](https://www.renesas.com/ja/document/man/rl78g13-users-manual-hardware)を参照してください。
@@ -71,14 +71,14 @@
       `プロジェクト・エクスプローラー`内のプロジェクトを右クリックし、`プロパティ` - `C/C++ ビルド` - `設定` - `ツール設定`タブ - `Compiler` - `ソース` - `インクルード・ファイルを検索するフォルダ`に以下のファイルパスを追加してください。
        * `"${workspace_loc:/${ProjName}/src/kernel/include}"`
 
-1. FreeRTOS Porting層の設定
+1. FreeRTOS Portable層の設定
 
-   1. CC-RL向けPorting層とメモリ管理機能のみをビルド対象に設定します。
+   1. CC-RL向けPortable層とメモリ管理機能のみをビルド対象に設定します。
 
-      1. 操作簡略化のために、最初にすべてのPorting層をビルド対象外にします。  
+      1. 操作簡略化のために、最初にすべてのPortable層をビルド対象外にします。  
          `プロジェクト・エクスプローラー`内の"<プロジェクト名>/src/kernel/portable"フォルダを右クリックし、`プロパティ` - `C/C++ ビルド` - `設定` - `ビルドからリソースを除外`のチェックを付けてください。
 
-      1. CC-RL向けPorting層をビルド対象に戻します。  
+      1. CC-RL向けPortable層をビルド対象に戻します。  
          `プロジェクト・エクスプローラー`内の"<プロジェクト名>/src/kernel/portable/Renesas/RL78"フォルダを右クリックし、`プロパティ` - `C/C++ ビルド` - `設定` - `ビルドからリソースを除外`の**チェックを外してください**。
 
       1. メモリ管理機能（heap_4.c）をビルド対象に戻します。  
@@ -91,10 +91,10 @@
          * heap_3.c
          * heap_5.c
 
-      1. 正しく設定できている場合、`プロジェクト・エクスプローラー`内のPorting層は下図のようになります。  
+      1. 正しく設定できている場合、`プロジェクト・エクスプローラー`内のPortable層は下図のようになります。  
          <a href="data/images/rl78_porting_layer_settings_ja.png" target="_blank"><img src="data/images/rl78_porting_layer_settings_ja.png" height="240px"></a>
 
-   1. CC-RL向けPorting層のインクルードパスを設定します。  
+   1. CC-RL向けPortable層のインクルードパスを設定します。  
       `プロジェクト・エクスプローラー`内のプロジェクトを右クリックし、`プロパティ` - `C/C++ ビルド` - `設定` - `ツール設定`タブ - `Compiler` - `ソース` - `インクルード・ファイルを検索するフォルダ`に以下のファイルパスを追加してください。
        * `"${workspace_loc:/${ProjName}/src/kernel/portable/Renesas/RL78}"`
 

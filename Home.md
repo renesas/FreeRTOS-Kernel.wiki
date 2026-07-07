@@ -54,7 +54,7 @@ The official contact point for support from Renesas is accessible through the li
   * Support Tickets
     * Use tickets if you need individual support.
     * **Caution**
-      * The targets for support by this method are limited to **[porting layers](https://github.com/renesas/FreeRTOS-Kernel/tree/master/portable/Renesas) for Renesas microcontrollers**. This is because the FreeRTOS that underlies this product is open-source software.
+      * The targets for support by this method are limited to **[portable layer](https://github.com/renesas/FreeRTOS-Kernel/tree/master/portable/Renesas) for Renesas microcontrollers**. This is because the FreeRTOS that underlies this product is open-source software.
       * **You can ask general technical questions related to FreeRTOS in the following FreeRTOS forums.**
 
 ### FreeRTOS.org Support

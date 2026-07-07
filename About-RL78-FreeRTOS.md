@@ -7,7 +7,7 @@
 
 ## Supported MCUs (RL78 FreeRTOS)
 
-A list of the microcontrollers supported by FreeRTOS for the RL78 and folders of the porting layers that must be selected are summarized in the table below. Links to the methods for creating projects for each MCU (Code Generator support or Smart Configurator support) are also given in the table.  
+A list of the microcontrollers supported by FreeRTOS for the RL78 and folders of the portable layer that must be selected are summarized in the table below. Links to the methods for creating projects for each MCU (Code Generator support or Smart Configurator support) are also given in the table.  
 The “MCU Group” column lists microcontrollers for which operation has been confirmed and that have at least 4 Kbytes of RAM (the RL78 FreeRTOS kernel uses approx. 8 Kbytes of ROM and approx. 4 Kbytes of RAM). Users cannot receive technical support through “support tickets” for [Renesas Technical Support](Home.md#renesas-support) in the case of microcontrollers for which operation has not yet been confirmed.
 
 <table>
@@ -15,7 +15,7 @@ The “MCU Group” column lists microcontrollers for which operation has been c
   <tbody>
     <tr>
       <th style="text-align: center;" colspan="2">RL78 MCU</th>
-      <th style="text-align: center;">Porting Layer</th>
+      <th style="text-align: center;">Portable Layer</th>
       <th style="text-align: center;" rowspan="2">Methods for Creating Projects</th>
     </tr>
     <tr>

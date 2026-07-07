@@ -7,7 +7,7 @@
 
 ## サポートMCU (RL78 FreeRTOS)
 
-RL78 FreeRTOSがサポートするMCUの一覧、および、選択すべきPorting層のフォルダを下表にまとめます。また、各MCUのプロジェクト作成方法（Code Generator対応／Smart Configurator対応）へのリンクも表中に示します。  
+RL78 FreeRTOSがサポートするMCUの一覧、および、選択すべきPortable層のフォルダを下表にまとめます。また、各MCUのプロジェクト作成方法（Code Generator対応／Smart Configurator対応）へのリンクも表中に示します。  
 「MCU Group」列は、RAM 4KB 以上の動作確認済みのMCUを表します。（RL78 FreeRTOS KernelはROM 約8KB/RAM 約4KBを使用します。）動作未確認のMCUは、[Renesas技術サポート](ホーム.md#renesas-サポート)の「サポートチケット」による技術サポート対象外となっております。
 
 <table>
@@ -15,7 +15,7 @@ RL78 FreeRTOSがサポートするMCUの一覧、および、選択すべきPort
   <tbody>
     <tr>
       <th style="text-align: center;" colspan="2">RL78 MCU</th>
-      <th style="text-align: center;">Porting Layer</th>
+      <th style="text-align: center;">Portable Layer</th>
       <th style="text-align: center;" rowspan="2">プロジェクト作成方法</th>
     </tr>
     <tr>

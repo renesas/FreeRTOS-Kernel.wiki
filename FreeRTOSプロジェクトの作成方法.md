@@ -23,7 +23,7 @@ title: Flow of creating a FreeRTOS project
 flowchart TD
     n1[Create e2 studio project]
     n2[Add FreeRTOS]
-    n3[Set up FreeRTOS porting layer]
+    n3[Set up FreeRTOS portable layer]
     n4[Set up system timer]
     n5[Implement application related to FreeRTOS]
     n6[Implement user application]
@@ -40,7 +40,7 @@ flowchart TD
 
 * `Create e2 studio project`: e<sup>2</sup> studioプロジェクトを新規作成します。
 * `Add FreeRTOS`: FreeRTOSのソースファイルをプロジェクトに追加します。
-* `Set up FreeRTOS porting layer`: MCU依存の実装（FreeRTOSポーティング層）をe<sup>2</sup> studioプロジェクトに設定します。
+* `Set up FreeRTOS portable layer`: MCU依存の実装（FreeRTOS Portable層）をe<sup>2</sup> studioプロジェクトに設定します。
 * `Set up system timer`: FreeRTOSのシステムタイマとして使用する周辺タイマのドライバをe<sup>2</sup> studioプロジェクトに導入・設定します。  
   **作業を始める前に使用したい周辺タイマを検討しておく**（※）と、その後の作業をスムーズに行えます。
 * `Implement application related to FreeRTOS`: FreeRTOSに関連するアプリケーション層（FreeRTOS設定やFreeRTOS開始処理など）の実装を行います。
@@ -63,7 +63,7 @@ PG機能に対応していないRX MCUは、`Create e2 studio project`手順か�
 ### RL78 FreeRTOSプロジェクトの作成方法
 
 RL78 MCUはFreeRTOSプロジェクトのPG機能に対応していません。そのため、`Create e2 studio project`手順から順に手動で実施する必要があります。  
-特に`Add FreeRTOS`手順について、**事前にダウンロードした[Blinkyデモ](https://www.renesas.com/ja/document/scd/rl78g14-rl78g23-freertos-blinky-demo-sample-code)** 内のFreeRTOSを使用してください。このFreeRTOSには、CC-RL向けFreeRTOS Porting層が含まれています。
+特に`Add FreeRTOS`手順について、**事前にダウンロードした[Blinkyデモ](https://www.renesas.com/ja/document/scd/rl78g14-rl78g23-freertos-blinky-demo-sample-code)** 内のFreeRTOSを使用してください。このFreeRTOSには、CC-RL向けFreeRTOS Portable層が含まれています。
 
 手順の詳細は以下のページを参照してください。MCUが利用できるe<sup>2</sup> studioの"Coding Assistant settings"機能（**Code Generator対応/Smart Configurator対応**）によって手順が異なるため、ページを分けています。
 

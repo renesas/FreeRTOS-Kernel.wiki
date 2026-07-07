@@ -34,7 +34,7 @@ In the procedure for creation, a project for the following operating environment
 
 ✅ **Note**:
 
-* A demonstration program, the Blinky Demo, is supplied with FreeRTOS for CC-RL including the porting layers. **Download** this before creating a project.
+* A demonstration program, the Blinky Demo, is supplied with FreeRTOS for CC-RL including the portable layer. **Download** this before creating a project.
 * The items of the operating environment, which are not referred to in the above table, conform with the specifications of the Blinky Demo.
 * Customize the operating environment to suit the requirements of the user system.
 * For details on the RL78/G24 microcontroller or peripheral functions, refer to the [RL78/G24 User’s Manual: Hardware](https://www.renesas.com/en/document/mah/rl78g24-users-manual-hardware-rev120).
@@ -69,14 +69,14 @@ In the procedure for creation, a project for the following operating environment
       Right-click on the project name in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source`, and add the following file path to `Include file directories`.
        * `"${workspace_loc:/${ProjName}/src/kernel/include}"`
 
-1. Setting the porting layers of FreeRTOS
+1. Setting the portable layer of FreeRTOS
 
-   1. Set the porting layers for the CC-RL compiler and the memory management function as the targets for building.
+   1. Set the portable layer for the CC-RL compiler and the memory management function as the targets for building.
 
-      1. Start by setting all porting layers as non-targets for building to simplify operations.  
+      1. Start by setting portable layer as non-targets for building to simplify operations.  
          Right-click on the "<project name>/src/kernel/portable" folder in `Project Explorer` and select `Properties` - `C/C++ Build` - `Settings`, then select the `Exclude resource from build` checkbox.
 
-      1. Return the porting layers for the CC-RL compiler back as a target for building.  
+      1. Return the portable layer for the CC-RL compiler back as a target for building.  
          Right-click on the "<project name>/src/kernel/portable/Renesas/RL78" folder in `Project Explorer` and select `Properties` - `C/C++ Build` - `Settings`, then **deselect** the `Exclude resource from build` checkbox.
 
       1. Return the memory management function (heap_4.c) back as a target for building.  
@@ -89,10 +89,10 @@ In the procedure for creation, a project for the following operating environment
          * heap_3.c
          * heap_5.c
 
-      1. If the settings have been made correctly, the porting layer settings in `Project Explorer` will become as follows:  
+      1. If the settings have been made correctly, the portable layer settings in `Project Explorer` will become as follows:  
          <a href="data/images/rl78_porting_layer_settings_en.png" target="_blank"><img src="data/images/rl78_porting_layer_settings_en.png" height="240px"></a>
 
-   1. Set the include path of the porting layers for the CC-RL compiler.  
+   1. Set the include path of the portable layer for the CC-RL compiler.  
       Right-click on the project name in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source`, and add the following file path to `Include file directories`.
        * `"${workspace_loc:/${ProjName}/src/kernel/portable/Renesas/RL78}"`
 
