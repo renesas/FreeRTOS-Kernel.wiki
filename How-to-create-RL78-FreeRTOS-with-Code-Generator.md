@@ -11,7 +11,7 @@ The procedure for creating a FreeRTOS project for an RL78 microcontroller suppor
 
 ### Environment for the Procedure
 
-In the procedure for creation, a project for the following operating environment is given as an example.
+In the procedure for creation, a project for the following environment is given as an example.
 
 #### Development Environment
 
@@ -34,7 +34,7 @@ In the procedure for creation, a project for the following operating environment
 
 ✅ **Note**:
 
-* A demonstration program, the Blinky Demo, is supplied with FreeRTOS for CC-RL including the portable layer. **Download** this before creating a project.
+* A demonstration program, the Blinky Demo, includes FreeRTOS which includes the portable layer for CC-RL. **Download** this before creating a project.
 * The items of the operating environment, which are not referred to in the above table, conform with the specifications of the Blinky Demo.
 * Customize the operating environment to suit the requirements of the user system.
 * For details on the RL78/G13 microcontroller or peripheral functions, refer to the [RL78/G13 User’s Manual: Hardware](https://www.renesas.com/en/document/man/rl78g13-users-manual-hardware).
@@ -280,4 +280,4 @@ In the procedure for creation, a project for the following operating environment
    1. After building has finished successfully, start the debugger by selecting `Run` menu - `Debug`, then execute the program.
 
    1. Confirm that the program is running normally.  
-      When the user application of the Blinky Demo is in use, LED1 and LED2 will alternately blink on and off.
+      When the user application of the Blinky Demo is in use, LED1 and LED2 will blink on and off.
