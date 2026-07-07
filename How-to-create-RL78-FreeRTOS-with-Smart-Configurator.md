@@ -45,7 +45,7 @@ In the procedure for creation, a project for the following environment is given 
 
    1. After invoking e<sup>2</sup> studio, select `File` menu - `New` - `Renesas C/C++ Project` - `Renesas RL78` to open the wizard for creating a new project.
 
-   1. Select `Renesas CC-RL C/C++ Executable Project`, enter the project name in `<Project name>`, and select the `Target Board` and `Target Device` to be used.  
+   1. Select `Renesas CC-RL C/C++ Executable Project`, enter the project name in `<Project name>`, and select `RL78G24_FastPrototypingBoard` for `Target Board` (and `Target Device` to be used).  
       After that, click on `Next`.  
       <a href="data/images/rl78g24_new_project_board_device_selection_en.png" target="_blank"><img src="data/images/rl78g24_new_project_board_device_selection_en.png" height="240px"></a>
 

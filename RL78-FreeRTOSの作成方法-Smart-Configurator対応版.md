@@ -45,7 +45,7 @@
 
    1. e<sup>2</sup> studioを起動後、`ファイル`メニュー - `新規` - `Renesas C/C++ Project` - `Renesas RL78`を実行し、新規プロジェクト作成ウィザードを開いてください。
 
-   1. `Renesas CC-RL C/C++ Executable Project` - `<プロジェクト名>`入力の後、`Target Board`に`RL78G24_FastPrototypingBoard`と`ターゲット・デバイス`を選択します。  
+   1. `Renesas CC-RL C/C++ Executable Project` - `<プロジェクト名>`入力の後、`Target Board`に`RL78G24_FastPrototypingBoard`を選択（、および使用する`ターゲット・デバイス`を選択）します。  
       その後、`次へ`を実行してください。  
       <a href="data/images/rl78g24_new_project_board_device_selection_ja.png" target="_blank"><img src="data/images/rl78g24_new_project_board_device_selection_ja.png" height="240px"></a>
 
