@@ -263,7 +263,7 @@ In the procedure for creation, a project for the following environment is given 
 
    1. Right-click on `<project name>` in `Project Explorer` and select `Build Project`.
 
-   1. After building has finished successfully, start the debugger by selecting `Run` menu - `Debug` - `2 Renesas GDB Hardware Debugging`, then execute the program.
+   1. After building has finished successfully, start the debugger by selecting `Run` menu - `Debug As` - `Renesas GDB Hardware Debugging`, then execute the program.
 
    1. Confirm that the program is running normally.  
       When the user application of the Blinky Demo is in use, LED1 and LED2 will blink on and off.
