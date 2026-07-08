@@ -257,8 +257,8 @@ In the procedure for creation, a project for the following environment is given 
          }
          ```
 
-   1. Delete `src/r_main.c`.  
-      This is to avoid overlapping with `main()` existing in `src/application/app/main.c`.
+   1. Exclude `src/r_main.c` from the targets for building. This is to avoid overlapping with `main()` existing in `src/application/app/main.c`.  
+      Right-click on the `<project name>/src/r_main.c` file in `Project Explorer` and select `Properties` - `C/C++ Build` - `Settings`, then select the `Exclude resource from build` checkbox.  
 
    1. Adjust the heap size.
 

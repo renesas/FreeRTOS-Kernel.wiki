@@ -236,8 +236,8 @@ In the procedure for creation, a project for the following environment is given 
 
       1. Click on `Generate Code` in the Smart Configurator.
 
-   1. Delete `src/<project name>.c`.  
-      This is to avoid overlapping with `main()` existing in `src/application/app/main.c`.
+   1. Exclude `src/<project name>.c` from the targets for building. This is to avoid overlapping with `main()` existing in `src/application/app/main.c`.  
+      Right-click on the `<project name>/src/<project name>.c` file in `Project Explorer` and select `Properties` - `C/C++ Build` - `Settings`, then select the `Exclude resource from build` checkbox.  
 
    1. Open the Smart Configurator (double-click on `<project name>.scfg` in `Project Explorer`) and click on `Generate Code`.  
       This operation automatically generates the source code for the code (and SIS modules) that were set with the Smart Configurator.
