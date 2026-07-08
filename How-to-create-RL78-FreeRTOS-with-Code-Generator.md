@@ -135,7 +135,7 @@ In the procedure for creation, a project for the following environment is given 
 
       1. Double-click on `Code Generator` - `Peripheral Functions` - `12-Bit Interval Timer` in `Project Explorer`.
 
-      1. Select `Used` for `12-Bit Interval Timer` to enable it.  
+      1. Select `Used` for `Interval timer operation setting` to enable it.  
          Set `1` `ms` for the `Interval value`.  
 
          ✅ **Note**:  

@@ -136,7 +136,7 @@ In the procedure for creation, a project for the following environment is given 
       1. Select `16 bit count mode` for `Operation` and `ITL000_ITL001` for `Resource`, then click on `Finish`.  
          <a href="data/images/rl78g24_timer_driver_addition_component_selection_2_en.png" target="_blank"><img src="data/images/rl78g24_timer_driver_addition_component_selection_2_en.png" height="240px"></a>
 
-      1. Select `ITL000_ITL001` (visible in the left pane on the `Components` tabbed page) that was selected earlier, set `Operation clock (fITL0)` to `fIHP` and `Clock source` to `fITL0`, and then set `1` `ms` for the `Interval value`.  
+      1. Select `ITL000_ITL001` (visible in the left pane on the `Components` tabbed page) that was selected earlier, set `fIHP` for the `Operation clock (fITL0)` and `fITL0` for the `Clock source`, and then set `1` `ms` for the `Interval value`.  
 
          ✅ **Note**:  
          When using a different RTOS tick frequency, adjust the interval value according to the RTOS tick frequency.
