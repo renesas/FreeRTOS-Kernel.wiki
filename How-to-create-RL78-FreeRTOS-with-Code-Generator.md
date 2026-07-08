@@ -62,8 +62,8 @@ In the procedure for creation, a project for the following environment is given 
 
    1. Add the FreeRTOS kernel for the CC-RL to the bare-metal project of the user.  
       Copy the directory of the kernel of the FreeRTOS supplied with the Blinky Demo to the project.
-      * From [Blinky Demo]: r20an0819xx0100-rl78/RL78/rl78g14_fpb_blinky/src/kernel
-      * To [User project]: <project name>/src/kernel
+      * From [Blinky Demo]: `r20an0819xx0100-rl78/RL78/rl78g14_fpb_blinky/src/kernel`
+      * To [User project]: `<project name>/src/kernel`
 
    1. Exclude the examples of FreeRTOS from the targets for building.  
       Right-click on the `<project name>/src/kernel/examples` folder in `Project Explorer` and select `Properties` - `C/C++ Build` - `Settings`, then select the `Exclude resource from build` checkbox.
@@ -178,8 +178,8 @@ In the procedure for creation, a project for the following environment is given 
    1. Make FreeRTOS settings.
 
       1. Copy the directory of the settings of the FreeRTOS supplied with the Blinky Demo to the project.
-         * From [Blinky Demo]: r20an0819xx0100-rl78/RL78/rl78g14_fpb_blinky/src/application/config
-         * To [User project]: <project name>/src/application/config
+         * From [Blinky Demo]: `r20an0819xx0100-rl78/RL78/rl78g14_fpb_blinky/src/application/config`
+         * To [User project]: `<project name>/src/application/config`
 
       1. Set the include path of the settings of FreeRTOS.  
          Right-click on `<project name>` in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source`, and add the following file path to `Include file directories`.
@@ -194,8 +194,8 @@ In the procedure for creation, a project for the following environment is given 
    1. Implement the hook function and kernel startup processing.
 
       1. Copy the directory of the startup of the FreeRTOS supplied with the Blinky Demo to the project.
-         * From [Blinky Demo]: r20an0819xx0100-rl78/RL78/rl78g14_fpb_blinky/src/application/startup
-         * To [User project]: <project name>/src/application/startup
+         * From [Blinky Demo]: `r20an0819xx0100-rl78/RL78/rl78g14_fpb_blinky/src/application/startup`
+         * To [User project]: `<project name>/src/application/startup`
 
       1. Set the include path for the startup of FreeRTOS.  
          Right-click on `<project name>` in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source`, and add the following file path to `Include file directories`.
@@ -217,8 +217,8 @@ In the procedure for creation, a project for the following environment is given 
 1. **Implementing the user application**
 
    1. Copy the directory of the user application supplied with the Blinky Demo to the project.
-      * From [Blinky Demo]: r20an0819xx0100-rl78/RL78/rl78g14_fpb_blinky/src/application/app
-      * To [User project]: <project name>/src/application/app
+      * From [Blinky Demo]: `r20an0819xx0100-rl78/RL78/rl78g14_fpb_blinky/src/application/app`
+      * To [User project]: `<project name>/src/application/app`
 
    1. Set the include path of the user application.  
       Right-click on `<project name>` in `Project Explorer`, select `Properties` - `C/C++ Build` - `Settings` then, on the `Tool Settings` tabbed page, select `Compiler` - `Source`, and add the following file path to `Include file directories`.

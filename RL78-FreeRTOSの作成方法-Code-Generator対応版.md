@@ -62,8 +62,8 @@
 
    1. CC-RL向けFreeRTOSカーネルをユーザーのBare-metalプロジェクトに追加します。  
       Blinkyデモに同梱されたFreeRTOSカーネルのディレクトリをプロジェクトにコピーしてください。
-      * From [Blinkyデモ]: r20an0819xx0100-rl78/RL78/rl78g14_fpb_blinky/src/kernel
-      * To [ユーザープロジェクト]: <プロジェクト名>/src/kernel
+      * From [Blinkyデモ]: `r20an0819xx0100-rl78/RL78/rl78g14_fpb_blinky/src/kernel`
+      * To [ユーザープロジェクト]: `<プロジェクト名>/src/kernel`
 
    1. FreeRTOSのExamplesをビルド対象から外します。  
       `プロジェクト・エクスプローラー`内の`<プロジェクト名>/src/kernel/examples`フォルダを右クリックし、`プロパティ` - `C/C++ ビルド` - `設定` - `ビルドからリソースを除外`のチェックを付けてください。
@@ -178,8 +178,8 @@
    1. FreeRTOS設定を実施します。
 
       1. Blinkyデモに同梱されたFreeRTOS設定のディレクトリをプロジェクトにコピーしてください。
-         * From [Blinkyデモ]: r20an0819xx0100-rl78/RL78/rl78g14_fpb_blinky/src/application/config
-         * To [ユーザープロジェクト]: <プロジェクト名>/src/application/config
+         * From [Blinkyデモ]: `r20an0819xx0100-rl78/RL78/rl78g14_fpb_blinky/src/application/config`
+         * To [ユーザープロジェクト]: `<プロジェクト名>/src/application/config`
 
       1. FreeRTOS設定のインクルードパスを設定します。  
          `プロジェクト・エクスプローラー`内の`<プロジェクト名>`を右クリックし、`プロパティ` - `C/C++ ビルド` - `設定` - `ツール設定`タブ - `Compiler` - `ソース` - `インクルード・ファイルを検索するフォルダ`に以下のファイルパスを追加してください。
@@ -194,8 +194,8 @@
    1. フック関数とカーネル起動処理を実装します。
 
       1. Blinkyデモに同梱されたFreeRTOSスタートアップのディレクトリをプロジェクトにコピーしてください。
-         * From [Blinkyデモ]: r20an0819xx0100-rl78/RL78/rl78g14_fpb_blinky/src/application/startup
-         * To [ユーザープロジェクト]: <プロジェクト名>/src/application/startup
+         * From [Blinkyデモ]: `r20an0819xx0100-rl78/RL78/rl78g14_fpb_blinky/src/application/startup`
+         * To [ユーザープロジェクト]: `<プロジェクト名>/src/application/startup`
 
       1. FreeRTOSスタートアップのインクルードパスを設定します。  
          `プロジェクト・エクスプローラー`内の`<プロジェクト名>`を右クリックし、`プロパティ` - `C/C++ ビルド` - `設定` - `ツール設定`タブ - `Compiler` - `ソース` - `インクルード・ファイルを検索するフォルダ`に以下のファイルパスを追加してください。
@@ -217,8 +217,8 @@
 1. **ユーザーアプリケーションの実装**
 
    1. Blinkyデモに同梱されたユーザーアプリケーションのディレクトリをプロジェクトにコピーしてください。
-      * From [Blinkyデモ]: r20an0819xx0100-rl78/RL78/rl78g14_fpb_blinky/src/application/app
-      * To [ユーザープロジェクト]: <プロジェクト名>/src/application/app
+      * From [Blinkyデモ]: `r20an0819xx0100-rl78/RL78/rl78g14_fpb_blinky/src/application/app`
+      * To [ユーザープロジェクト]: `<プロジェクト名>/src/application/app`
 
    1. ユーザーアプリケーションのインクルードパスを設定します。  
       `プロジェクト・エクスプローラー`内の`<プロジェクト名>`を右クリックし、`プロパティ` - `C/C++ ビルド` - `設定` - `ツール設定`タブ - `Compiler` - `ソース` - `インクルード・ファイルを検索するフォルダ`に以下のファイルパスを追加してください。
