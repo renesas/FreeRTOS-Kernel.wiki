@@ -1,9 +1,11 @@
 # Renesas/FreeRTOS-Kernel wiki
 
-* Return to [[Home]] / [[ホーム]] に戻る
-* The Japanese page is here: [[よくある質問]]
+* Return to [Home](Home.md) / [ホーム](ホーム.md) に戻る
+* The Japanese page is here: [よくある質問](よくある質問.md)
 
 **Now under construction.**
+
+> This page describes information for RX FreeRTOS.
 
 ---
 
