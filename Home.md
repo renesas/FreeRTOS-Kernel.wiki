@@ -2,7 +2,7 @@
 
 Welcome to the FreeRTOS-Kernel for Renesas wiki!
 
-* The Japanese page is here: [ホーム](ホーム.md)
+* The Japanese page is here: [ホーム](ホーム)
 
 ---
 

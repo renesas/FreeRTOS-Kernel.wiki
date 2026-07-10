@@ -1,14 +1,14 @@
 # Renesas/FreeRTOS-Kernel wiki
 
-* Return to [Home](Home.md) / [ホーム](ホーム.md) に戻る
-* The Japanese page is here: [RL78 FreeRTOSについて](RL78-FreeRTOSについて.md)
+* Return to [Home](Home) / [ホーム](ホーム) に戻る
+* The Japanese page is here: [RL78 FreeRTOSについて](RL78-FreeRTOSについて)
 
 ---
 
 ## Supported MCUs (RL78 FreeRTOS)
 
 A list of the microcontrollers supported by FreeRTOS for the RL78 and folders of the portable layer that must be selected are summarized in the table below. Links to the methods for creating projects for each MCU (Code Generator support or Smart Configurator support) are also given in the table.  
-The “MCU Group” column lists microcontrollers for which operation has been confirmed and that have at least 4 Kbytes of RAM (the RL78 FreeRTOS kernel uses approx. 8 Kbytes of ROM and approx. 4 Kbytes of RAM). Users cannot receive technical support through “support tickets” for [Renesas Technical Support](Home.md#renesas-support) in the case of microcontrollers for which operation has not yet been confirmed.
+The “MCU Group” column lists microcontrollers for which operation has been confirmed and that have at least 4 Kbytes of RAM (the RL78 FreeRTOS kernel uses approx. 8 Kbytes of ROM and approx. 4 Kbytes of RAM). Users cannot receive technical support through “support tickets” for [Renesas Technical Support](Home#renesas-support) in the case of microcontrollers for which operation has not yet been confirmed.
 
 <table>
   <colgroup><col><col><col><col><col></colgroup>

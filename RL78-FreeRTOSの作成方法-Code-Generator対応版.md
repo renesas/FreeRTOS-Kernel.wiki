@@ -1,7 +1,7 @@
 # Renesas/FreeRTOS-Kernel wiki
 
-* Return to [Home](Home.md) / [ホーム](ホーム.md) に戻る
-* The English page is here: [How to create RL78 FreeRTOS project (with Code Generator)](How-to-create-RL78-FreeRTOS-with-Code-Generator.md)
+* Return to [Home](Home) / [ホーム](ホーム) に戻る
+* The English page is here: [How to create RL78 FreeRTOS project (with Code Generator)](How-to-create-RL78-FreeRTOS-with-Code-Generator)
 
 ***
 

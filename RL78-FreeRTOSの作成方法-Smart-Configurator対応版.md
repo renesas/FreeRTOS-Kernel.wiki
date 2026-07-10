@@ -1,7 +1,7 @@
 # Renesas/FreeRTOS-Kernel wiki
 
-* Return to [Home](Home.md) / [ホーム](ホーム.md) に戻る
-* The English page is here: [How to create RL78 FreeRTOS project (with Smart Configurator)](How-to-create-RL78-FreeRTOS-with-Smart-Configurator.md)
+* Return to [Home](Home) / [ホーム](ホーム) に戻る
+* The English page is here: [How to create RL78 FreeRTOS project (with Smart Configurator)](How-to-create-RL78-FreeRTOS-with-Smart-Configurator)
 
 ***
 

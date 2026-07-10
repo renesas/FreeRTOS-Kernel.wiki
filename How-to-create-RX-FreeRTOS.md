@@ -1,7 +1,7 @@
 # Renesas/FreeRTOS-Kernel wiki
 
-* Return to [Home](Home.md) / [ホーム](ホーム.md) に戻る
-* The Japanese page is here: [RX FreeRTOSの作成方法](RX-FreeRTOSの作成方法.md)
+* Return to [Home](Home) / [ホーム](ホーム) に戻る
+* The Japanese page is here: [RX FreeRTOSの作成方法](RX-FreeRTOSの作成方法)
 
 ---
 
@@ -125,4 +125,4 @@ You can find detailed explanations on various API functions by accessing the [Fr
 </details>
 <br>
 
-**For more information, visit [FAQ](FAQ.md)**
+**For more information, visit [FAQ](FAQ)**

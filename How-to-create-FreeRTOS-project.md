@@ -1,7 +1,7 @@
 # Renesas/FreeRTOS-Kernel wiki
 
-* Return to [Home](Home.md) / [ホーム](ホーム.md) に戻る
-* The Japanese page is here: [FreeRTOSプロジェクトの作成方法](FreeRTOSプロジェクトの作成方法.md)
+* Return to [Home](Home) / [ホーム](ホーム) に戻る
+* The Japanese page is here: [FreeRTOSプロジェクトの作成方法](FreeRTOSプロジェクトの作成方法)
 
 ---
 
@@ -52,13 +52,13 @@ Overview of the procedure:
 
 ### How to create a FreeRTOS project for RX
 
-Details of the procedure depend on **whether the PG function of a FreeRTOS project is supported** for the given RX microcontroller. For the availability of the PG function for each microcontroller, refer to [About RX FreeRTOS](About-RX-FreeRTOS.md).  
+Details of the procedure depend on **whether the PG function of a FreeRTOS project is supported** for the given RX microcontroller. For the availability of the PG function for each microcontroller, refer to [About RX FreeRTOS](About-RX-FreeRTOS).  
 
 For an RX microcontroller that is supported by the PG function of a FreeRTOS project, the e<sup>2</sup> studio and Smart Configurator automatically execute the steps from `Create an e2 studio project` to `Implement an application related to FreeRTOS`. Therefore, **just about the only thing the user has to execute is the `Implement the user application` step, thus simplifying the procedure.**
 
 For an RX microcontroller that the PG function does not support, the steps need to be executed in order by hand from the `Create an e2 studio project` step.
 
-For details on the procedure, refer to [How to create RX FreeRTOS project](How-to-create-RX-FreeRTOS.md).
+For details on the procedure, refer to [How to create RX FreeRTOS project](How-to-create-RX-FreeRTOS).
 
 ### How to create a FreeRTOS project for RL78
 
@@ -67,9 +67,9 @@ For the `Add FreeRTOS` step in particular, use the FreeRTOS project in the **[Bl
 
 For details on the required steps, refer to the following pages. Individual pages are provided because the steps differ according to the "Coding Assistant settings" functions (**Code Generator support or Smart Configurator support**) of the e<sup>2</sup> studio that can be used with the microcontroller.
 
-* [How to create projects for a microcontroller supported by the Code Generator](How-to-create-RL78-FreeRTOS-with-Code-Generator.md)
-* [How to create projects for a microcontroller supported by the Smart Configurator](How-to-create-RL78-FreeRTOS-with-Smart-Configurator.md)
+* [How to create projects for a microcontroller supported by the Code Generator](How-to-create-RL78-FreeRTOS-with-Code-Generator)
+* [How to create projects for a microcontroller supported by the Smart Configurator](How-to-create-RL78-FreeRTOS-with-Smart-Configurator)
 
-Also, refer to [About RL78 FreeRTOS](About-RL78-FreeRTOS.md). A list of the microcontrollers supported by FreeRTOS for the RL78 and links to the procedures for creating projects for each MCU are posted on this page.  
+Also, refer to [About RL78 FreeRTOS](About-RL78-FreeRTOS). A list of the microcontrollers supported by FreeRTOS for the RL78 and links to the procedures for creating projects for each MCU are posted on this page.  
 
 Note that the above Blinky Demo is supplied with the FreeRTOS projects for the [RL78/G14 Fast Prototyping Board](https://www.renesas.com/en/design-resources/boards-kits/fpb-rl78g14) (Code Generator support) and [RL78/G23-128p Fast Prototyping Board](https://www.renesas.com/en/design-resources/boards-kits/fpb-rl78g23-128p) (Smart Configurator support). Refer to them as required.

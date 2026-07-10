@@ -1,7 +1,7 @@
 # Renesas/FreeRTOS-Kernel wiki
 
-* Return to [Home](Home.md) / [ホーム](ホーム.md) に戻る
-* The English page is here: [How to create FreeRTOS project](How-to-create-FreeRTOS-project.md)
+* Return to [Home](Home) / [ホーム](ホーム) に戻る
+* The English page is here: [How to create FreeRTOS project](How-to-create-FreeRTOS-project)
 
 ---
 
@@ -52,13 +52,13 @@ flowchart TD
 
 ### RX FreeRTOSプロジェクトの作成方法
 
-RX MCUが**FreeRTOSプロジェクトのPG機能に対応しているか否か**によって、手順の詳細が異なります。各MCUのPG機能対応有無については[RX FreeRTOSについて](RX-FreeRTOSについて.md)を参照してください。  
+RX MCUが**FreeRTOSプロジェクトのPG機能に対応しているか否か**によって、手順の詳細が異なります。各MCUのPG機能対応有無については[RX FreeRTOSについて](RX-FreeRTOSについて)を参照してください。  
 
 FreeRTOSプロジェクトのPG機能に対応しているRX MCUは、`Create an e2 studio project`～`Implement an application related to FreeRTOS`手順をe<sup>2</sup> studioやSmart Configuratorが自動で実行します。よって、**ユーザーはほとんど`Implement the user application`手順を実施するだけでよく、手順を簡略化できます。**
 
 PG機能に対応していないRX MCUは、`Create an e2 studio project`手順から順に手動で実施する必要があります。
 
-手順の詳細は[How to create RX FreeRTOS project](How-to-create-RX-FreeRTOS.md)を参照してください。
+手順の詳細は[How to create RX FreeRTOS project](How-to-create-RX-FreeRTOS)を参照してください。
 
 ### RL78 FreeRTOSプロジェクトの作成方法
 
@@ -67,9 +67,9 @@ RL78 MCUはFreeRTOSプロジェクトのPG機能に対応していません。�
 
 手順の詳細は以下のページを参照してください。MCUが利用できるe<sup>2</sup> studioの"Coding Assistant settings"機能（**Code Generator対応/Smart Configurator対応**）によって手順が異なるため、ページを分けています。
 
-* [Code Generator対応MCUのプロジェクト作成方法](RL78-FreeRTOSの作成方法-Code-Generator対応版.md)
-* [Smart Configurator対応MCUのプロジェクト作成方法](RL78-FreeRTOSの作成方法-Smart-Configurator対応版.md)
+* [Code Generator対応MCUのプロジェクト作成方法](RL78-FreeRTOSの作成方法-Code-Generator対応版)
+* [Smart Configurator対応MCUのプロジェクト作成方法](RL78-FreeRTOSの作成方法-Smart-Configurator対応版)
 
-合わせて、[RL78 FreeRTOSについて](RL78-FreeRTOSについて.md)を参照してください。このページには、RL78 FreeRTOSのサポートMCU一覧や各MCU向けのプロジェクト作成手順へのリンクが掲載されています。  
+合わせて、[RL78 FreeRTOSについて](RL78-FreeRTOSについて)を参照してください。このページには、RL78 FreeRTOSのサポートMCU一覧や各MCU向けのプロジェクト作成手順へのリンクが掲載されています。  
 
 なお、上述のBlinkyデモには、[RL78/G14 Fast Prototyping Board](https://www.renesas.com/ja/design-resources/boards-kits/fpb-rl78g14)（Code Generator対応）および[RL78/G23-128p Fast Prototyping Board](https://www.renesas.com/ja/design-resources/boards-kits/fpb-rl78g23-128p)（Smart Configurator対応）向けのFreeRTOSプロジェクトが同梱されています。必要に応じてご参考ください。

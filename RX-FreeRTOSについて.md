@@ -1,14 +1,14 @@
 # Renesas/FreeRTOS-Kernel wiki
 
-* Return to [Home](Home.md) / [ホーム](ホーム.md) に戻る
-* The English page is here: [About RX FreeRTOS](About-RX-FreeRTOS.md)
+* Return to [Home](Home) / [ホーム](ホーム) に戻る
+* The English page is here: [About RX FreeRTOS](About-RX-FreeRTOS)
 
 ---
 
 ## サポートデバイス (RX FreeRTOS)
 
 RX FreeRTOSがサポートするデバイスの一覧、および、porting層のフォルダを下表にまとめます。使用するデバイスおよびコンパイラの組み合わせに基づき、適切なポーティング層を確認できます。  
-「RX MCU Group」列について、🔵はPG機能に対応しているデバイスを、🔴はPG機能に対応していないデバイスを表します。PG機能に対応していないデバイスは、[Renesas技術サポート](ホーム.md#renesas-サポート)の「サポートチケット」による技術サポート対象外です。
+「RX MCU Group」列について、🔵はPG機能に対応しているデバイスを、🔴はPG機能に対応していないデバイスを表します。PG機能に対応していないデバイスは、[Renesas技術サポート](ホーム#renesas-サポート)の「サポートチケット」による技術サポート対象外です。
 
 <table>
   <colgroup><col><col><col><col><col><col><col></colgroup>
