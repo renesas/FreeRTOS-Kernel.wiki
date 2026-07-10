@@ -2,7 +2,7 @@
 
 ## Table of contents (English/Japanese)
 
-[Home](Home.md)/[[ホーム]]
+[Home](Home)/[[ホーム]]
 
 ### Common
 
