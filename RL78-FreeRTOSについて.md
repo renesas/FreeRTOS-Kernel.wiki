@@ -29,7 +29,7 @@ RL78 FreeRTOSがサポートするMCUの一覧、および、選択すべきPort
       </td>
       <td style="text-align: center;">RL78-S2</td>
       <td style="text-align: center;" rowspan="3">Renesas/RL78</td>
-      <td style="text-align: center;" rowspan="2"><a href="RL78-FreeRTOSの作成方法-Code-Generator対応版.md">Code Generator対応版</a></td>
+      <td style="text-align: center;" rowspan="2"><a href="RL78-FreeRTOSの作成方法-Code-Generator対応版">Code Generator対応版</a></td>
     </tr>
     <tr>
       <td style="text-align: left;">
@@ -41,7 +41,7 @@ RL78 FreeRTOSがサポートするMCUの一覧、および、選択すべきPort
       <td style="text-align: left;">
         RL78/G23<br>RL78/G24
       </td>
-      <td style="text-align: center;"><a href="RL78-FreeRTOSの作成方法-Smart-Configurator対応版.md">Smart Configurator対応版</a></td>
+      <td style="text-align: center;"><a href="RL78-FreeRTOSの作成方法-Smart-Configurator対応版">Smart Configurator対応版</a></td>
     </tr>
   </tbody>
 </table>

@@ -29,7 +29,7 @@ The “MCU Group” column lists microcontrollers for which operation has been c
       </td>
       <td style="text-align: center;">RL78-S2</td>
       <td style="text-align: center;" rowspan="3">Renesas/RL78</td>
-      <td style="text-align: center;" rowspan="2"><a href="How-to-create-RL78-FreeRTOS-with-Code-Generator.md">Method using the Code Generator</a></td>
+      <td style="text-align: center;" rowspan="2"><a href="How-to-create-RL78-FreeRTOS-with-Code-Generator">Method using the Code Generator</a></td>
     </tr>
     <tr>
       <td style="text-align: left;">
@@ -41,7 +41,7 @@ The “MCU Group” column lists microcontrollers for which operation has been c
       <td style="text-align: left;">
         RL78/G23<br>RL78/G24
       </td>
-      <td style="text-align: center;"><a href="How-to-create-RL78-FreeRTOS-with-Smart-Configurator.md">Method using the Smart Configurator</a></td>
+      <td style="text-align: center;"><a href="How-to-create-RL78-FreeRTOS-with-Smart-Configurator">Method using the Smart Configurator</a></td>
     </tr>
   </tbody>
 </table>
