@@ -199,11 +199,15 @@
          他のMCUや周辺タイマを使用する場合やユーザーのシステム要件に応じて、フック関数を修正してください。
 
       1. カーネル起動処理を実装します。  
-         `src/application/startup/freertos_user.c`内の `Processing_Before_Start_Kernel()` を呼び出した後に `vTaskStartScheduler()` を呼び出すように、`main()` を変更してください。  
-         Blinkyデモからコピーした `Processing_Before_Start_Kernel()` は `src/application/app/main.c`内の `main_task()` をエントリ関数とするタスクを生成します。そのまま流用する場合は、`main_task()` もユーザーアプリケーションに追加実装してください。
+         `main()`を以下のように変更してください。  
+         変更内容：`src/application/startup/freertos_user.c`内の`Processing_Before_Start_Kernel()`を呼び出した後に、スケジューラを起動する`vTaskStartScheduler()`を呼び出します。
 
          ✅ **Note**:  
-         `Processing_Before_Start_Kernel()` は、カーネルのスケジューラを開始する前にRTOSオブジェクトを生成する目的で用意されています。この関数の実装や呼び出しは任意であり、ユーザーのシステム要件に応じて変更できます。
+         `main()`はBlinkyデモの`src/application/app/main.c`に実装されており、後述の「ユーザーアプリケーションの実装」手順でプロジェクトにコピーします。そのため、本手順の時点では`main()`はまだプロジェクト内に存在しません。
+
+         ✅ **Note**:  
+         `Processing_Before_Start_Kernel()` は、カーネルのスケジューラを開始する前にRTOSオブジェクトを生成する目的で用意されています。この関数の実装や呼び出しは任意であり、ユーザーのシステム要件に応じて変更できます。  
+         また、Blinkyデモからコピーした`Processing_Before_Start_Kernel()`は、`main_task()`（`src/application/app/main.c`内に実装）をエントリ関数とするタスクを生成します。そのまま流用する場合は、`main_task()`もユーザーアプリケーションに追加実装してください。
 
    1. コード生成したコードをFreeRTOSと連携します。  
 

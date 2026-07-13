@@ -208,11 +208,14 @@ In the procedure for creation, a project for the following environment is given 
          When using another microcontroller or peripheral timer, modify the hook function to suit the requirements of the user system.
 
       1. Implement the kernel startup processing.  
-         Change `main()` so that after the calling of `Processing_Before_Start_Kernel()` in `src/application/startup/freertos_user.c`, `vTaskStartScheduler()` is called.  
-         `Processing_Before_Start_Kernel()` copied from the Blinky Demo generates a task with `main_task()` in `src/application/app/main.c` as the entry function. If you are going to use this without change, add an implementation of `main_task()` to the user application.
+         Change `main()` as follows: after calling `Processing_Before_Start_Kernel()` in `src/application/startup/freertos_user.c`, call `vTaskStartScheduler()`, which starts the scheduler.
 
          ✅ **Note**:  
-         `Processing_Before_Start_Kernel()` is provided for the purpose of generating RTOS objects before the scheduler of the kernel is started. The implementation or calling of this function is arbitrary and can be changed to suit the requirements of the user system.
+         `main()` is implemented in `src/application/app/main.c` supplied with the Blinky Demo, and is copied to the project in the "Implementing the user application" procedure described later. Therefore, `main()` does not yet exist in the project at this point in the procedure.
+
+         ✅ **Note**:  
+         `Processing_Before_Start_Kernel()` is provided for the purpose of generating RTOS objects before the scheduler of the kernel is started. The implementation or calling of this function is arbitrary and can be changed to suit the requirements of the user system.  
+         Also, `Processing_Before_Start_Kernel()` copied from the Blinky Demo generates a task with `main_task()` (implemented in `src/application/app/main.c`) as the entry function. If you are going to use this without change, add an implementation of `main_task()` to the user application.
 
 1. **Implementing the user application**
 
