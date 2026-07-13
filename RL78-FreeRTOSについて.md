@@ -8,7 +8,7 @@
 ## サポートMCU (RL78 FreeRTOS)
 
 RL78 FreeRTOSがサポートするMCUの一覧、および、選択すべきPortable層のフォルダを下表にまとめます。また、各MCUのプロジェクト作成方法（Code Generator対応／Smart Configurator対応）へのリンクも表中に示します。  
-「MCU Group」列は、RAM 4KB 以上の動作確認済みのMCUを表します。（RL78 FreeRTOS KernelはROM 約8KB/RAM 約4KBを使用します。）動作未確認のMCUは、[Renesas技術サポート](ホーム#renesas-サポート)の「サポートチケット」による技術サポート対象外となっております。
+「MCU Group」列は動作確認済みのMCUを表します。動作未確認のMCUは、[Renesas技術サポート](ホーム#renesas-サポート)の「サポートチケット」による技術サポート対象外となっております。
 
 <table>
   <colgroup><col><col><col><col><col></colgroup>
@@ -45,6 +45,17 @@ RL78 FreeRTOSがサポートするMCUの一覧、および、選択すべきPort
     </tr>
   </tbody>
 </table>
+
+✅ **Note**:  
+以下の条件の場合、RL78 FreeRTOS KernelはROM: 約8KB、RAM: 約4KB を使用します。
+
+* CC-RLコンパイラ
+  * コンパイル・オプション
+    * `-Odefault`: オブジェクト・サイズと実行速度の両方に効果のある最適化
+    * `-memory_model`: 自動選択
+    * `-far_rom`: メモリ・モデルで指定したROM データに対するnear/far 属性をfar に設定する
+  * リンク・オプション
+    * `-optimize=symbol_delete`: 一度も参照のない変数／関数を削除
 
 ## 制限事項 (RL78 FreeRTOS)
 

@@ -8,7 +8,7 @@
 ## Supported MCUs (RL78 FreeRTOS)
 
 A list of the microcontrollers supported by FreeRTOS for the RL78 and folders of the portable layer that must be selected are summarized in the table below. Links to the methods for creating projects for each MCU (Code Generator support or Smart Configurator support) are also given in the table.  
-The “MCU Group” column lists microcontrollers for which operation has been confirmed and that have at least 4 Kbytes of RAM (the RL78 FreeRTOS kernel uses approx. 8 Kbytes of ROM and approx. 4 Kbytes of RAM). Users cannot receive technical support through “support tickets” for [Renesas Technical Support](Home#renesas-support) in the case of microcontrollers for which operation has not yet been confirmed.
+The “MCU Group” column lists microcontrollers for which operation has been confirmed. Users cannot receive technical support through “support tickets” for [Renesas Technical Support](Home#renesas-support) in the case of microcontrollers for which operation has not yet been confirmed.
 
 <table>
   <colgroup><col><col><col><col><col></colgroup>
@@ -45,6 +45,17 @@ The “MCU Group” column lists microcontrollers for which operation has been c
     </tr>
   </tbody>
 </table>
+
+✅ **Note**:  
+Under the following conditions, the RL78 FreeRTOS kernel uses approx. 8 Kbytes of ROM and approx. 4 Kbytes of RAM.
+
+* CC-RL compiler
+  * Compiler options
+    * `-Odefault`: Applied optimization is effective for both the object size and execution speed.
+    * `-memory_model`: Automatically selected
+    * `-far_rom`: Setting the near/far attribute for the ROM data specified by the memory model to far
+  * Linker option
+    * `-optimize=symbol_delete`: Deleting variables or functions not referred to even once
 
 ## Restrictions (RL78 FreeRTOS)
 
