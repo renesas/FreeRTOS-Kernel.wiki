@@ -5,17 +5,17 @@
 
 ---
 
-## Supported device (RX FreeRTOS)
+## Supported MCUs (RX FreeRTOS)
 
-The devices supported by RX FreeRTOS and their corresponding porting layer folders are summarized in the table below. You can determine the appropriate porting layer based on the combination of the device and compiler combination.  
-In the “RX MCU Group” column, 🔵 indicates devices that support the PG feature, while 🔴 indicates devices that do not support the PG feature. The devices that do not support the PG feature are not covered by technical support through [Renesas Technical Support](Home#renesas-support) “Support Tickets”.
+The microcontrollers supported by RX FreeRTOS and their corresponding portable layer folders are summarized in the table below. You can determine the appropriate portable layer based on the combination of the microcontroller and compiler combination.  
+In the “RX MCU Group” column, 🔵 indicates microcontrollers that support the PG function, while 🔴 indicates microcontrollers that do not support the PG function. The microcontrollers that do not support the PG function are not covered by technical support through [Renesas Technical Support](Home#renesas-support) “Support Tickets”.
 
 <table>
   <colgroup><col><col><col><col><col><col><col></colgroup>
   <tbody>
     <tr>
-      <th style="text-align: center;" colspan="4">RX Device</th>
-      <th style="text-align: center;" colspan="3">Porting Layer</th>
+      <th style="text-align: center;" colspan="4">RX MCU</th>
+      <th style="text-align: center;" colspan="3">Portable Layer</th>
     </tr>
     <tr>
       <th style="text-align: center;">MCU Group</th>

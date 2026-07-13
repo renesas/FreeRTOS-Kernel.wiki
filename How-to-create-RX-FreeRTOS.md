@@ -7,9 +7,9 @@
 
 ## Introduction
 
-* This page shows how to create **FreeRTOS (Kernel only)** projects for RX family devices in e<sup>2</sup> studio.
+* This page shows how to create **FreeRTOS (Kernel only)** projects for RX family microcontrollers in e<sup>2</sup> studio.
 * e<sup>2</sup> studio is an Eclipse-based integrated development environment (IDE) for Renesas MCUs.  
-  FreeRTOS (Kernel only) projects can be created using e<sup>2</sup> studio's “Create New Project” <sup>(referred as ProjectGeneration (**PG**) henceforth)</sup> feature.  
+  FreeRTOS (Kernel only) projects can be created using e<sup>2</sup> studio's “Create New Project” <sup>(referred as ProjectGeneration (**PG**) henceforth)</sup> function.  
 
 Please visit the [Renesas website](https://www.renesas.com/en/software-tool/e-studio) to download the latest e<sup>2</sup> studio.
 
@@ -59,10 +59,10 @@ Please visit the [Renesas website](https://www.renesas.com/en/software-tool/e-st
 
 7. Download and select **v10.4.3-rx-1.0.10 (or later)**.
 
-8. In "Device Settings", select your preferred device in `Target Board`/`Target Device` drop-down list.  
-   Then, configure "Bank Mode", and "Hardware Debug Configuration" to match with your device configuration.
+8. In "Device Settings", select your preferred microcontroller in `Target Board`/`Target Device` drop-down list.  
+   Then, configure "Bank Mode", and "Hardware Debug Configuration" to match with your microcontroller configuration.
    * _(Note1: If you selected a "custom" target device, please configure pin setting, clock setting, and Hardware Debug configuration accordingly.)_
-   * _(Note2: If you do not see your preferred device in the "Target Board" drop-down list, please click "Download additional boards...")_
+   * _(Note2: If you do not see your preferred microcontroller in the "Target Board" drop-down list, please click "Download additional boards...")_
 
    ![image](https://github.com/user-attachments/assets/b2fe9c42-44cd-4961-9008-d6eaacecd65a)
 
@@ -73,12 +73,12 @@ Please visit the [Renesas website](https://www.renesas.com/en/software-tool/e-st
 ## Project description
 
 The FreeRTOS (Kernel-only) project created with PG process is a skeleton project, consisting only the FreeRTOS Kernel and corresponding portable code.  
-This project can be further configured and customized to fit your use case using SmartConfigurator (SC) tool.  
+This project can be further configured and customized to fit your use case using Smart Configurator.  
 You can find detailed explanations on various API functions by accessing the [FreeRTOS documentation](https://www.freertos.org/Documentation/00-Overview).
 
 ## How to configure the generated project
 
-* This section explains how to configure **FreeRTOS (Kernel only)** PG project using SC.
+* This section explains how to configure **FreeRTOS (Kernel only)** PG project using Smart Configurator.
 * In this example, we will show:
   * How to configure `configMAX_SYSCALL_INTERRUPT_PRIORITY` config.
   * How to create a new task.
@@ -86,7 +86,7 @@ You can find detailed explanations on various API functions by accessing the [Fr
 <details open>
 <summary><i><b>To configure FreeRTOS Kernel configuration.</b></i></summary>
 
-1. In the PG project workspace, open the scfg file to start SC.  
+1. In the PG project workspace, open the scfg file to start Smart Configurator.  
    ![image](https://github.com/user-attachments/assets/5959e5e5-c6e2-4157-9295-8de6811365c9)
 
 2. In the Components tab, select "FreeRTOS_Kernel" component.  
@@ -107,7 +107,7 @@ You can find detailed explanations on various API functions by accessing the [Fr
 <details open>
 <summary><i><b>To create a new task.</b></i></summary>
 
-1. In the PG project workspace, open the scfg file to start SC.  
+1. In the PG project workspace, open the scfg file to start Smart Configurator.  
    ![image](https://github.com/user-attachments/assets/5959e5e5-c6e2-4157-9295-8de6811365c9)
 
 2. In the Components tab, select "FreeRTOS_Object" component.  

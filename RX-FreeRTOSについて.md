@@ -5,17 +5,17 @@
 
 ---
 
-## サポートデバイス (RX FreeRTOS)
+## サポートMCU (RX FreeRTOS)
 
-RX FreeRTOSがサポートするデバイスの一覧、および、porting層のフォルダを下表にまとめます。使用するデバイスおよびコンパイラの組み合わせに基づき、適切なポーティング層を確認できます。  
-「RX MCU Group」列について、🔵はPG機能に対応しているデバイスを、🔴はPG機能に対応していないデバイスを表します。PG機能に対応していないデバイスは、[Renesas技術サポート](ホーム#renesas-サポート)の「サポートチケット」による技術サポート対象外です。
+RX FreeRTOSがサポートするMCUの一覧、および、Portable層のフォルダを下表にまとめます。使用するMCUおよびコンパイラの組み合わせに基づき、適切なポーティング層を確認できます。  
+「RX MCU Group」列について、🔵はPG機能に対応しているMCUを、🔴はPG機能に対応していないMCUを表します。PG機能に対応していないMCUは、[Renesas技術サポート](ホーム#renesas-サポート)の「サポートチケット」による技術サポート対象外です。
 
 <table>
   <colgroup><col><col><col><col><col><col><col></colgroup>
   <tbody>
     <tr>
-      <th style="text-align: center;" colspan="4">RX Device</th>
-      <th style="text-align: center;" colspan="3">Porting Layer</th>
+      <th style="text-align: center;" colspan="4">RX MCU</th>
+      <th style="text-align: center;" colspan="3">Portable Layer</th>
     </tr>
     <tr>
       <th style="text-align: center;">MCU Group</th>
