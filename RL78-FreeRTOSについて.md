@@ -39,7 +39,7 @@ RL78 FreeRTOSがサポートするMCUの一覧、および、選択すべきPort
     </tr>
     <tr>
       <td style="text-align: left;">
-        RL78/G23<br>RL78/G24
+        RL78/G21<br>RL78/G23<br>RL78/G24
       </td>
       <td style="text-align: center;"><a href="RL78-FreeRTOSの作成方法-Smart-Configurator対応版">Smart Configurator対応版</a></td>
     </tr>

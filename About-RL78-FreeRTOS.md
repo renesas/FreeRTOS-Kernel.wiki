@@ -39,7 +39,7 @@ The “MCU Group” column lists microcontrollers for which operation has been c
     </tr>
     <tr>
       <td style="text-align: left;">
-        RL78/G23<br>RL78/G24
+        RL78/G21<br>RL78/G23<br>RL78/G24
       </td>
       <td style="text-align: center;"><a href="How-to-create-RL78-FreeRTOS-with-Smart-Configurator">Method using the Smart Configurator</a></td>
     </tr>
